@@ -26,17 +26,18 @@ A curated list of schemas, standards, vocabularies, protocols, and tools for des
 
 ## 🌱 Start Here
 
-Start with the question you need to answer. The examples illustrate complementary roles; choose resources that fit your discipline and data format.
+Start with the question you need to answer. The examples illustrate complementary roles; choose resources that fit your discipline and data format. Each row links to examples and the full thematic section.
 
 | Your question | Look for | Examples |
 | --- | --- | --- |
-| What should I report? | A reporting checklist for the experiment or study. | [MIQE 2.0](#resource-miqe-20) for qPCR; [MINSEQE](#resource-minseqe) for sequencing. |
-| How should I structure my records? | A data model defining scientific entities, fields, and relationships. | [ISA](#resource-isa) for experimental metadata; [SciSchema.org](#resource-scischemaorg) for scientific process descriptions; [Open Reaction Database](#resource-open-reaction-database) for reactions. |
-| How do I give fields shared meaning? | Vocabularies for scientific concepts, quantities, and units. | [OBI](#resource-obi) for investigations; [QUDT](#resource-qudt) for quantities and units. |
-| How do I check that records follow a schema? | A constraint language and a validator for the data format. | [JSON Schema](#resource-json-schema) for JSON; [SHACL](#resource-shacl) for RDF; [pySHACL](#resource-pyshacl) to run SHACL validation. |
-| How can I specify repeatable work? | A protocol or workflow language suited to the operations. | [LabOP](#resource-labop) for laboratory procedures; [CWL](#resource-common-workflow-language) for computational workflows. |
-| How do I trace and package the results? | Provenance records and research-object packaging. | [PROV-O](#resource-prov-o) for provenance; [RO-Crate](#resource-ro-crate) for packaging artifacts and metadata. |
-| How can others find and cite my data? | Metadata for publishing, indexing, and identifying research outputs. | [DataCite](#resource-datacite-metadata-schema) for citation metadata; [DCAT](#resource-dcat) for data catalogs. |
+| What should I report? | A reporting checklist for the experiment or study. | [MIQE 2.0](#resource-miqe-20) for qPCR; [MINSEQE](#resource-minseqe) for sequencing.<br>→ [📋 Reporting Guidelines](#reporting-guidelines) |
+| How should I structure my records? | A data model defining scientific entities, fields, and relationships. | [ISA](#resource-isa) for experimental metadata; [SciSchema.org](#resource-scischemaorg) for scientific process descriptions; [Open Reaction Database](#resource-open-reaction-database) for reactions.<br>→ [🧩 Scientific Data Models and Formats](#scientific-data-models-and-formats) |
+| How do I give fields shared meaning? | Vocabularies for scientific concepts, quantities, and units. | [OBI](#resource-obi) for investigations; [QUDT](#resource-qudt) for quantities and units.<br>→ [🕸️ Scientific Meaning and Measurement](#scientific-meaning-and-measurement) |
+| How do I check that records follow a schema? | A constraint language and a validator for the data format. | [JSON Schema](#resource-json-schema) for JSON; [SHACL](#resource-shacl) for RDF; [pySHACL](#resource-pyshacl) to run SHACL validation.<br>→ [🛠️ Schema Authoring and Validation](#schema-authoring-and-validation) |
+| How can I specify repeatable work? | A protocol or workflow language suited to the operations. | [LabOP](#resource-labop) for laboratory procedures; [CWL](#resource-common-workflow-language) for computational workflows.<br>→ [🧪 Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools) |
+| How do I trace and package the results? | Provenance records and research-object packaging. | [PROV-O](#resource-prov-o) for provenance; [RO-Crate](#resource-ro-crate) for packaging artifacts and metadata.<br>→ [🔗 Provenance and Research Objects](#provenance-and-research-objects) |
+| How can others find and cite my data? | Metadata for publishing, indexing, and identifying research outputs. | [DataCite](#resource-datacite-metadata-schema) for citation metadata; [DCAT](#resource-dcat) for data catalogs.<br>→ [🔎 Data Discovery and Citation](#data-discovery-and-citation) |
+| Where can I find standards and communities? | A registry of standards and vocabularies, or a disciplinary research data community. | [FAIRsharing](#resource-fairsharing) for standards; [NFDI4Chem](#resource-nfdi4chem) for chemistry research data.<br>→ [🗂️ Standards Registries and Communities](#standards-registries-and-communities) |
 
 **How the pieces fit:** a reporting guideline identifies information to capture; a scientific data model structures it; a vocabulary supplies shared terms; a validator checks encoded constraints. Protocols, provenance, and discovery metadata support execution, traceability, and reuse.
 
@@ -46,7 +47,7 @@ Start with the question you need to answer. The examples illustrate complementar
 
 ## 🧭 Find Resources
 
-Open an index below, or use the [thematic contents](#contents). Resource descriptions appear once; the indexes jump directly to those entries. Use **Ctrl+F** (**⌘F** on macOS) to search the page.
+Open one of the three dropdown indexes below, or use the [thematic contents](#contents). Resource descriptions appear once; the indexes jump directly to those entries. Use **Ctrl+F** (**⌘F** on macOS) to search the page.
 
 <a id="browse-by-domain"></a>
 
