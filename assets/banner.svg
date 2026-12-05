@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" role="img" aria-labelledby="title desc">
-<title id="title">Awesome Machine-Actionable Science</title><desc id="desc">A curated map of scientific schemas, semantics, workflows and infrastructure.</desc>
-<rect width="1200" height="245" fill="#fdf7f7"/><rect width="10" height="245" fill="#cc0000"/>
-<text x="48" y="67" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#990000">SCISCHEMA · A CURATED RESOURCE MAP</text>
-<text x="48" y="124" font-family="Arial,sans-serif" font-size="42" font-weight="bold" fill="#111111">Awesome Machine-Actionable Science</text>
-<text x="48" y="170" font-family="Arial,sans-serif" font-size="23" fill="#555555">Scientific information → structured representations → computable research</text>
-<text x="48" y="215" font-family="Arial,sans-serif" font-size="18" fill="#990000">Schemas · Standards · Ontologies · Protocols · Provenance · Tools</text>
-</svg>
