@@ -10,16 +10,16 @@ A curated list of schemas, standards, vocabularies, protocols, and tools for des
 
 ## 📑 Contents
 
-- [🌱 Start Here](#start-here)
-- [🧭 Find Resources](#find-resources)
-- [📋 Reporting Guidelines](#reporting-guidelines)
-- [🧩 Scientific Data Models and Formats](#scientific-data-models-and-formats)
-- [🕸️ Scientific Meaning and Measurement](#scientific-meaning-and-measurement)
-- [🧪 Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools)
-- [🔗 Provenance and Research Objects](#provenance-and-research-objects)
-- [🔎 Data Discovery and Citation](#data-discovery-and-citation)
-- [🛠️ Schema Authoring and Validation](#schema-authoring-and-validation)
-- [🗂️ Standards Registries and Communities](#standards-registries-and-communities)
+🌱 [Start Here](#start-here)<br>
+🧭 [Find Resources](#find-resources)<br>
+📋 [Reporting Guidelines](#reporting-guidelines)<br>
+🧩 [Scientific Data Models and Formats](#scientific-data-models-and-formats)<br>
+🕸️ [Scientific Meaning and Measurement](#scientific-meaning-and-measurement)<br>
+🧪 [Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools)<br>
+🔗 [Provenance and Research Objects](#provenance-and-research-objects)<br>
+🔎 [Data Discovery and Citation](#data-discovery-and-citation)<br>
+🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation)<br>
+🗂️ [Standards Registries and Communities](#standards-registries-and-communities)
 
 <a id="browse-by-task"></a>
 <a id="start-here"></a>
