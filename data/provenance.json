@@ -1,0 +1,27 @@
+{
+  "catalog_date": "2026-12-05",
+  "legacy_named_candidates": 104,
+  "canonical_entries": 108,
+  "consolidations": [
+    "DDI and DDI Lifecycle",
+    "NeXus and its tomography view",
+    "Allotrope framework and its ASM component view"
+  ],
+  "added_entries": [
+    "CoreMeta4Cat model (separate from NFDI4Cat consortium)",
+    "MIQE 2.0",
+    "MINSEQE",
+    "ASTM D4065-20",
+    "SciSchema.org",
+    "SchemaMiner"
+  ],
+  "scope": "Editorial taxonomy and concise catalog derived from earlier source-grounded analysis. Discovery leads are not promoted to completed comparisons.",
+  "inspiration": [
+    "https://github.com/jd-coderepos/awesome-oral-history-ai",
+    "https://github.com/jd-coderepos/awesome-scientific-peer-review"
+  ],
+  "source_data_sha256": {
+    "sources\\candidate-catalog.json": "91b247013aa1303956e767ae741cd3e2b8bdfeae5a83a462590005d14605691c",
+    "comparative-characterization\\comparative-evidence.csv": "65aca14dfee2639260f39dc28c4d33278196ac5863a5b4a535c2bb8f41e69313"
+  }
+}
