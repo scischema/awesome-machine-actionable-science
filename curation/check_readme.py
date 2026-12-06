@@ -46,6 +46,18 @@ def verify():
         if not desc.strip() or not re.search(r'[.!?](?:\s|$)', desc):
             errors.append(f'{name}: missing sentence description')
     errors.extend(f'Index entry lacks canonical description: {a}' for a in set(indexed) - {e[0] for e in entries})
+    # The complete domain/function index must cover the whole catalog, including
+    # resources whose roles extend beyond the original four example columns.
+    matrix_start = '<!-- domain-function-index:start -->'
+    matrix_end = '<!-- domain-function-index:end -->'
+    if text.count(matrix_start) != 1 or text.count(matrix_end) != 1:
+        errors.append('Expected one complete domain/function index block')
+    else:
+        matrix = text.split(matrix_start, 1)[1].split(matrix_end, 1)[0]
+        matrix_resources = set(re.findall(r'\]\(#(resource-[^)]+)\)', matrix))
+        canonical_resources = {e[0] for e in entries}
+        errors.extend(f'Domain/function index missing resource: {a}' for a in sorted(canonical_resources - matrix_resources))
+        errors.extend(f'Domain/function index has unknown resource: {a}' for a in sorted(matrix_resources - canonical_resources))
     displayed = re.search(r'all (\d+) resources', index)
     if not displayed or int(displayed[1]) != len(entries):
         errors.append('Displayed count differs from canonical entries')

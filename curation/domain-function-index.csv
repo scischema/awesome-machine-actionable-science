@@ -1,0 +1,264 @@
+resource_anchor,display_name,domains,function,classification_basis
+resource-apa-jars,APA JARS,psychology,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-astm-d4065,ASTM D4065,chemistry;engineering,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-fair4rs-principles,FAIR4RS Principles,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-miappe,MIAPPE,life,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-minseqe,MINSEQE,life,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-miqe-20,MIQE 2.0,life,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-model-cards,Model Cards,computing,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-rembi,REMBI,life,planning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-allotrope-framework,Allotrope Framework,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-core-scientific-metadata-model,CSMD,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-isa,ISA,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-research-graph-metamodel,Research Graph metamodel,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-scischemaorg,SciSchema.org,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-coremeta4cat,CoreMeta4Cat,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-crystallographic-information-framework,CIF,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-enzymeml,EnzymeML,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-nanomine,NanoMine,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-nexus,NeXus,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-nomad-metainfo,NOMAD Metainfo,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-open-reaction-database,Open Reaction Database,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-optimade,OPTIMADE,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-bids,BIDS,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-cdisc,CDISC,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-dicom,DICOM,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-mixs,MIxS,life;earth,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-ncbi-biosample,NCBI BioSample,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-neurodata-without-borders,NWB,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-nimads,NIMADS,psychology,models,Audit disciplines: Neuroscience; primary function follows canonical section
+resource-nfdi4health-metadata-schema,NFDI4Health schema,life,models,Audit disciplines: Clinical research; Epidemiology; primary function follows canonical section
+resource-ome-data-model,OME Data Model,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-ome-zarr,OME-Zarr,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-omop-common-data-model,OMOP Common Data Model,life,models,Audit disciplines: medicine; primary function follows canonical section
+resource-openehr,openEHR,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-openminds,openMINDS,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-sbml,SBML,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
+resource-usdm,USDM,life,models,Audit disciplines: Clinical research; primary function follows canonical section
+resource-cf-conventions,CF Conventions,earth,models,Released description and canonical disciplinary section: earth-and-environmental-sciences; primary function follows canonical section
+resource-darwin-core,Darwin Core,life;earth,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-ecological-metadata-language,EML,earth,models,Released description and canonical disciplinary section: earth-and-environmental-sciences; primary function follows canonical section
+resource-ecological-traitdata-standard,ETS,earth,meaning,Audit disciplines: Ecology; Biodiversity; primary function follows artifact role
+resource-efi-forecast-standards,EFI Forecast Standards,earth,models,Audit disciplines: Ecology; primary function follows canonical section
+resource-edm4hep,EDM4hep,physics,models,Released description and canonical disciplinary section: physics-and-astronomy; primary function follows canonical section
+resource-fits,FITS,physics,models,Released description and canonical disciplinary section: physics-and-astronomy; primary function follows canonical section
+resource-hepdata-submission-format,HEPData Submission Format,physics,models,Released description and canonical disciplinary section: physics-and-astronomy; primary function follows canonical section
+resource-ivoa-standards,IVOA Standards,physics,models,Released description and canonical disciplinary section: physics-and-astronomy; primary function follows canonical section
+resource-spase,SPASE,physics;earth,models,Audit disciplines: physics; astronomy; earth science; primary function follows canonical section
+resource-cessda-metadata-model,CMM,social,models,Audit disciplines: Social science; primary function follows canonical section
+resource-ddi,DDI,social;psychology;education,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-gsim,GSIM,social,models,Audit disciplines: Statistics; Social science; primary function follows canonical section
+resource-psych-ds,Psych-DS,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-question-and-test-interoperability,QTI,education;psychology,models,Audit disciplines: education; psychology; primary function follows canonical section
+resource-sdmx,SDMX,social,models,Audit disciplines: economics; social science; political science; primary function follows canonical section
+resource-functional-mock-up-interface,FMI,engineering,models,Audit disciplines: engineering; energy; primary function follows canonical section
+resource-modelica,Modelica,engineering,models,Audit disciplines: engineering; energy; primary function follows canonical section
+resource-mathml,MathML,mathematics,models,Audit disciplines: mathematics; primary function follows canonical section
+resource-omdoc,OMDoc,mathematics,models,Audit disciplines: Mathematics; primary function follows canonical section
+resource-openmath,OpenMath,mathematics,models,Audit disciplines: mathematics; primary function follows canonical section
+resource-ao-cat,AO-Cat,humanities,meaning,Audit disciplines: Archaeology; Humanities; primary function follows artifact role
+resource-clarin-cmdi,CLARIN CMDI,humanities,models,Audit disciplines: humanities; linguistics; primary function follows canonical section
+resource-iiif-presentation-api,IIIF Presentation API,humanities,models,Audit disciplines: humanities; archaeology; primary function follows canonical section
+resource-linked-art,Linked Art,humanities,models,Audit disciplines: humanities; archaeology; primary function follows canonical section
+resource-tei,TEI,humanities,models,Audit disciplines: humanities; linguistics; primary function follows canonical section
+resource-agrovoc,AGROVOC,life;earth,meaning,Audit disciplines: agriculture; ecology; primary function follows canonical section
+resource-battinfo,BattINFO,chemistry;engineering,meaning,Audit disciplines: materials; chemistry; engineering; primary function follows canonical section
+resource-chemical-methods-ontology,CHMO,chemistry,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-cidoc-crm,CIDOC CRM,humanities,meaning,Audit disciplines: humanities; archaeology; primary function follows canonical section
+resource-cognitive-atlas,Cognitive Atlas,psychology,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-cognitive-paradigm-ontology,CogPO,psychology,meaning,Audit disciplines: psychology; neuroscience; primary function follows canonical section
+resource-crmsci,CRMsci,humanities;earth,meaning,Audit disciplines: archaeology; earth science; ecology; primary function follows canonical section
+resource-crmsoc,CRMsoc,humanities;social,meaning,Audit disciplines: Humanities; Social science; primary function follows canonical section
+resource-edam,EDAM,life;computing,meaning,Audit disciplines: biology; computing; primary function follows canonical section
+resource-elsst,ELSST,social;education,meaning,Audit disciplines: social science; political science; economics; education; primary function follows canonical section
+resource-emmo,EMMO,chemistry;engineering,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-envo,ENVO,earth;life,meaning,Audit disciplines: earth science; ecology; biology; primary function follows canonical section
+resource-gesis-variables-relations,Variables Relations vocabulary,social,meaning,Audit disciplines: Social science; primary function follows canonical section
+resource-hed,HED,psychology,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-hed-task-models,HED Task Models,psychology,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-iao,IAO,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-machine-learning-sailor-ontology,MLSO,computing,meaning,Audit disciplines: machine learning; computer science; primary function follows canonical section
+resource-metabus-taxonomy,metaBUS taxonomy,psychology,meaning,Audit disciplines: Psychology; primary function follows canonical section
+resource-metadata4ing,Metadata4Ing,engineering,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-mex,MEX,computing,meaning,Audit disciplines: Machine learning; primary function follows canonical section
+resource-ml-schema,ML-Schema,computing,meaning,Audit disciplines: Machine learning; primary function follows canonical section
+resource-obi,OBI,life,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-ontodm-core,OntoDM-core,computing,meaning,Audit disciplines: Machine learning; primary function follows canonical section
+resource-open-energy-ontology,OEO,engineering,meaning,Audit disciplines: energy; engineering; primary function follows canonical section
+resource-physci,PhySci,physics,meaning,Audit disciplines: physics; primary function follows canonical section
+resource-pmd-core-ontology,PMDco,chemistry;engineering,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-reac4cat,Reac4Cat,chemistry;engineering,meaning,Audit disciplines: chemistry; engineering; primary function follows canonical section
+resource-sio,SIO,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-smart-protocols,SMART Protocols,life,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-software-ontology,SWO,computing;life,meaning,Audit disciplines: Research software; Bioinformatics; primary function follows canonical section
+resource-sosassn,SOSA/SSN,across,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-the-world-avatar,The World Avatar,across,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-unified-astronomy-thesaurus,UAT,physics,meaning,Audit disciplines: astronomy; physics; primary function follows canonical section
+resource-ontology-of-units-of-measure,OM,across,meaning,Released description and canonical disciplinary section: quantities-and-measurement-units; primary function follows canonical section
+resource-qudt,QUDT,across,meaning,Released description and canonical disciplinary section: quantities-and-measurement-units; primary function follows canonical section
+resource-ucum,UCUM,across,meaning,Released description and canonical disciplinary section: quantities-and-measurement-units; primary function follows canonical section
+resource-cs-kg,CS-KG,computing,content,Audit disciplines: computer science; primary function follows canonical section
+resource-gnbr,GNBR,life,content,Audit disciplines: Biomedicine; primary function follows canonical section
+resource-indra-cogex,INDRA CoGEx,life,content,Audit disciplines: biology; medicine; primary function follows canonical section
+resource-matlitrecon,MatLitRecon,chemistry,content,Audit disciplines: Materials science; Catalysis; primary function follows canonical section
+resource-matkg,MatKG,chemistry,content,Audit disciplines: materials; chemistry; primary function follows canonical section
+resource-mged-kg,MGED-KG,chemistry,content,Audit disciplines: materials; primary function follows canonical section
+resource-multicat-kg,MultiCat-KG,chemistry,content,Audit disciplines: Chemistry; Catalysis; primary function follows canonical section
+resource-openbiodiv,OpenBiodiv,life;earth,content,Audit disciplines: biology; ecology; primary function follows canonical section
+resource-sciatlas,SciAtlas,across,content,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-semmeddb,SemMedDB,life,content,Audit disciplines: Biomedicine; primary function follows canonical section
+resource-gene-ontology-and-annotations,Gene Ontology and annotations,life,content,Audit disciplines: biology; primary function follows canonical section
+resource-gesis-kg,GESIS KG,social;education,content,Audit disciplines: social science; political science; economics; education; primary function follows canonical section
+resource-hetionet,Hetionet,life,content,Audit disciplines: biology; medicine; primary function follows canonical section
+resource-intelligence-task-ontology-and-knowledge-graph,ITO,computing,content,Audit disciplines: computer science; machine learning; primary function follows canonical section
+resource-lila,LiLa: Linking Latin,humanities,content,Audit disciplines: Linguistics; Humanities; primary function follows canonical section
+resource-mardi-knowledge-graph,MaRDI Knowledge Graph,mathematics;computing,content,Audit disciplines: Mathematics; Research software; primary function follows canonical section
+resource-mekg,MekG,chemistry,content,Audit disciplines: Materials science; primary function follows canonical section
+resource-molkg,MolKG,chemistry;computing,content,Audit disciplines: Chemistry; Machine learning; primary function follows canonical section
+resource-monarch-initiative,Monarch Initiative,life,content,Audit disciplines: biology; medicine; primary function follows canonical section
+resource-open-energy-knowledge-graph,OEKG,engineering,content,Audit disciplines: energy; engineering; primary function follows canonical section
+resource-orkg,ORKG,across,content,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-primekg,PrimeKG,life,content,Audit disciplines: medicine; biology; primary function follows canonical section
+resource-pubchemrdf,PubChemRDF,chemistry;life,content,Audit disciplines: chemistry; biology; primary function follows canonical section
+resource-reactome,Reactome,life,content,Audit disciplines: biology; medicine; primary function follows canonical section
+resource-spoke,SPOKE,life,content,Audit disciplines: Biomedicine; primary function follows canonical section
+resource-uniprot-rdf,UniProt RDF,life,content,Audit disciplines: biology; primary function follows canonical section
+resource-brainmap,BrainMap,psychology,content,Audit disciplines: Neuroscience; primary function follows canonical section
+resource-cooperation-databank,CoDa,psychology;social,content,Audit disciplines: psychology; social science; economics; primary function follows canonical section
+resource-neuroquery,NeuroQuery,psychology,content,Audit disciplines: neuroscience; psychology; primary function follows canonical section
+resource-neurostore,Neurostore / Compose,psychology,methods,Audit disciplines: Neuroscience; primary function follows artifact role
+resource-neurosynth,Neurosynth,psychology,content,Audit disciplines: neuroscience; psychology; primary function follows canonical section
+resource-neurovault,NeuroVault,psychology,content,Audit disciplines: Neuroscience; primary function follows canonical section
+resource-nimare,NiMARE,psychology,methods,Audit disciplines: neuroscience; psychology; primary function follows artifact role
+resource-psychopen-cama,PsychOpen CAMA,psychology,content,Audit disciplines: psychology; primary function follows canonical section
+resource-scier,SciER,computing,content,Audit disciplines: computer science; primary function follows canonical section
+resource-scierc,SciERC,computing,content,Audit disciplines: computer science; primary function follows canonical section
+resource-scifact,SciFact,life;computing,content,Audit disciplines: medicine; biology; computer science; primary function follows canonical section
+resource-somesci,SoMeSci,across,content,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-european-question-bank,EQB,social,content,Audit disciplines: Social science; primary function follows canonical section
+resource-european-social-survey,ESS,social,content,Audit disciplines: Social science; primary function follows canonical section
+resource-ipums-international,IPUMS International,social,content,Audit disciplines: social science; economics; political science; primary function follows canonical section
+resource-missy,MISSY,social,content,Audit disciplines: social science; economics; primary function follows canonical section
+resource-questionlink,QuestionLink,social,content,Audit disciplines: social science; political science; primary function follows canonical section
+resource-solid-state-synthesis-dataset,Solid-state synthesis dataset,chemistry,content,Audit disciplines: Materials science; Chemistry; primary function follows canonical section
+resource-solution-synthesis-dataset,Solution-synthesis dataset,chemistry,content,Audit disciplines: Materials science; Chemistry; primary function follows canonical section
+resource-treatmentbank,TreatmentBank,earth;life,content,Audit disciplines: ecology; biology; primary function follows canonical section
+resource-zis,ZIS,social;psychology;education,content,Audit disciplines: social science; psychology; education; primary function follows canonical section
+resource-mathhub,MathHub,mathematics,content,Audit disciplines: Mathematics; primary function follows canonical section
+resource-mathlib,Mathlib,mathematics;computing,content,Audit disciplines: mathematics; computer science; primary function follows canonical section
+resource-mizar-mathematical-library,MML,mathematics,content,Audit disciplines: Mathematics; primary function follows canonical section
+resource-mmlkg,MMLKG,mathematics,content,Audit disciplines: mathematics; primary function follows canonical section
+resource-bel,BEL,life,models,Audit disciplines: Biomedicine; primary function follows artifact role
+resource-crminf,CRMinf,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-evidence-and-conclusion-ontology,ECO,life,meaning,Audit disciplines: biology; medicine; primary function follows canonical section
+resource-micropublications,Micropublications,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-sepio,SEPIO,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-swan,SWAN,life,meaning,Audit disciplines: Biomedicine; Scholarly communication; primary function follows canonical section
+resource-credit,CRediT,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows artifact role
+resource-jats,JATS,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-rash,RASH,across,models,Scholarly communication across disciplines; primary function follows canonical section
+resource-spar-ontologies,SPAR Ontologies,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows artifact role
+resource-web-annotation-data-model,Web Annotation Data Model,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-autoprotocol,Autoprotocol,across,methods,Released description and canonical disciplinary section: laboratory-protocols-and-automation; primary function follows canonical section
+resource-labop,LabOP,across,methods,Released description and canonical disciplinary section: laboratory-protocols-and-automation; primary function follows canonical section
+resource-sila-2,SiLA 2,across,methods,Released description and canonical disciplinary section: laboratory-protocols-and-automation; primary function follows canonical section
+resource-xdl,XDL,chemistry,methods,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-aiida,AiiDA,across,methods,Released description and canonical disciplinary section: computational-workflows; primary function follows canonical section
+resource-common-workflow-language,CWL,across,methods,Released description and canonical disciplinary section: computational-workflows; primary function follows canonical section
+resource-dockstore,Dockstore,life;computing,methods,Audit disciplines: Bioinformatics; Research software; primary function follows canonical section
+resource-reana,REANA,physics,methods,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-sed-ml,SED-ML,life,methods,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-chemotion,Chemotion,chemistry,methods,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-experiment-factory-library,Experiment Factory Library,psychology,methods,Audit disciplines: Psychology; Behavioral science; primary function follows canonical section
+resource-protocolsio,protocols.io,across,methods,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-biotoolsschema,biotoolsSchema,life;computing,models,Audit disciplines: biology; computing; primary function follows canonical section
+resource-citation-file-format,CFF,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-codemeta,CodeMeta,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-datadesc,DataDesc,computing;engineering,models,Audit disciplines: computing; engineering; energy; primary function follows canonical section
+resource-mlflow-tracking,MLflow Tracking,computing,methods,Audit disciplines: Machine learning; Research software; primary function follows artifact role
+resource-ga4gh-apis,GA4GH execution and registry APIs,life;computing,methods,Audit disciplines: biology; computing; primary function follows canonical section
+resource-bio-tools,bio.tools,life;computing,discovery,Audit disciplines: biology; computing; primary function follows canonical section
+resource-gesis-methods-hub,GESIS Methods Hub,social;computing,discovery,Audit disciplines: social science; computing; primary function follows canonical section
+resource-openml,OpenML,computing,discovery,Audit disciplines: machine learning; computer science; primary function follows canonical section
+resource-research-software-directory,Research Software Directory,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-softwarekg,SoftwareKG,social;life;computing,content,Audit disciplines: social science; medicine; computing; primary function follows artifact role
+resource-somef,SOMEF,computing,discovery,Audit disciplines: Research software; primary function follows canonical section
+resource-workflowhub,WorkflowHub,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-rrid,RRID,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-software-heritage,Software Heritage,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-swhid,SWHID,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-binder,Binder,across,methods,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-guix-hpc,Guix-HPC,computing,methods,Audit disciplines: Research software; High-performance computing; primary function follows canonical section
+resource-reprozip,ReproZip,across,methods,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-biocompute-objects,BioCompute Objects,life,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-cern-analysis-preservation,CERN Analysis Preservation,physics,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-combine-archive,COMBINE Archive,life,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-nanopublications,Nanopublications,across,provenance,Released description and canonical disciplinary section: provenance-and-research-objects; primary function follows canonical section
+resource-opmw,OPMW,across,provenance,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-p-plan,P-Plan,across,provenance,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-prov-o,PROV-O,across,provenance,Released description and canonical disciplinary section: provenance-and-research-objects; primary function follows canonical section
+resource-ro-crate,RO-Crate,across,provenance,Released description and canonical disciplinary section: provenance-and-research-objects; primary function follows canonical section
+resource-workflow-run-ro-crate,Workflow Run RO-Crate,across,provenance,Released description and canonical disciplinary section: provenance-and-research-objects; primary function follows canonical section
+resource-bioschemas,Bioschemas,life,models,Released description/scope; legacy audit section label resolved; primary function follows artifact role
+resource-cessda-data-catalogue,CESSDA Data Catalogue,social,discovery,Audit disciplines: Social science; primary function follows canonical section
+resource-croissant,Croissant,computing,models,Released description/scope; legacy audit section label resolved; primary function follows artifact role
+resource-data-tag-suite,DATS,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-datacite-metadata-schema,DataCite Metadata Schema,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-dcat,DCAT,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-dublin-core-terms,Dublin Core Terms,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-earthchem,EarthChem,earth,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-icpsr-metadata-exports,ICPSR Metadata Exports,social,discovery,Audit disciplines: Social science; primary function follows canonical section
+resource-nfdi4earth-knowledge-hub,NFDI4Earth Knowledge Hub,earth,discovery,Audit disciplines: Earth science; primary function follows canonical section
+resource-psycharchives,PsychArchives,psychology;social,discovery,Audit disciplines: psychology; social science; primary function follows canonical section
+resource-schemaorg,Schema.org,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-science-on-schemaorg-soso,SOSO,across,models,Released description and canonical disciplinary section: data-discovery-and-citation; primary function follows artifact role
+resource-aminer-citation-networks,AMiner Citation Networks,computing,discovery,Audit disciplines: Computer science; Scholarly communication; primary function follows canonical section
+resource-datacite-pid-graph,DataCite PID Graph,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-inspire-hep-api,INSPIRE-HEP API,physics,discovery,Audit disciplines: Physics; Scholarly communication; primary function follows canonical section
+resource-openaire-graph,OpenAIRE Graph,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-openalex,OpenAlex,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-opencitations,OpenCitations,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-orcid,ORCID,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-psychporta,PsychPorta,psychology,discovery,Audit disciplines: Psychology; primary function follows canonical section
+resource-pubmed-knowledge-graph-2-0,PubMed Knowledge Graph 2.0,life,discovery,Audit disciplines: medicine; biology; primary function follows canonical section
+resource-research-organization-registry,ROR,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-scholarlydata,ScholarlyData,computing,discovery,Audit disciplines: Computer science; Scholarly communication; primary function follows canonical section
+resource-scholia,Scholia,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-scholix-scholexplorer,Scholix / ScholeXplorer,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-scix-ads,SciX/ADS,physics;earth,discovery,Audit disciplines: Astronomy; Earth science; Physics; primary function follows canonical section
+resource-skg-if,SKG-IF,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows artifact role
+resource-semantic-scholar-academic-graph,Semantic Scholar Academic Graph,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-semopenalex,SemOpenAlex,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-cedar,CEDAR,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-fuji,F-UJI,across,validation,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-fair-evaluator,FAIR Evaluator,across,validation,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-json-schema,JSON Schema,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-json-ld,JSON-LD,across,models,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows artifact role
+resource-linkml,LinkML,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-nist-materials-data-curation-system,MDCS,chemistry,validation,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-ontogen,OntoGen,across,validation,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-orkg-templates,ORKG Templates,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-pyshacl,pySHACL,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-schemaminer,SchemaMiner,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-shacl,SHACL,across,validation,Released description and canonical disciplinary section: schema-authoring-and-validation; primary function follows canonical section
+resource-common-madmp-api,Common maDMP API,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-data-stewardship-wizard,Data Stewardship Wizard,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-dmponline,DMPonline,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-dmptool,DMPTool,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-gsbpm,GSBPM,social,planning,Audit disciplines: Statistics; Social science; primary function follows canonical section
+resource-osf-registrations,OSF Registrations,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-prp-quant,PRP-QUANT,psychology,planning,Audit disciplines: Psychology; primary function follows canonical section
+resource-rda-dmp-common-standard,RDA DMP Common Standard,across,planning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-agroportal,AgroPortal,life;earth,discovery,Audit disciplines: agriculture; biology; primary function follows canonical section
+resource-cessda-vocabulary-service,CESSDA Vocabulary Service,social;education,discovery,Audit disciplines: social science; economics; political science; education; primary function follows canonical section
+resource-dcmi-metadata-standards-index,DCMI Metadata Standards Index,across,discovery,Released description and canonical disciplinary section: registries-and-ontology-portals; primary function follows canonical section
+resource-fairsharing,FAIRsharing,across,discovery,Released description and canonical disciplinary section: registries-and-ontology-portals; primary function follows canonical section
+resource-kg-registry,KG-Registry,across,discovery,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
+resource-matportal,MatPortal,chemistry,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-obo-foundry,OBO Foundry,life,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-rda-metadata-standards-catalog,RDA Metadata Standards Catalog,across,discovery,Released description and canonical disciplinary section: registries-and-ontology-portals; primary function follows canonical section
+resource-zpid-vocabularies,ZPID Vocabularies,psychology,discovery,Audit disciplines: psychology; primary function follows canonical section
+resource-nfdi-matwerk,NFDI-MatWerk,chemistry;engineering,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-nfdi4cat,NFDI4Cat,chemistry,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-nfdi4chem,NFDI4Chem,chemistry,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-nfdi4ing,NFDI4Ing,engineering,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section

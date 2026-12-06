@@ -4,62 +4,13 @@
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
 
-**Choose your route:** [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [Start Here](#start-here) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
+**Choose your route:** [Start Here](#start-here) · [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
 
 <a id="contents"></a>
 
 ## 📑 Contents
 
-🎯 [Browse by Purpose](#browse-by-purpose) · 📊 [Domain Matrix](#landscape-matrix) · 🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
-
-| Describe and connect research | Reuse and manage research |
-| --- | --- |
-| 📋 [Reporting Guidelines](#reporting-guidelines) | 🧪 [Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools) |
-| 🧩 [Scientific Data Models and Formats](#scientific-data-models-and-formats) | 💻 [Research Software, Computational Methods, and Interfaces](#research-software-methods-and-interfaces) |
-| 🕸️ [Scientific Meaning and Measurement](#scientific-meaning-and-measurement) | 🔎 [Data Discovery and Citation](#data-discovery-and-citation) |
-| 🌐 [Scientific Knowledge Graphs and Structured Findings](#scientific-knowledge-graphs-and-structured-findings) | 🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation) |
-| 💬 [Scientific Claims, Evidence, and Semantic Publishing](#claims-evidence-and-semantic-publishing) | 🗓️ [Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) |
-| 🔗 [Provenance and Research Objects](#provenance-and-research-objects) | 🗂️ [Standards Registries and Communities](#standards-registries-and-communities) |
-
-<a id="landscape-map"></a>
-<a id="browse-by-purpose"></a>
-
-## 🎯 Browse by Purpose
-
-Choose what you need to do. Each panel links to the relevant parts of the list.
-
-| Describe and check records | Find, use, and share research |
-| --- | --- |
-| **🧩 Structure a research record**<br>Choose the fields for an experiment, observation, or dataset.<br>→ [Schemas and data models](#scientific-data-models-and-formats) | **🌐 Find structured scientific knowledge**<br>Browse scientific relationships, curated datasets, and findings from studies.<br>→ [Graphs and findings](#scientific-knowledge-graphs-and-structured-findings) · [Claims and evidence](#claims-evidence-and-semantic-publishing) |
-| **🕸️ Define terms and units**<br>Use consistent terms for materials, methods, quantities, and units.<br>→ [Vocabularies and units](#scientific-meaning-and-measurement) | **🧪 Run and document research**<br>Specify procedures, run analyses, and record how results were produced.<br>→ [Protocols and workflows](#protocols-workflows-and-laboratory-tools) · [Research software](#research-software-methods-and-interfaces) · [Provenance](#provenance-and-research-objects) |
-| **✅ Check a record**<br>Check required fields, datatypes, and allowed values.<br>→ [Schemas and validation](#schema-authoring-and-validation) | **🔎 Find and share research outputs**<br>Locate and publish data, software, and other artifacts with reusable metadata.<br>→ [Discovery and citation](#data-discovery-and-citation) |
-
-<a id="landscape-matrix"></a>
-
-## 📊 Domain × Function
-
-Selected examples link to their entries below. Domains are grouped for a compact overview; the [full domain index](#browse-by-domain) provides more starting points. **—** means no example was selected for that cell.
-
-| Domain | [Models & formats](#scientific-data-models-and-formats) | [Meaning & units](#scientific-meaning-and-measurement) | [Structured content](#scientific-knowledge-graphs-and-structured-findings) | [Methods & workflows](#protocols-workflows-and-laboratory-tools) |
-| --- | --- | --- | --- | --- |
-| 🌐 Across disciplines | [ISA](#resource-isa) | [SIO](#resource-sio) | [ORKG](#resource-orkg) | [CWL](#resource-common-workflow-language) |
-| ⚗️ Chemistry & materials | [CIF](#resource-crystallographic-information-framework) | [CHMO](#resource-chemical-methods-ontology) | [MekG](#resource-mekg) | [XDL](#resource-xdl) |
-| ⚙️ Engineering & energy | [FMI](#resource-functional-mock-up-interface) | [OEO](#resource-open-energy-ontology) | [OEKG](#resource-open-energy-knowledge-graph) | [Modelica](#resource-modelica) |
-| 🧬 Life & health sciences | [USDM](#resource-usdm) | [OBI](#resource-obi) | [Reactome](#resource-reactome) | [LabOP](#resource-labop) |
-| 🧠 Psychology & neuroscience | [BIDS](#resource-bids) | [CogPO](#resource-cognitive-paradigm-ontology) | [CoDa](#resource-cooperation-databank) | [Neurostore / Compose](#resource-neurostore) |
-| ⚛️ Physics & astronomy | [FITS](#resource-fits) | [UAT](#resource-unified-astronomy-thesaurus) | [INSPIRE-HEP](#resource-inspire-hep-api) | [REANA](#resource-reana) |
-| 🌍 Earth, ecology & biodiversity | [EML](#resource-ecological-metadata-language) | [ENVO](#resource-envo) | [OpenBiodiv](#resource-openbiodiv) | [EFI Forecast Standards](#resource-efi-forecast-standards) |
-| 👥 Social & statistical sciences | [DDI](#resource-ddi) | [ELSST](#resource-elsst) | [GESIS KG](#resource-gesis-kg) | [QuestionLink](#resource-questionlink) |
-| 🎓 Education & measurement | [QTI](#resource-question-and-test-interoperability) | [ELSST](#resource-elsst) | [ZIS](#resource-zis) | — |
-| ∑ Mathematics | [OMDoc](#resource-omdoc) | [OpenMath](#resource-openmath) | [MMLKG](#resource-mmlkg) | [Mathlib](#resource-mathlib) |
-| 🏛️ Humanities & linguistics | [TEI](#resource-tei) | [CIDOC CRM](#resource-cidoc-crm) | [LiLa](#resource-lila) | — |
-| 💻 Computing & machine learning | [Croissant](#resource-croissant) | [MLSO](#resource-machine-learning-sailor-ontology) | [CS-KG](#resource-cs-kg) | [MLflow Tracking](#resource-mlflow-tracking) |
-
-Structured content includes scientific records, curated collections, and scholarly metadata. Each example illustrates one role; resources can support additional functions.
-
-**Across every domain:** [Validation](#schema-authoring-and-validation) · [Provenance & packaging](#provenance-and-research-objects) · [Discovery & citation](#data-discovery-and-citation) · [Standards & communities](#standards-registries-and-communities)
-
-[🌱 Question-led guide](#start-here) · [📚 Full resource list](#reporting-guidelines) · [🔤 A–Z index](#a-z-index)
+🌱 [Start Here](#start-here) · 🎯 [Browse by Purpose](#browse-by-purpose) · 📊 [Domain Matrix](#landscape-matrix) · 🧭 [Find Resources](#find-resources)
 
 <a id="browse-by-task"></a>
 <a id="start-here"></a>
@@ -85,6 +36,71 @@ Start with the question you need to answer. The examples illustrate complementar
 | How can I share a research plan? | Structured registration templates or interoperable data management plans. | [OSF Registrations](#resource-osf-registrations) for study intentions; [RDA DMP Common Standard](#resource-rda-dmp-common-standard) for stewardship records.<br>→ [🗓️ Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) |
 
 **How the pieces fit:** a reporting guideline identifies information to capture; a scientific data model structures it; a vocabulary supplies shared terms; a validator checks encoded constraints. Protocols, provenance, and discovery metadata support execution, traceability, and reuse.
+
+<a id="landscape-map"></a>
+<a id="browse-by-purpose"></a>
+
+## 🎯 Browse by Purpose
+
+Choose what you need to do. Each panel links to the relevant parts of the list.
+
+| Describe and check records | Find, use, and share research |
+| --- | --- |
+| **🧩 Plan and describe research**<br>Decide what to report and how to structure your records.<br>📋 [Reporting Guidelines](#reporting-guidelines)<br>🧩 [Scientific Data Models and Formats](#scientific-data-models-and-formats)<br>🗓️ [Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) | **🌐 Find structured scientific knowledge**<br>Browse scientific relationships, curated datasets, and findings from studies.<br>🌐 [Scientific Knowledge Graphs and Structured Findings](#scientific-knowledge-graphs-and-structured-findings)<br>💬 [Scientific Claims, Evidence, and Semantic Publishing](#claims-evidence-and-semantic-publishing) |
+| **🕸️ Define terms and units**<br>Use consistent terms for materials, methods, quantities, and units.<br>🕸️ [Scientific Meaning and Measurement](#scientific-meaning-and-measurement) | **🧪 Run and document research**<br>Specify procedures, run analyses, and record how results were produced.<br>🧪 [Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools)<br>💻 [Research Software, Computational Methods, and Interfaces](#research-software-methods-and-interfaces)<br>🔗 [Provenance and Research Objects](#provenance-and-research-objects) |
+| **✅ Check a record**<br>Check required fields, datatypes, and allowed values.<br>🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation) | **🔎 Find and share research outputs**<br>Locate and publish data, software, and other artifacts with reusable metadata.<br>🔎 [Data Discovery and Citation](#data-discovery-and-citation)<br>🗂️ [Standards Registries and Communities](#standards-registries-and-communities) |
+
+<a id="landscape-matrix"></a>
+
+## 📊 Domain × Function
+
+<!-- domain-function-index:start -->
+All **263 resources** are indexed below by their primary function. Resources with several documented domains can appear in more than one row; **Across disciplines** applies throughout. **—** marks an empty cell in this index.
+
+**Jump to:** [Models, meaning, content, and methods](#matrix-research) · [Reporting, validation, provenance, and discovery](#matrix-support)
+
+<a id="matrix-research"></a>
+
+### Models, meaning, content, and methods
+
+| Domain | [Models & formats](#scientific-data-models-and-formats) | [Meaning & units](#scientific-meaning-and-measurement) | [Structured content](#scientific-knowledge-graphs-and-structured-findings) | [Methods & software](#research-software-methods-and-interfaces) |
+| --- | --- | --- | --- | --- |
+| 🌐 Across disciplines | [Allotrope Framework](#resource-allotrope-framework)<br>[CFF](#resource-citation-file-format)<br>[CodeMeta](#resource-codemeta)<br>[CSMD](#resource-core-scientific-metadata-model)<br>[DATS](#resource-data-tag-suite)<br>[DataCite Metadata Schema](#resource-datacite-metadata-schema)<br>[DCAT](#resource-dcat)<br>[Dublin Core Terms](#resource-dublin-core-terms)<br>[ISA](#resource-isa)<br>[JATS](#resource-jats)<br>[JSON-LD](#resource-json-ld)<br>[RASH](#resource-rash)<br>[Research Graph metamodel](#resource-research-graph-metamodel)<br>[Schema.org](#resource-schemaorg)<br>[SOSO](#resource-science-on-schemaorg-soso)<br>[SKG-IF](#resource-skg-if)<br>[SciSchema.org](#resource-scischemaorg)<br>[Web Annotation Data Model](#resource-web-annotation-data-model) | [CRediT](#resource-credit)<br>[CRMinf](#resource-crminf)<br>[IAO](#resource-iao)<br>[Micropublications](#resource-micropublications)<br>[OM](#resource-ontology-of-units-of-measure)<br>[QUDT](#resource-qudt)<br>[SEPIO](#resource-sepio)<br>[SIO](#resource-sio)<br>[SOSA/SSN](#resource-sosassn)<br>[SPAR Ontologies](#resource-spar-ontologies)<br>[The World Avatar](#resource-the-world-avatar)<br>[UCUM](#resource-ucum) | [ORKG](#resource-orkg)<br>[SciAtlas](#resource-sciatlas)<br>[SoMeSci](#resource-somesci) | [AiiDA](#resource-aiida)<br>[Autoprotocol](#resource-autoprotocol)<br>[Binder](#resource-binder)<br>[CWL](#resource-common-workflow-language)<br>[LabOP](#resource-labop)<br>[protocols.io](#resource-protocolsio)<br>[ReproZip](#resource-reprozip)<br>[SiLA 2](#resource-sila-2) |
+| ⚗️ Chemistry & materials | [CoreMeta4Cat](#resource-coremeta4cat)<br>[CIF](#resource-crystallographic-information-framework)<br>[EnzymeML](#resource-enzymeml)<br>[NanoMine](#resource-nanomine)<br>[NeXus](#resource-nexus)<br>[NOMAD Metainfo](#resource-nomad-metainfo)<br>[Open Reaction Database](#resource-open-reaction-database)<br>[OPTIMADE](#resource-optimade) | [BattINFO](#resource-battinfo)<br>[CHMO](#resource-chemical-methods-ontology)<br>[EMMO](#resource-emmo)<br>[PMDco](#resource-pmd-core-ontology)<br>[Reac4Cat](#resource-reac4cat) | [MekG](#resource-mekg)<br>[MatLitRecon](#resource-matlitrecon)<br>[MatKG](#resource-matkg)<br>[MGED-KG](#resource-mged-kg)<br>[MolKG](#resource-molkg)<br>[MultiCat-KG](#resource-multicat-kg)<br>[PubChemRDF](#resource-pubchemrdf)<br>[Solid-state synthesis dataset](#resource-solid-state-synthesis-dataset)<br>[Solution-synthesis dataset](#resource-solution-synthesis-dataset) | [Chemotion](#resource-chemotion)<br>[XDL](#resource-xdl) |
+| ⚙️ Engineering & energy | [DataDesc](#resource-datadesc)<br>[FMI](#resource-functional-mock-up-interface)<br>[Modelica](#resource-modelica) | [BattINFO](#resource-battinfo)<br>[EMMO](#resource-emmo)<br>[Metadata4Ing](#resource-metadata4ing)<br>[OEO](#resource-open-energy-ontology)<br>[PMDco](#resource-pmd-core-ontology)<br>[Reac4Cat](#resource-reac4cat) | [OEKG](#resource-open-energy-knowledge-graph) | — |
+| 🧬 Life & health sciences | [BEL](#resource-bel)<br>[Bioschemas](#resource-bioschemas)<br>[biotoolsSchema](#resource-biotoolsschema)<br>[CDISC](#resource-cdisc)<br>[Darwin Core](#resource-darwin-core)<br>[DICOM](#resource-dicom)<br>[MIxS](#resource-mixs)<br>[NCBI BioSample](#resource-ncbi-biosample)<br>[NFDI4Health schema](#resource-nfdi4health-metadata-schema)<br>[OME Data Model](#resource-ome-data-model)<br>[OME-Zarr](#resource-ome-zarr)<br>[OMOP Common Data Model](#resource-omop-common-data-model)<br>[openEHR](#resource-openehr)<br>[SBML](#resource-sbml)<br>[USDM](#resource-usdm) | [AGROVOC](#resource-agrovoc)<br>[EDAM](#resource-edam)<br>[ENVO](#resource-envo)<br>[ECO](#resource-evidence-and-conclusion-ontology)<br>[OBI](#resource-obi)<br>[SMART Protocols](#resource-smart-protocols)<br>[SWO](#resource-software-ontology)<br>[SWAN](#resource-swan) | [Gene Ontology and annotations](#resource-gene-ontology-and-annotations)<br>[GNBR](#resource-gnbr)<br>[Hetionet](#resource-hetionet)<br>[INDRA CoGEx](#resource-indra-cogex)<br>[Monarch Initiative](#resource-monarch-initiative)<br>[OpenBiodiv](#resource-openbiodiv)<br>[PrimeKG](#resource-primekg)<br>[PubChemRDF](#resource-pubchemrdf)<br>[Reactome](#resource-reactome)<br>[SciFact](#resource-scifact)<br>[SemMedDB](#resource-semmeddb)<br>[SoftwareKG](#resource-softwarekg)<br>[SPOKE](#resource-spoke)<br>[TreatmentBank](#resource-treatmentbank)<br>[UniProt RDF](#resource-uniprot-rdf) | [Dockstore](#resource-dockstore)<br>[GA4GH execution and registry APIs](#resource-ga4gh-apis)<br>[SED-ML](#resource-sed-ml) |
+| 🧠 Psychology & neuroscience | [BIDS](#resource-bids)<br>[DDI](#resource-ddi)<br>[NWB](#resource-neurodata-without-borders)<br>[NIMADS](#resource-nimads)<br>[openMINDS](#resource-openminds)<br>[Psych-DS](#resource-psych-ds)<br>[QTI](#resource-question-and-test-interoperability) | [Cognitive Atlas](#resource-cognitive-atlas)<br>[CogPO](#resource-cognitive-paradigm-ontology)<br>[HED](#resource-hed)<br>[HED Task Models](#resource-hed-task-models)<br>[metaBUS taxonomy](#resource-metabus-taxonomy) | [BrainMap](#resource-brainmap)<br>[CoDa](#resource-cooperation-databank)<br>[NeuroQuery](#resource-neuroquery)<br>[Neurosynth](#resource-neurosynth)<br>[NeuroVault](#resource-neurovault)<br>[PsychOpen CAMA](#resource-psychopen-cama)<br>[ZIS](#resource-zis) | [Experiment Factory Library](#resource-experiment-factory-library)<br>[Neurostore / Compose](#resource-neurostore)<br>[NiMARE](#resource-nimare) |
+| ⚛️ Physics & astronomy | [EDM4hep](#resource-edm4hep)<br>[FITS](#resource-fits)<br>[HEPData Submission Format](#resource-hepdata-submission-format)<br>[IVOA Standards](#resource-ivoa-standards)<br>[SPASE](#resource-spase) | [PhySci](#resource-physci)<br>[UAT](#resource-unified-astronomy-thesaurus) | — | [REANA](#resource-reana) |
+| 🌍 Earth, ecology & biodiversity | [CF Conventions](#resource-cf-conventions)<br>[Darwin Core](#resource-darwin-core)<br>[EML](#resource-ecological-metadata-language)<br>[EFI Forecast Standards](#resource-efi-forecast-standards)<br>[MIxS](#resource-mixs)<br>[SPASE](#resource-spase) | [AGROVOC](#resource-agrovoc)<br>[CRMsci](#resource-crmsci)<br>[ETS](#resource-ecological-traitdata-standard)<br>[ENVO](#resource-envo) | [OpenBiodiv](#resource-openbiodiv)<br>[TreatmentBank](#resource-treatmentbank) | — |
+| 👥 Social & statistical sciences | [CMM](#resource-cessda-metadata-model)<br>[DDI](#resource-ddi)<br>[GSIM](#resource-gsim)<br>[SDMX](#resource-sdmx) | [CRMsoc](#resource-crmsoc)<br>[ELSST](#resource-elsst)<br>[Variables Relations vocabulary](#resource-gesis-variables-relations) | [CoDa](#resource-cooperation-databank)<br>[EQB](#resource-european-question-bank)<br>[ESS](#resource-european-social-survey)<br>[GESIS KG](#resource-gesis-kg)<br>[IPUMS International](#resource-ipums-international)<br>[MISSY](#resource-missy)<br>[QuestionLink](#resource-questionlink)<br>[SoftwareKG](#resource-softwarekg)<br>[ZIS](#resource-zis) | — |
+| 🎓 Education & measurement | [DDI](#resource-ddi)<br>[QTI](#resource-question-and-test-interoperability) | [ELSST](#resource-elsst) | [GESIS KG](#resource-gesis-kg)<br>[ZIS](#resource-zis) | — |
+| ∑ Mathematics | [MathML](#resource-mathml)<br>[OMDoc](#resource-omdoc)<br>[OpenMath](#resource-openmath) | — | [MaRDI Knowledge Graph](#resource-mardi-knowledge-graph)<br>[MathHub](#resource-mathhub)<br>[Mathlib](#resource-mathlib)<br>[MML](#resource-mizar-mathematical-library)<br>[MMLKG](#resource-mmlkg) | — |
+| 🏛️ Humanities & linguistics | [CLARIN CMDI](#resource-clarin-cmdi)<br>[IIIF Presentation API](#resource-iiif-presentation-api)<br>[Linked Art](#resource-linked-art)<br>[TEI](#resource-tei) | [AO-Cat](#resource-ao-cat)<br>[CIDOC CRM](#resource-cidoc-crm)<br>[CRMsci](#resource-crmsci)<br>[CRMsoc](#resource-crmsoc) | [LiLa: Linking Latin](#resource-lila) | — |
+| 💻 Computing & machine learning | [biotoolsSchema](#resource-biotoolsschema)<br>[Croissant](#resource-croissant)<br>[DataDesc](#resource-datadesc) | [EDAM](#resource-edam)<br>[MLSO](#resource-machine-learning-sailor-ontology)<br>[MEX](#resource-mex)<br>[ML-Schema](#resource-ml-schema)<br>[OntoDM-core](#resource-ontodm-core)<br>[SWO](#resource-software-ontology) | [CS-KG](#resource-cs-kg)<br>[ITO](#resource-intelligence-task-ontology-and-knowledge-graph)<br>[MaRDI Knowledge Graph](#resource-mardi-knowledge-graph)<br>[Mathlib](#resource-mathlib)<br>[MolKG](#resource-molkg)<br>[SciER](#resource-scier)<br>[SciERC](#resource-scierc)<br>[SciFact](#resource-scifact)<br>[SoftwareKG](#resource-softwarekg) | [Dockstore](#resource-dockstore)<br>[GA4GH execution and registry APIs](#resource-ga4gh-apis)<br>[Guix-HPC](#resource-guix-hpc)<br>[MLflow Tracking](#resource-mlflow-tracking) |
+
+<a id="matrix-support"></a>
+
+### Reporting, validation, provenance, and discovery
+
+| Domain | [Reporting](#reporting-guidelines) & [planning](#research-planning-and-data-management) | [Authoring & validation](#schema-authoring-and-validation) | [Provenance & packaging](#provenance-and-research-objects) | [Discovery](#data-discovery-and-citation) & [communities](#standards-registries-and-communities) |
+| --- | --- | --- | --- | --- |
+| 🌐 Across disciplines | [Common maDMP API](#resource-common-madmp-api)<br>[Data Stewardship Wizard](#resource-data-stewardship-wizard)<br>[DMPonline](#resource-dmponline)<br>[DMPTool](#resource-dmptool)<br>[FAIR4RS Principles](#resource-fair4rs-principles)<br>[OSF Registrations](#resource-osf-registrations)<br>[RDA DMP Common Standard](#resource-rda-dmp-common-standard) | [CEDAR](#resource-cedar)<br>[F-UJI](#resource-fuji)<br>[FAIR Evaluator](#resource-fair-evaluator)<br>[JSON Schema](#resource-json-schema)<br>[LinkML](#resource-linkml)<br>[OntoGen](#resource-ontogen)<br>[ORKG Templates](#resource-orkg-templates)<br>[pySHACL](#resource-pyshacl)<br>[SchemaMiner](#resource-schemaminer)<br>[SHACL](#resource-shacl) | [Nanopublications](#resource-nanopublications)<br>[OPMW](#resource-opmw)<br>[P-Plan](#resource-p-plan)<br>[PROV-O](#resource-prov-o)<br>[RO-Crate](#resource-ro-crate)<br>[Workflow Run RO-Crate](#resource-workflow-run-ro-crate) | [DataCite PID Graph](#resource-datacite-pid-graph)<br>[DCMI Metadata Standards Index](#resource-dcmi-metadata-standards-index)<br>[FAIRsharing](#resource-fairsharing)<br>[KG-Registry](#resource-kg-registry)<br>[OpenAIRE Graph](#resource-openaire-graph)<br>[OpenAlex](#resource-openalex)<br>[OpenCitations](#resource-opencitations)<br>[ORCID](#resource-orcid)<br>[RDA Metadata Standards Catalog](#resource-rda-metadata-standards-catalog)<br>[ROR](#resource-research-organization-registry)<br>[RRID](#resource-rrid)<br>[Research Software Directory](#resource-research-software-directory)<br>[Scholia](#resource-scholia)<br>[Scholix / ScholeXplorer](#resource-scholix-scholexplorer)<br>[Semantic Scholar Academic Graph](#resource-semantic-scholar-academic-graph)<br>[SemOpenAlex](#resource-semopenalex)<br>[Software Heritage](#resource-software-heritage)<br>[SWHID](#resource-swhid)<br>[WorkflowHub](#resource-workflowhub) |
+| ⚗️ Chemistry & materials | [ASTM D4065](#resource-astm-d4065) | [MDCS](#resource-nist-materials-data-curation-system) | — | [MatPortal](#resource-matportal)<br>[NFDI-MatWerk](#resource-nfdi-matwerk)<br>[NFDI4Cat](#resource-nfdi4cat)<br>[NFDI4Chem](#resource-nfdi4chem) |
+| ⚙️ Engineering & energy | [ASTM D4065](#resource-astm-d4065) | — | — | [NFDI-MatWerk](#resource-nfdi-matwerk)<br>[NFDI4Ing](#resource-nfdi4ing) |
+| 🧬 Life & health sciences | [MIAPPE](#resource-miappe)<br>[MINSEQE](#resource-minseqe)<br>[MIQE 2.0](#resource-miqe-20)<br>[REMBI](#resource-rembi) | — | [BioCompute Objects](#resource-biocompute-objects)<br>[COMBINE Archive](#resource-combine-archive) | [AgroPortal](#resource-agroportal)<br>[bio.tools](#resource-bio-tools)<br>[OBO Foundry](#resource-obo-foundry)<br>[PubMed Knowledge Graph 2.0](#resource-pubmed-knowledge-graph-2-0) |
+| 🧠 Psychology & neuroscience | [APA JARS](#resource-apa-jars)<br>[PRP-QUANT](#resource-prp-quant) | — | — | [PsychArchives](#resource-psycharchives)<br>[PsychPorta](#resource-psychporta)<br>[ZPID Vocabularies](#resource-zpid-vocabularies) |
+| ⚛️ Physics & astronomy | — | — | [CERN Analysis Preservation](#resource-cern-analysis-preservation) | [INSPIRE-HEP API](#resource-inspire-hep-api)<br>[SciX/ADS](#resource-scix-ads) |
+| 🌍 Earth, ecology & biodiversity | — | — | — | [AgroPortal](#resource-agroportal)<br>[EarthChem](#resource-earthchem)<br>[NFDI4Earth Knowledge Hub](#resource-nfdi4earth-knowledge-hub)<br>[SciX/ADS](#resource-scix-ads) |
+| 👥 Social & statistical sciences | [GSBPM](#resource-gsbpm) | — | — | [CESSDA Data Catalogue](#resource-cessda-data-catalogue)<br>[CESSDA Vocabulary Service](#resource-cessda-vocabulary-service)<br>[GESIS Methods Hub](#resource-gesis-methods-hub)<br>[ICPSR Metadata Exports](#resource-icpsr-metadata-exports)<br>[PsychArchives](#resource-psycharchives) |
+| 🎓 Education & measurement | — | — | — | [CESSDA Vocabulary Service](#resource-cessda-vocabulary-service) |
+| ∑ Mathematics | — | — | — | — |
+| 🏛️ Humanities & linguistics | — | — | — | — |
+| 💻 Computing & machine learning | [Model Cards](#resource-model-cards) | — | — | [AMiner Citation Networks](#resource-aminer-citation-networks)<br>[bio.tools](#resource-bio-tools)<br>[GESIS Methods Hub](#resource-gesis-methods-hub)<br>[OpenML](#resource-openml)<br>[ScholarlyData](#resource-scholarlydata)<br>[SOMEF](#resource-somef) |
+
+Each resource is placed under one primary function; its full entry may describe additional roles. Names link to the canonical descriptions below.
+<!-- domain-function-index:end -->
+
+[🌱 Question-led guide](#start-here) · [📚 Full resource list](#reporting-guidelines) · [🔤 A–Z index](#a-z-index)
 
 <a id="find-resources"></a>
 
