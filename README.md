@@ -109,7 +109,7 @@ Full names and common abbreviations appear together. Each link opens the resourc
 <details>
 <summary><strong>🏷️ Resource-type legend</strong> — what each symbol means</summary>
 
-Each entry has one or two type tags. Topic icons identify themes; scientific icons identify disciplinary subsections.
+Entries may include up to two type tags. Topic icons identify themes; scientific icons identify disciplinary subsections.
 
 | Tag | Resource type |
 | --- | --- |
@@ -347,20 +347,20 @@ Find established resources and the communities developing or coordinating them.
 
 ### 🗂️ Registries and Ontology Portals
 
-- <a id="resource-dcmi-metadata-standards-index"></a>[DCMI Metadata Standards Index](https://msi.dublincore.org/) - Index of metadata standards and related specifications for discovering reusable description approaches. 🗂️ `Registry`
-- <a id="resource-fairsharing"></a>[FAIRsharing](https://fairsharing.org/) - Registry connecting data and metadata standards with databases, policies, and research communities. 🗂️ `Registry`
-- <a id="resource-matportal"></a>[MatPortal](https://matportal.org/) - Portal for finding and exploring ontologies relevant to materials science. 🗂️ `Registry`
-- <a id="resource-obo-foundry"></a>[OBO Foundry](https://obofoundry.org/) - Coordinated collection of interoperable ontologies for biological and biomedical research. 🗂️ `Registry`
-- <a id="resource-rda-metadata-standards-catalog"></a>[RDA Metadata Standards Catalog](https://rdamsc.bath.ac.uk/) - Catalog of disciplinary metadata standards and the tools and organizations supporting them. 🗂️ `Registry`
+- <a id="resource-dcmi-metadata-standards-index"></a>[DCMI Metadata Standards Index](https://msi.dublincore.org/) - Index of metadata standards and related specifications for discovering reusable description approaches.
+- <a id="resource-fairsharing"></a>[FAIRsharing](https://fairsharing.org/) - Registry connecting data and metadata standards with databases, policies, and research communities.
+- <a id="resource-matportal"></a>[MatPortal](https://matportal.org/) - Portal for finding and exploring ontologies relevant to materials science.
+- <a id="resource-obo-foundry"></a>[OBO Foundry](https://obofoundry.org/) - Coordinated collection of interoperable ontologies for biological and biomedical research.
+- <a id="resource-rda-metadata-standards-catalog"></a>[RDA Metadata Standards Catalog](https://rdamsc.bath.ac.uk/) - Catalog of disciplinary metadata standards and the tools and organizations supporting them.
 
 <a id="disciplinary-communities"></a>
 
 ### 👥 Disciplinary Communities
 
-- <a id="resource-nfdi-matwerk"></a>[NFDI-MatWerk](https://nfdi-matwerk.de/) - Research data infrastructure community for materials science and engineering. 👥 `Community`
-- <a id="resource-nfdi4cat"></a>[NFDI4Cat](https://github.com/nfdi4cat) - Catalysis research data community developing infrastructure, standards, and interoperable data practices. 👥 `Community`
-- <a id="resource-nfdi4chem"></a>[NFDI4Chem](https://www.nfdi4chem.de/) - Chemistry research data initiative providing standards guidance, tools, and infrastructure for FAIR data. 👥 `Community`
-- <a id="resource-nfdi4ing"></a>[NFDI4Ing](https://nfdi4ing.de/) - Engineering research data community developing services, metadata approaches, and data management guidance. 👥 `Community`
+- <a id="resource-nfdi-matwerk"></a>[NFDI-MatWerk](https://nfdi-matwerk.de/) - Research data infrastructure community for materials science and engineering.
+- <a id="resource-nfdi4cat"></a>[NFDI4Cat](https://github.com/nfdi4cat) - Catalysis research data community developing infrastructure, standards, and interoperable data practices.
+- <a id="resource-nfdi4chem"></a>[NFDI4Chem](https://www.nfdi4chem.de/) - Chemistry research data initiative providing standards guidance, tools, and infrastructure for FAIR data.
+- <a id="resource-nfdi4ing"></a>[NFDI4Ing](https://nfdi4ing.de/) - Engineering research data community developing services, metadata approaches, and data management guidance.
 
 [↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
