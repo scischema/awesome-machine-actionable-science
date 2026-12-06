@@ -1,6 +1,7 @@
 url,checked_date,http_status,final_url,result,note
 https://agroportal.eu/,2026-12-06,200,https://agroportal.eu/,reachable,GET succeeded; service operations and downloads not tested
 https://apastyle.apa.org/jars,2026-12-06,200,https://apastyle.apa.org/jars,reachable,GET succeeded; service operations and downloads not tested
+https://api.ess.sikt.no/docs,2026-12-06,200,https://api.ess.sikt.no/docs,reachable,GET succeeded; service operations and downloads not tested
 https://api.semanticscholar.org/api-docs,2026-12-06,200,https://api.semanticscholar.org/api-docs,reachable,GET succeeded; service operations and downloads not tested
 https://astrothesaurus.org/,2026-12-06,200,https://astrothesaurus.org/,reachable,GET succeeded; service operations and downloads not tested
 https://autoprotocol.org/,2026-12-06,,,network_error,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1010)>
@@ -10,9 +11,11 @@ https://aysegulsay.github.io/PhySci.html,2026-12-06,200,https://aysegulsay.githu
 https://bids-specification.readthedocs.io/en/stable/,2026-12-06,200,https://bids-specification.readthedocs.io/en/stable/,reachable,GET succeeded; service operations and downloads not tested
 https://bio.tools/,2026-12-06,200,https://bio.tools/,reachable,GET succeeded; service operations and downloads not tested
 https://biodiversityknowledgehub.eu/fair-data-place/explore-linked-data/,2026-12-06,200,https://biodiversityknowledgehub.eu/fair-data-place/explore-linked-data/,reachable,GET succeeded; service operations and downloads not tested
+https://bioportal.bioontology.org/ontologies/METABUS,2026-12-06,403,https://bioportal.bioontology.org/ontologies/METABUS,http_error,HTTP Error 403: Forbidden
 https://bioprotocols.github.io/labop/,2026-12-06,200,https://bioprotocols.github.io/labop/,reachable,GET succeeded; service operations and downloads not tested
 https://bioschemas.org/,2026-12-06,200,https://bioschemas.org/,reachable,GET succeeded; service operations and downloads not tested
 https://biotoolsschema.readthedocs.io/en/latest/,2026-12-06,200,https://biotoolsschema.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
+https://brainmap.org/sleuth/,2026-12-06,200,https://brainmap.org/sleuth/,reachable,GET succeeded; service operations and downloads not tested
 https://cama.psychopen.eu/,2026-12-06,200,https://cama.psychopen.eu/,reachable,GET succeeded; service operations and downloads not tested
 https://cernanalysispreservation.readthedocs.io/en/latest/,2026-12-06,200,https://cernanalysispreservation.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
 https://cfconventions.org/,2026-12-06,200,https://cfconventions.org/,reachable,GET succeeded; service operations and downloads not tested
@@ -20,22 +23,29 @@ https://chemotion.net/,2026-12-06,200,https://chemotion.net/,reachable,GET succe
 https://cidoc-crm.org/,2026-12-06,200,https://cidoc-crm.org/,reachable,GET succeeded; service operations and downloads not tested
 https://cidoc-crm.org/crminf,2026-12-06,200,https://cidoc-crm.org/crminf,reachable,GET succeeded; service operations and downloads not tested
 https://cidoc-crm.org/crmsci,2026-12-06,200,https://cidoc-crm.org/crmsci,reachable,GET succeeded; service operations and downloads not tested
+https://cidoc-crm.org/crmsoc,2026-12-06,200,https://cidoc-crm.org/crmsoc,reachable,GET succeeded; service operations and downloads not tested
 https://citation-file-format.github.io/,2026-12-06,200,https://citation-file-format.github.io/,reachable,GET succeeded; service operations and downloads not tested
 https://co.mbine.org/standards/,2026-12-06,200,https://co.mbine.org/standards/,reachable,GET succeeded; service operations and downloads not tested
 https://codemeta.github.io/,2026-12-06,200,https://codemeta.github.io/,reachable,GET succeeded; service operations and downloads not tested
 https://cooperationdatabank.org/about-coda/,2026-12-06,200,https://cooperationdatabank.org/about-coda/,reachable,GET succeeded; service operations and downloads not tested
 https://creativecommons.org/licenses/by/4.0/,2026-12-06,200,https://creativecommons.org/licenses/by/4.0/,reachable,GET succeeded; service operations and downloads not tested
+https://credit.niso.org/,2026-12-06,200,https://credit.niso.org/,reachable,GET succeeded; service operations and downloads not tested
+https://data.caltech.edu/records/h88fq-dk449,2026-12-06,200,https://data.caltech.edu/records/h88fq-dk449,reachable,GET succeeded; service operations and downloads not tested
 https://data.gesis.org/gesiskg/site/,2026-12-06,200,https://data.gesis.org/gesiskg/site/,reachable,GET succeeded; service operations and downloads not tested
 https://data.gesis.org/softwarekg/,2026-12-06,200,https://data.gesis.org/softwarekg/,reachable,GET succeeded; service operations and downloads not tested
 https://data.gesis.org/somesci/,2026-12-06,200,https://data.gesis.org/somesci/,reachable,GET succeeded; service operations and downloads not tested
+https://datacatalogue.cessda.eu/documentation/,2026-12-06,200,https://datacatalogue.cessda.eu/documentation/,reachable,GET succeeded; service operations and downloads not tested
 https://datadesc.org/about,2026-12-06,200,https://datadesc.org/about,javascript_shell,Reachable shell; use primary documentation for capability evidence
 https://ddialliance.org/,2026-12-06,200,https://ddialliance.org/,reachable,GET succeeded; service operations and downloads not tested
 https://ddialliance.org/ddi-cdi,2026-12-06,200,https://ddialliance.org/ddi-cdi,reachable,GET succeeded; service operations and downloads not tested
 https://ddialliance.org/ddi-codebook,2026-12-06,200,https://ddialliance.org/ddi-codebook,reachable,GET succeeded; service operations and downloads not tested
 https://ddialliance.org/ddi-lifecycle,2026-12-06,200,https://ddialliance.org/ddi-lifecycle,reachable,GET succeeded; service operations and downloads not tested
 https://discovery.indra.bio/,2026-12-06,200,https://discovery.indra.bio/,reachable,GET succeeded; service operations and downloads not tested
+https://dmponline.dcc.ac.uk/,2026-12-06,200,https://dmponline.dcc.ac.uk/,reachable,GET succeeded; service operations and downloads not tested
 https://docs.allotrope.org/,2026-12-06,200,https://docs.allotrope.org/,reachable,GET succeeded; service operations and downloads not tested
 https://docs.biocomputeobject.org/,2026-12-06,200,https://docs.biocomputeobject.org/,reachable,GET succeeded; service operations and downloads not tested
+https://docs.dockstore.org/en/stable/dictionary.html,2026-12-06,200,https://docs.dockstore.org/en/stable/dictionary.html,reachable,GET succeeded; service operations and downloads not tested
+https://docs.mathhub.info/legacy/libraries,2026-12-06,200,https://docs.mathhub.info/legacy/libraries,reachable,GET succeeded; service operations and downloads not tested
 https://docs.nomad-lab.eu/reference/metainfo.html,2026-12-06,200,https://docs.nomad-lab.eu/reference/metainfo.html,reachable,GET succeeded; service operations and downloads not tested
 https://docs.openmicroscopy.org/ome-model/6.3.1/,2026-12-06,200,https://docs.openmicroscopy.org/ome-model/6.3.1/,reachable,GET succeeded; service operations and downloads not tested
 https://docs.sdmx.org/latest/,2026-12-06,200,https://docs.sdmx.org/latest/,reachable,GET succeeded; service operations and downloads not tested
@@ -45,11 +55,11 @@ https://doi.org/10.1038/sdata.2017.59,2026-12-06,200,https://www.nature.com/arti
 https://doi.org/10.1093/clinchem/hvaf043,2026-12-06,403,https://academic.oup.com/clinchem/article/71/6/634/8119148,http_error,HTTP Error 403: Forbidden
 https://doi.org/10.1145/3287560.3287596,2026-12-06,403,https://dl.acm.org/doi/10.1145/3287560.3287596,http_error,HTTP Error 403: Forbidden
 https://doi.org/10.1520/D4065-20,2026-12-06,403,https://www.astm.org/cgi-bin/resolver.cgi?D4065-20,http_error,HTTP Error 403: Forbidden
-https://doi.org/10.5281/zenodo.5706412,2026-12-06,,,network_error,TimeoutError: The read operation timed out
+https://doi.org/10.5281/zenodo.5706412,2026-12-06,200,https://zenodo.org/records/5706412,reachable,GET succeeded; service operations and downloads not tested
 https://ds-wizard.org/,2026-12-06,200,https://ds-wizard.org/,reachable,GET succeeded; service operations and downloads not tested
 https://dtai-kg.github.io/MLSO/,2026-12-06,200,https://dtai-kg.github.io/MLSO/,reachable,GET succeeded; service operations and downloads not tested
 https://dwc.tdwg.org/,2026-12-06,200,https://dwc.tdwg.org/,reachable,GET succeeded; service operations and downloads not tested
-https://edamontology.org/,2026-12-06,300,https://edamontology.org/,http_error,HTTP Error 300: Multiple Choices
+https://edamontology.org/page,2026-12-06,200,https://edamontology.org/page,reachable,GET succeeded; service operations and downloads not tested
 https://elsst.cessda.eu/,2026-12-06,200,https://elsst.cessda.eu/,reachable,GET succeeded; service operations and downloads not tested
 https://eml.ecoinformatics.org/,2026-12-06,200,https://eml.ecoinformatics.org/,reachable,GET succeeded; service operations and downloads not tested
 https://enzymeml.github.io/,2026-12-06,200,https://enzymeml.github.io/,reachable,GET succeeded; service operations and downloads not tested
@@ -62,26 +72,51 @@ https://geneontology.org/,2026-12-06,200,https://geneontology.org/,reachable,GET
 https://genomicsstandardsconsortium.github.io/mixs/,2026-12-06,200,https://genomicsstandardsconsortium.github.io/mixs/,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/AleSteB/Reac4Cat,2026-12-06,200,https://github.com/AleSteB/Reac4Cat,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/BIG-MAP/BattINFO,2026-12-06,200,https://github.com/BIG-MAP/BattINFO,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/CDLUC3/dmptool,2026-12-06,200,https://github.com/CDLUC3/dmptool,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/CederGroupHub/text-mined-solution-synthesis_public,2026-12-06,200,https://github.com/CederGroupHub/text-mined-solution-synthesis_public,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/CederGroupHub/text-mined-synthesis_public,2026-12-06,200,https://github.com/CederGroupHub/text-mined-synthesis_public,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/ESIPFed/science-on-schema.org,2026-12-06,200,https://github.com/ESIPFed/science-on-schema.org,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/EcologicalTraitData/ETS,2026-12-06,200,https://github.com/EcologicalTraitData/ETS,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/EnvironmentOntology/envo,2026-12-06,200,https://github.com/EnvironmentOntology/envo,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/FAIRMetrics/Metrics/tree/master/MetricsEvaluatorCode,2026-12-06,200,https://github.com/FAIRMetrics/Metrics/tree/master/MetricsEvaluatorCode,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/HajoRijgersberg/OM,2026-12-06,200,https://github.com/HajoRijgersberg/OM,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/KnowledgeCaptureAndDiscovery/somef,2026-12-06,200,https://github.com/KnowledgeCaptureAndDiscovery/somef,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/ML-Schema/core,2026-12-06,200,https://github.com/ML-Schema/core,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/MaastrichtU-IDS/semanticscience,2026-12-06,200,https://github.com/MaastrichtU-IDS/semanticscience,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/OMDoc/OMDoc,2026-12-06,200,https://github.com/OMDoc/OMDoc,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/OpenBioLink/ITO,2026-12-06,200,https://github.com/OpenBioLink/ITO,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/OpenEnergyPlatform/ontology,2026-12-06,200,https://github.com/OpenEnergyPlatform/ontology,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/RDFLib/pySHACL,2026-12-06,200,https://github.com/RDFLib/pySHACL,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/Shaoruisun/LLMs-MatLitRecon,2026-12-06,200,https://github.com/Shaoruisun/LLMs-MatLitRecon,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/TheWorldAvatar,2026-12-06,200,https://github.com/TheWorldAvatar,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/allenai/scifact,2026-12-06,200,https://github.com/allenai/scifact,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/allysonlister/swo,2026-12-06,200,https://github.com/allysonlister/swo,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/chenggroup/catkg,2026-12-06,200,https://github.com/chenggroup/catkg,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/eco4cast/EFIstandards,2026-12-06,200,https://github.com/eco4cast/EFIstandards,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/edzq/SciER,2026-12-06,200,https://github.com/edzq/SciER,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/emmo-repo/EMMO,2026-12-06,200,https://github.com/emmo-repo/EMMO,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/expfactory/experiments,2026-12-06,200,https://github.com/expfactory/experiments,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/force11/FAIR4RS,2026-12-06,200,https://github.com/force11/FAIR4RS,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/hetio/hetionet,2026-12-06,200,https://github.com/hetio/hetionet,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/information-artifact-ontology/IAO,2026-12-06,200,https://github.com/information-artifact-ontology/IAO,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/inspirehep/rest-api-doc,2026-12-06,200,https://github.com/inspirehep/rest-api-doc,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/key4hep/EDM4hep,2026-12-06,200,https://github.com/key4hep/EDM4hep,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/materialdigital/core-ontology,2026-12-06,200,https://github.com/materialdigital/core-ontology,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/metaphacts/semopenalex,2026-12-06,200,https://github.com/metaphacts/semopenalex,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/mexplatform/mex-vocabulary,2026-12-06,200,https://github.com/mexplatform/mex-vocabulary,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/monarch-initiative/SEPIO-ontology,2026-12-06,200,https://github.com/monarch-initiative/SEPIO-ontology,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/neuroquery/neuroquery,2026-12-06,200,https://github.com/neuroquery/neuroquery,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/neurostuff/NIMADS,2026-12-06,200,https://github.com/neurostuff/NIMADS,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/neurostuff/neurostore,2026-12-06,200,https://github.com/neurostuff/neurostore,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/nfdi4cat,2026-12-06,200,https://github.com/nfdi4cat,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/nfdi4cat/CoreMeta4Cat,2026-12-06,200,https://github.com/nfdi4cat/CoreMeta4Cat,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/open-reaction-database/ord-schema,2026-12-06,200,https://github.com/open-reaction-database/ord-schema,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/openMetadataInitiative/openMINDS,2026-12-06,200,https://github.com/openMetadataInitiative/openMINDS,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/pangaea-data-publisher/fuji,2026-12-06,200,https://github.com/pangaea-data-publisher/fuji,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/panovp/ontodm-core,2026-12-06,200,https://github.com/panovp/ontodm-core,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/pat-jj/Gode,2026-12-06,200,https://github.com/pat-jj/Gode,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/pav-ontology/swan-ontology,2026-12-06,200,https://github.com/pav-ontology/swan-ontology,reachable,GET succeeded; service operations and downloads not tested
+https://github.com/schwallergroup/ontorag/tree/main/src/OntoGen,2026-12-06,200,https://github.com/schwallergroup/ontorag/tree/main/src/OntoGen,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/sciknoworg/schema-miner,2026-12-06,200,https://github.com/sciknoworg/schema-miner,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/scischema,2026-12-06,200,https://github.com/scischema,reachable,GET succeeded; service operations and downloads not tested
 https://github.com/scischema/awesome-machine-actionable-science/issues,2026-12-06,200,https://github.com/scischema/awesome-machine-actionable-science/issues,reachable,GET succeeded; service operations and downloads not tested
@@ -91,6 +126,7 @@ https://graph.openaire.eu/docs/,2026-12-06,200,https://graph.openaire.eu/docs/,r
 https://help.openalex.org/api/,2026-12-06,200,https://help.openalex.org/api/,reachable,GET succeeded; service operations and downloads not tested
 https://help.osf.io/article/330-registrations,2026-12-06,200,https://help.osf.io/article/330-registrations,reachable,GET succeeded; service operations and downloads not tested
 https://hepdata-submission.readthedocs.io/en/latest/,2026-12-06,200,https://hepdata-submission.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
+https://hpc.guix.info/,2026-12-06,200,https://hpc.guix.info/,reachable,GET succeeded; service operations and downloads not tested
 https://icatproject-contrib.github.io/CSMD/,2026-12-06,200,https://icatproject-contrib.github.io/CSMD/,reachable,GET succeeded; service operations and downloads not tested
 https://iiif.io/api/presentation/3.0/,2026-12-06,200,https://iiif.io/api/presentation/3.0/,reachable,GET succeeded; service operations and downloads not tested
 https://info.orcid.org/what-is-orcid/services/public-api/,2026-12-06,200,https://info.orcid.org/what-is-orcid/services/public-api/,reachable,GET succeeded; service operations and downloads not tested
@@ -98,17 +134,23 @@ https://international.ipums.org/international-action/faq,2026-12-06,200,https://
 https://isa-tools.org/format/specification,2026-12-06,200,https://isa-tools.org/format/specification,reachable,GET succeeded; service operations and downloads not tested
 https://json-schema.org/,2026-12-06,200,https://json-schema.org/,reachable,GET succeeded; service operations and downloads not tested
 https://kghub.org/kg-registry/,2026-12-06,200,https://kghub.org/kg-registry/,reachable,GET succeeded; service operations and downloads not tested
+https://knowledgehub.nfdi4earth.de/,2026-12-06,200,https://knowledgehub.nfdi4earth.de/,reachable,GET succeeded; service operations and downloads not tested
+https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html,2026-12-06,200,https://lhncbc.nlm.nih.gov/temp/SemRep_SemMedDB_SKR/SemMedDB_download.html,reachable,GET succeeded; service operations and downloads not tested
+https://lila-erc.eu/about/,2026-12-06,200,https://lila-erc.eu/about/,reachable,GET succeeded; service operations and downloads not tested
 https://linked.art/,2026-12-06,200,https://linked.art/,reachable,GET succeeded; service operations and downloads not tested
 https://linkml.io/linkml/,2026-12-06,200,https://linkml.io/linkml/,reachable,GET succeeded; service operations and downloads not tested
 https://mathlib.org/,2026-12-06,200,https://mathlib.org/,reachable,GET succeeded; service operations and downloads not tested
 https://matportal.org/,2026-12-06,200,https://matportal.org/,reachable,GET succeeded; service operations and downloads not tested
 https://metadatacenter.org/,2026-12-06,200,https://metadatacenter.org/,reachable,GET succeeded; service operations and downloads not tested
 https://methodshub.gesis.org/about/,2026-12-06,200,https://methodshub.gesis.org/about/,reachable,GET succeeded; service operations and downloads not tested
+https://mizar.uwb.edu.pl/project/,2026-12-06,200,https://mizar.uwb.edu.pl/project/,reachable,GET succeeded; service operations and downloads not tested
 https://mlcommons.org/working-groups/data/croissant/,2026-12-06,200,https://mlcommons.org/working-groups/data/croissant/,reachable,GET succeeded; service operations and downloads not tested
+https://mlflow.org/docs/latest/tracking/,2026-12-06,200,https://mlflow.org/docs/latest/tracking/,reachable,GET succeeded; service operations and downloads not tested
 https://monarchinitiative.org/,2026-12-06,200,https://monarchinitiative.org/,reachable,GET succeeded; service operations and downloads not tested
 https://msi.dublincore.org/,2026-12-06,200,https://msi.dublincore.org/,reachable,GET succeeded; service operations and downloads not tested
 https://mybinder.readthedocs.io/en/latest/,2026-12-06,200,https://mybinder.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
 https://nanopub.net/,2026-12-06,200,https://nanopub.net/,reachable,GET succeeded; service operations and downloads not tested
+https://neurovault.org/api-docs/,2026-12-06,200,https://neurovault.org/api-docs/,reachable,GET succeeded; service operations and downloads not tested
 https://nfdi-matwerk.de/,2026-12-06,200,https://nfdi-matwerk.de/,reachable,GET succeeded; service operations and downloads not tested
 https://nfdi4ing.de/,2026-12-06,200,https://nfdi4ing.de/,reachable,GET succeeded; service operations and downloads not tested
 https://ngff.openmicroscopy.org/,2026-12-06,200,https://ngff.openmicroscopy.org/,reachable,GET succeeded; service operations and downloads not tested
@@ -120,6 +162,7 @@ https://obofoundry.org/,2026-12-06,200,https://obofoundry.org/,reachable,GET suc
 https://obofoundry.org/ontology/chmo.html,2026-12-06,200,https://obofoundry.org/ontology/chmo.html,reachable,GET succeeded; service operations and downloads not tested
 https://ohdsi.github.io/CommonDataModel/,2026-12-06,200,https://ohdsi.github.io/CommonDataModel/,reachable,GET succeeded; service operations and downloads not tested
 https://openai.com/codex/,2026-12-06,200,https://openai.com/codex/,reachable,GET succeeded; service operations and downloads not tested
+https://openbel.org/,2026-12-06,200,https://openbel.org/,reachable,GET succeeded; service operations and downloads not tested
 https://opencitations.net/,2026-12-06,200,https://opencitations.net/,reachable,GET succeeded; service operations and downloads not tested
 https://openenergyplatform.github.io/organisation/family_members/knowledge-representation/oekg/,2026-12-06,200,https://openenergyplatform.github.io/organisation/family_members/knowledge-representation/oekg/,reachable,GET succeeded; service operations and downloads not tested
 https://openmath.org/about/,2026-12-06,200,https://openmath.org/about/,reachable,GET succeeded; service operations and downloads not tested
@@ -131,14 +174,18 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC3682219/,2026-12-06,200,https://pmc.ncb
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4530550/,2026-12-06,200,https://pmc.ncbi.nlm.nih.gov/articles/PMC4530550/,reachable,GET succeeded; service operations and downloads not tested
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5683383/,2026-12-06,200,https://pmc.ncbi.nlm.nih.gov/articles/PMC5683383/,reachable,GET succeeded; service operations and downloads not tested
 https://psychds-docs.readthedocs.io/en/latest/,2026-12-06,200,https://psychds-docs.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
+https://psychporta.org/,2026-12-06,200,https://psychporta.org/,reachable,GET succeeded; service operations and downloads not tested
 https://pubchem.ncbi.nlm.nih.gov/docs/rdf,2026-12-06,200,https://pubchem.ncbi.nlm.nih.gov/docs/rdf,reachable,GET succeeded; service operations and downloads not tested
 https://pubmed.ncbi.nlm.nih.gov/33004517/,2026-12-06,203,https://pubmed.ncbi.nlm.nih.gov/33004517/,reachable,GET succeeded; service operations and downloads not tested
 https://pubs.aip.org/aip/apm/article/6/11/111108/121743/NanoMine-schema-An-extensible-data-representation,2026-12-06,403,https://pubs.aip.org/aip/apm/article/6/11/111108/121743/NanoMine-schema-An-extensible-data-representation,http_error,HTTP Error 403: Forbidden
+https://rash-framework.github.io/,2026-12-06,200,https://rash-framework.github.io/,reachable,GET succeeded; service operations and downloads not tested
 https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/,2026-12-06,200,https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/,reachable,GET succeeded; service operations and downloads not tested
+https://rda-dmp-common.github.io/common-madmp-api/,2026-12-06,200,https://rda-dmp-common.github.io/common-madmp-api/,reachable,GET succeeded; service operations and downloads not tested
 https://rdamsc.bath.ac.uk/,2026-12-06,200,https://rdamsc.bath.ac.uk/,reachable,GET succeeded; service operations and downloads not tested
 https://reactome.org/ContentService/,2026-12-06,200,https://reactome.org/ContentService/,reachable,GET succeeded; service operations and downloads not tested
 https://reprozip.readthedocs.io/en/latest/,2026-12-06,200,https://reprozip.readthedocs.io/en/latest/,reachable,GET succeeded; service operations and downloads not tested
 https://research-software.dev/,2026-12-06,200,https://research-software.dev/,reachable,GET succeeded; service operations and downloads not tested
+https://researchgraph.org/schema/,2026-12-06,200,https://researchgraph.org/schema/,reachable,GET succeeded; service operations and downloads not tested
 https://ror.readme.io/docs/rest-api,2026-12-06,200,https://ror.readme.io/docs/rest-api,manual_review,Possible bot/access challenge; HTTP 200 is not proof of usable content
 https://sbml.org/,2026-12-06,200,https://sbml.org/,reachable,GET succeeded; service operations and downloads not tested
 https://schema.datacite.org/,2026-12-06,200,https://schema.datacite.org/,reachable,GET succeeded; service operations and downloads not tested
@@ -146,24 +193,35 @@ https://schema.org/,2026-12-06,200,https://schema.org/,reachable,GET succeeded; 
 https://scholexplorer.openaire.eu/,2026-12-06,200,https://scholexplorer.openaire.eu/,reachable,GET succeeded; service operations and downloads not tested
 https://scholia.toolforge.org/,2026-12-06,200,https://scholia.toolforge.org/,reachable,GET succeeded; service operations and downloads not tested
 https://scholkg.kmi.open.ac.uk/,2026-12-06,200,https://scholkg.kmi.open.ac.uk/,reachable,GET succeeded; service operations and downloads not tested
+https://scicrunch.org/resources,2026-12-06,403,https://scicrunch.org/resources,http_error,HTTP Error 403: Forbidden
 https://scischema.org/,2026-12-06,200,https://scischema.org/,reachable,GET succeeded; service operations and downloads not tested
 https://sed-ml.org/,2026-12-06,200,https://sed-ml.org/,reachable,GET succeeded; service operations and downloads not tested
 https://sila-standard.com/,2026-12-06,200,https://sila-standard.com/,manual_review,Possible bot/access challenge; HTTP 200 is not proof of usable content
+https://skg-if.github.io/,2026-12-06,200,https://skg-if.github.io/,reachable,GET succeeded; service operations and downloads not tested
 https://sparontologies.github.io/,2026-12-06,200,https://sparontologies.github.io/,reachable,GET succeeded; service operations and downloads not tested
 https://spase-group.org/,2026-12-06,200,https://spase-group.org/,reachable,GET succeeded; service operations and downloads not tested
 https://specification.modelica.org/,2026-12-06,200,https://specification.modelica.org/,reachable,GET succeeded; service operations and downloads not tested
 https://specifications.openehr.org/,2026-12-06,200,https://specifications.openehr.org/,reachable,GET succeeded; service operations and downloads not tested
+https://spoke.ucsf.edu/,2026-12-06,403,https://spoke.ucsf.edu/,http_error,HTTP Error 403: Forbidden
 https://support.datacite.org/docs/datacite-graphql-api-guide,2026-12-06,200,https://support.datacite.org/docs/datacite-graphql-api-guide,manual_review,Possible bot/access challenge; HTTP 200 is not proof of usable content
 https://tei-c.org/guidelines/,2026-12-06,200,https://tei-c.org/guidelines/,reachable,GET succeeded; service operations and downloads not tested
 https://ucum.org/ucum,2026-12-06,200,https://ucum.org/ucum,reachable,GET succeeded; service operations and downloads not tested
+https://ui.adsabs.harvard.edu/blog/scix-launch,2026-12-06,202,https://ui.adsabs.harvard.edu/blog/scix-launch,reachable,GET succeeded; service operations and downloads not tested
+https://unece.org/statistics/gsbpm-v5.2,2026-12-06,403,https://unece.org/statistics/gsbpm-v5.2,http_error,HTTP Error 403: Forbidden
+https://unece.org/statistics/modernstats/gsim,2026-12-06,403,https://unece.org/statistics/modernstats/gsim,http_error,HTTP Error 403: Forbidden
 https://vocabs.leibniz-psychology.org/,2026-12-06,200,https://vocabs.leibniz-psychology.org/de/,reachable,GET succeeded; service operations and downloads not tested
 https://vocabularies.cessda.eu/,2026-12-06,200,https://vocabularies.cessda.eu/,javascript_shell,Reachable shell; use primary documentation for capability evidence
+https://vocabularies.cessda.eu/vocabulary/Variables-Relations,2026-12-06,200,https://vocabularies.cessda.eu/vocabulary/Variables-Relations,javascript_shell,Reachable shell; use primary documentation for capability evidence
 https://w3id.org/nfdi4ing/metadata4ing/,2026-12-06,200,https://nfdi4ing.pages.rwth-aachen.de/metadata4ing/metadata4ing/,reachable,GET succeeded; service operations and downloads not tested
-https://w3id.org/pmd/co/,2026-12-06,404,https://materialdigital.github.io/core-ontology/base_ontology.rdf,http_error,HTTP Error 404: Not Found
 https://workflowhub.org/,2026-12-06,200,https://workflowhub.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.1edtech.org/standards/qti,2026-12-06,200,https://www.1edtech.org/standards/qti,reachable,GET succeeded; service operations and downloads not tested
 https://www.aiida.net/,2026-12-06,200,https://aiida.net/,reachable,GET succeeded; service operations and downloads not tested
+https://www.aminer.cn/aboutus/en-US/articles/655db2202ab17a072284bc0c,2026-12-06,200,https://www.aminer.cn/aboutus/en-US/articles/655db2202ab17a072284bc0c,reachable,GET succeeded; service operations and downloads not tested
+https://www.apa.org/pubs/journals/resources/preregistration,2026-12-06,200,https://www.apa.org/pubs/journals/resources/preregistration,reachable,GET succeeded; service operations and downloads not tested
+https://www.cdisc.org/ddf,2026-12-06,200,https://www.cdisc.org/ddf,manual_review,Possible bot/access challenge; HTTP 200 is not proof of usable content
 https://www.cdisc.org/standards,2026-12-06,200,https://www.cdisc.org/standards,reachable,GET succeeded; service operations and downloads not tested
+https://www.cessda.eu/Metadata-Office,2026-12-06,200,https://www.cessda.eu/Metadata-Office,reachable,GET succeeded; service operations and downloads not tested
+https://www.cessda.eu/Tools/EQB,2026-12-06,200,https://www.cessda.eu/Tools/EQB,reachable,GET succeeded; service operations and downloads not tested
 https://www.clarin.eu/content/cmdi-component-metadata-infrastructure,2026-12-06,200,https://www.clarin.eu/content/cmdi-component-metadata-infrastructure,reachable,GET succeeded; service operations and downloads not tested
 https://www.cognitiveatlas.org/,2026-12-06,200,https://www.cognitiveatlas.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.commonwl.org/specification/,2026-12-06,200,https://www.commonwl.org/specification/,reachable,GET succeeded; service operations and downloads not tested
@@ -176,23 +234,29 @@ https://www.gesis.org/en/missy/general-information,2026-12-06,403,https://www.ge
 https://www.gesis.org/en/services/processing-and-analyzing-data/data-harmonization/question-link,2026-12-06,403,https://www.gesis.org/en/services/processing-and-analyzing-data/data-harmonization/question-link,http_error,HTTP Error 403: Forbidden
 https://www.hedtags.org/hed-resources/hed-specification/01_Introduction.html,2026-12-06,200,https://www.hedtags.org/hed-resources/hed-specification/01_Introduction.html,reachable,GET succeeded; service operations and downloads not tested
 https://www.hedtags.org/hed-task/,2026-12-06,200,https://www.hedtags.org/hed-task/,reachable,GET succeeded; service operations and downloads not tested
+https://www.icpsr.umich.edu/sites/icpsr/about/repository-operations/accessing-metadata,2026-12-06,200,https://www.icpsr.umich.edu/sites/icpsr/about/repository-operations/accessing-metadata,reachable,GET succeeded; service operations and downloads not tested
 https://www.iucr.org/resources/cif,2026-12-06,200,https://www.iucr.org/what-we-do/digital-standards/cif,reachable,GET succeeded; service operations and downloads not tested
 https://www.ivoa.net/documents/,2026-12-06,200,https://www.ivoa.net/documents/,reachable,GET succeeded; service operations and downloads not tested
+https://www.mardi4nfdi.de/portal/portal,2026-12-06,200,https://www.mardi4nfdi.de/portal/portal,reachable,GET succeeded; service operations and downloads not tested
 https://www.miappe.org/,2026-12-06,200,https://www.miappe.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.nature.com/articles/s41597-023-02681-3,2026-12-06,200,https://www.nature.com/articles/s41597-023-02681-3,reachable,GET succeeded; service operations and downloads not tested
 https://www.ncbi.nlm.nih.gov/biosample/docs/packages/,2026-12-06,200,https://www.ncbi.nlm.nih.gov/biosample/docs/packages/,reachable,GET succeeded; service operations and downloads not tested
 https://www.neurosynth.org/,2026-12-06,200,https://www.neurosynth.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.nfdi4chem.de/,2026-12-06,200,https://nfdi4chem.de/,reachable,GET succeeded; service operations and downloads not tested
+https://www.nfdi4health.de/en/service/metadata-schema.html,2026-12-06,200,https://www.nfdi4health.de/en/service/metadata-schema.html,manual_review,Possible bot/access challenge; HTTP 200 is not proof of usable content
 https://www.niso.org/standards-committees/jats,2026-12-06,200,https://www.niso.org/standards-committees/jats,reachable,GET succeeded; service operations and downloads not tested
 https://www.nist.gov/programs-projects/materials-data-curation-system,2026-12-06,200,https://www.nist.gov/programs-projects/materials-data-curation-system,reachable,GET succeeded; service operations and downloads not tested
 https://www.openml.org/,2026-12-06,200,https://openml.org/,javascript_shell,Reachable shell; use primary documentation for capability evidence
+https://www.opmw.org/,2026-12-06,200,https://www.opmw.org/,reachable,GET succeeded; service operations and downloads not tested
+https://www.opmw.org/model/p-plan/,2026-12-06,200,https://www.opmw.org/model/p-plan/,reachable,GET succeeded; service operations and downloads not tested
 https://www.optimade.org/,2026-12-06,200,https://www.optimade.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.protocols.io/,2026-12-06,200,https://www.protocols.io/,reachable,GET succeeded; service operations and downloads not tested
-https://www.psycharchives.org/en/about,2026-12-06,200,https://www.psycharchives.org/en/about,reachable,GET succeeded; service operations and downloads not tested
+https://www.psycharchives.org/en/about,2026-12-06,,,network_error,TimeoutError: The read operation timed out
 https://www.qudt.org/,2026-12-06,200,https://www.qudt.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.reana.io/,2026-12-06,200,https://www.reana.io/,reachable,GET succeeded; service operations and downloads not tested
 https://www.researchobject.org/ro-crate/,2026-12-06,200,https://www.researchobject.org/ro-crate/,reachable,GET succeeded; service operations and downloads not tested
 https://www.researchobject.org/workflow-run-crate/,2026-12-06,200,https://www.researchobject.org/workflow-run-crate/,reachable,GET succeeded; service operations and downloads not tested
+https://www.scholarlydata.org/,2026-12-06,,,network_error,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>
 https://www.softwareheritage.org/,2026-12-06,200,https://www.softwareheritage.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.swhid.org/,2026-12-06,200,https://www.swhid.org/,reachable,GET succeeded; service operations and downloads not tested
 https://www.uniprot.org/help/sparql,2026-12-06,200,https://www.uniprot.org/help/sparql,reachable,GET succeeded; service operations and downloads not tested
@@ -203,8 +267,8 @@ https://www.w3.org/TR/prov-o/,2026-12-06,200,https://www.w3.org/TR/prov-o/,reach
 https://www.w3.org/TR/shacl/,2026-12-06,200,https://www.w3.org/TR/shacl/,reachable,GET succeeded; service operations and downloads not tested
 https://www.w3.org/TR/vocab-dcat-3/,2026-12-06,200,https://www.w3.org/TR/vocab-dcat-3/,reachable,GET succeeded; service operations and downloads not tested
 https://www.w3.org/TR/vocab-ssn/,2026-12-06,200,https://www.w3.org/TR/vocab-ssn/,reachable,GET succeeded; service operations and downloads not tested
-https://zenodo.org/records/11315713,2026-12-06,,,network_error,TimeoutError: The read operation timed out
+https://zenodo.org/records/11315713,2026-12-06,200,https://zenodo.org/records/11315713,reachable,GET succeeded; service operations and downloads not tested
+https://zenodo.org/records/15268835,2026-12-06,200,https://zenodo.org/records/15268835,reachable,GET succeeded; service operations and downloads not tested
+https://zenodo.org/records/3346007,2026-12-06,200,https://zenodo.org/records/3346007,reachable,GET succeeded; service operations and downloads not tested
 https://zis.gesis.org/,2026-12-06,200,https://zis.gesis.org/,javascript_shell,Reachable shell; use primary documentation for capability evidence
 https://zitniklab.hms.harvard.edu/projects/PrimeKG/,2026-12-06,200,https://zitniklab.hms.harvard.edu/projects/PrimeKG/,reachable,GET succeeded; service operations and downloads not tested
-https://edamontology.org/page,2026-12-06,200,https://edamontology.org/page,reachable,GET succeeded; service operations and downloads not tested
-https://github.com/materialdigital/core-ontology,2026-12-06,200,https://github.com/materialdigital/core-ontology,reachable,GET succeeded; service operations and downloads not tested
