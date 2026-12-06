@@ -4,13 +4,13 @@
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
 
-**Choose your route:** [Landscape map](#landscape-map) · [Domain matrix](#landscape-matrix) · [Start Here](#start-here) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
+**Choose your route:** [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [Start Here](#start-here) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
 
 <a id="contents"></a>
 
 ## 📑 Contents
 
-🗺️ [Landscape Map](#landscape-map) · 📊 [Domain Matrix](#landscape-matrix) · 🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
+🎯 [Browse by Purpose](#browse-by-purpose) · 📊 [Domain Matrix](#landscape-matrix) · 🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
 
 | Describe and connect research | Reuse and manage research |
 | --- | --- |
@@ -22,45 +22,17 @@ A curated list of schemas, scientific knowledge graphs, structured evidence, sta
 | 🔗 [Provenance and Research Objects](#provenance-and-research-objects) | 🗂️ [Standards Registries and Communities](#standards-registries-and-communities) |
 
 <a id="landscape-map"></a>
+<a id="browse-by-purpose"></a>
 
-## 🗺️ Landscape Map
+## 🎯 Browse by Purpose
 
-Six complementary roles connect research descriptions, scientific meaning, reusable knowledge, and research practice. The connections show how resources work together across disciplines.
+Choose what you need to do. Each panel links to the relevant parts of the list.
 
-```mermaid
-flowchart TB
-    accTitle: Roles in the machine-actionable science landscape
-    accDescr: Shared vocabularies annotate research descriptions, and validators check their encoded constraints. Structured descriptions organize scientific findings and document research methods. Findings and method artifacts can be shared with provenance and discovery metadata. These roles can be combined in different orders.
-
-    meaning["Give shared meaning<br/>Vocabularies · quantities · units"]
-    check["Check records<br/>Constraints · validators"]
-    describe["Describe and plan<br/>Guidelines · schemas · study plans"]
-    connect["Connect findings<br/>Graphs · claims · evidence"]
-    run["Run and reproduce<br/>Protocols · workflows · software"]
-    share["Share and discover<br/>Provenance · repositories · identifiers"]
-
-    meaning -->|annotates| describe
-    check -->|checks constraints in| describe
-    describe -->|structures| connect
-    describe -->|documents| run
-    connect -->|contributes knowledge to| share
-    run -->|contributes artifacts to| share
-
-    classDef describeRole fill:#e7f3f0,stroke:#367f70,color:#173e35
-    classDef meaningRole fill:#f1edf7,stroke:#8973a3,color:#413050
-    classDef checkRole fill:#f3f4f6,stroke:#7b8794,color:#263445
-    classDef knowledgeRole fill:#eaf1fa,stroke:#6687ad,color:#253d59
-    classDef practiceRole fill:#fff3df,stroke:#ad8749,color:#59421f
-    classDef shareRole fill:#e7f3f0,stroke:#367f70,color:#173e35
-    class describe describeRole
-    class meaning meaningRole
-    class check checkRole
-    class connect knowledgeRole
-    class run practiceRole
-    class share shareRole
-```
-
-**Explore the roles:** [Describe and plan](#scientific-data-models-and-formats) · [Give meaning](#scientific-meaning-and-measurement) · [Check records](#schema-authoring-and-validation) · [Connect findings](#scientific-knowledge-graphs-and-structured-findings) · [Run and reproduce](#protocols-workflows-and-laboratory-tools) · [Share and discover](#data-discovery-and-citation)
+| Describe and check records | Find, use, and share research |
+| --- | --- |
+| **🧩 Structure a research record**<br>Choose the fields for an experiment, observation, or dataset.<br>→ [Schemas and data models](#scientific-data-models-and-formats) | **🌐 Find structured scientific knowledge**<br>Browse scientific relationships, curated datasets, and findings from studies.<br>→ [Graphs and findings](#scientific-knowledge-graphs-and-structured-findings) · [Claims and evidence](#claims-evidence-and-semantic-publishing) |
+| **🕸️ Define terms and units**<br>Use consistent terms for materials, methods, quantities, and units.<br>→ [Vocabularies and units](#scientific-meaning-and-measurement) | **🧪 Run and document research**<br>Specify procedures, run analyses, and record how results were produced.<br>→ [Protocols and workflows](#protocols-workflows-and-laboratory-tools) · [Research software](#research-software-methods-and-interfaces) · [Provenance](#provenance-and-research-objects) |
+| **✅ Check a record**<br>Check required fields, datatypes, and allowed values.<br>→ [Schemas and validation](#schema-authoring-and-validation) | **🔎 Find and share research outputs**<br>Locate and publish data, software, and other artifacts with reusable metadata.<br>→ [Discovery and citation](#data-discovery-and-citation) |
 
 <a id="landscape-matrix"></a>
 
