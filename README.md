@@ -4,13 +4,13 @@
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
 
-**Choose your route:** [New to the topic?](#start-here) · [Browse by domain](#browse-by-domain) · [Find a resource by name](#a-z-index) · [Understand the tags](#legend).
+**Choose your route:** [Landscape map](#landscape-map) · [Domain matrix](#landscape-matrix) · [Start Here](#start-here) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
 
 <a id="contents"></a>
 
 ## 📑 Contents
 
-🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
+🗺️ [Landscape Map](#landscape-map) · 📊 [Domain Matrix](#landscape-matrix) · 🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
 
 | Describe and connect research | Reuse and manage research |
 | --- | --- |
@@ -20,6 +20,74 @@ A curated list of schemas, scientific knowledge graphs, structured evidence, sta
 | 🌐 [Scientific Knowledge Graphs and Structured Findings](#scientific-knowledge-graphs-and-structured-findings) | 🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation) |
 | 💬 [Scientific Claims, Evidence, and Semantic Publishing](#claims-evidence-and-semantic-publishing) | 🗓️ [Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) |
 | 🔗 [Provenance and Research Objects](#provenance-and-research-objects) | 🗂️ [Standards Registries and Communities](#standards-registries-and-communities) |
+
+<a id="landscape-map"></a>
+
+## 🗺️ Landscape Map
+
+Six complementary roles connect research descriptions, scientific meaning, reusable knowledge, and research practice. The connections show how resources work together across disciplines.
+
+```mermaid
+flowchart TB
+    accTitle: Roles in the machine-actionable science landscape
+    accDescr: Shared vocabularies annotate research descriptions, and validators check their encoded constraints. Structured descriptions organize scientific findings and document research methods. Findings and method artifacts can be shared with provenance and discovery metadata. These roles can be combined in different orders.
+
+    meaning["Give shared meaning<br/>Vocabularies · quantities · units"]
+    check["Check records<br/>Constraints · validators"]
+    describe["Describe and plan<br/>Guidelines · schemas · study plans"]
+    connect["Connect findings<br/>Graphs · claims · evidence"]
+    run["Run and reproduce<br/>Protocols · workflows · software"]
+    share["Share and discover<br/>Provenance · repositories · identifiers"]
+
+    meaning -->|annotates| describe
+    check -->|checks constraints in| describe
+    describe -->|structures| connect
+    describe -->|documents| run
+    connect -->|contributes knowledge to| share
+    run -->|contributes artifacts to| share
+
+    classDef describeRole fill:#e7f3f0,stroke:#367f70,color:#173e35
+    classDef meaningRole fill:#f1edf7,stroke:#8973a3,color:#413050
+    classDef checkRole fill:#f3f4f6,stroke:#7b8794,color:#263445
+    classDef knowledgeRole fill:#eaf1fa,stroke:#6687ad,color:#253d59
+    classDef practiceRole fill:#fff3df,stroke:#ad8749,color:#59421f
+    classDef shareRole fill:#e7f3f0,stroke:#367f70,color:#173e35
+    class describe describeRole
+    class meaning meaningRole
+    class check checkRole
+    class connect knowledgeRole
+    class run practiceRole
+    class share shareRole
+```
+
+**Explore the roles:** [Describe and plan](#scientific-data-models-and-formats) · [Give meaning](#scientific-meaning-and-measurement) · [Check records](#schema-authoring-and-validation) · [Connect findings](#scientific-knowledge-graphs-and-structured-findings) · [Run and reproduce](#protocols-workflows-and-laboratory-tools) · [Share and discover](#data-discovery-and-citation)
+
+<a id="landscape-matrix"></a>
+
+## 📊 Domain × Function
+
+Selected examples link to their entries below. Domains are grouped for a compact overview; the [full domain index](#browse-by-domain) provides more starting points. **—** means no example was selected for that cell.
+
+| Domain | [Models & formats](#scientific-data-models-and-formats) | [Meaning & units](#scientific-meaning-and-measurement) | [Structured content](#scientific-knowledge-graphs-and-structured-findings) | [Methods & workflows](#protocols-workflows-and-laboratory-tools) |
+| --- | --- | --- | --- | --- |
+| 🌐 Across disciplines | [ISA](#resource-isa) | [SIO](#resource-sio) | [ORKG](#resource-orkg) | [CWL](#resource-common-workflow-language) |
+| ⚗️ Chemistry & materials | [CIF](#resource-crystallographic-information-framework) | [CHMO](#resource-chemical-methods-ontology) | [MekG](#resource-mekg) | [XDL](#resource-xdl) |
+| ⚙️ Engineering & energy | [FMI](#resource-functional-mock-up-interface) | [OEO](#resource-open-energy-ontology) | [OEKG](#resource-open-energy-knowledge-graph) | [Modelica](#resource-modelica) |
+| 🧬 Life & health sciences | [USDM](#resource-usdm) | [OBI](#resource-obi) | [Reactome](#resource-reactome) | [LabOP](#resource-labop) |
+| 🧠 Psychology & neuroscience | [BIDS](#resource-bids) | [CogPO](#resource-cognitive-paradigm-ontology) | [CoDa](#resource-cooperation-databank) | [Neurostore / Compose](#resource-neurostore) |
+| ⚛️ Physics & astronomy | [FITS](#resource-fits) | [UAT](#resource-unified-astronomy-thesaurus) | [INSPIRE-HEP](#resource-inspire-hep-api) | [REANA](#resource-reana) |
+| 🌍 Earth, ecology & biodiversity | [EML](#resource-ecological-metadata-language) | [ENVO](#resource-envo) | [OpenBiodiv](#resource-openbiodiv) | [EFI Forecast Standards](#resource-efi-forecast-standards) |
+| 👥 Social & statistical sciences | [DDI](#resource-ddi) | [ELSST](#resource-elsst) | [GESIS KG](#resource-gesis-kg) | [QuestionLink](#resource-questionlink) |
+| 🎓 Education & measurement | [QTI](#resource-question-and-test-interoperability) | [ELSST](#resource-elsst) | [ZIS](#resource-zis) | — |
+| ∑ Mathematics | [OMDoc](#resource-omdoc) | [OpenMath](#resource-openmath) | [MMLKG](#resource-mmlkg) | [Mathlib](#resource-mathlib) |
+| 🏛️ Humanities & linguistics | [TEI](#resource-tei) | [CIDOC CRM](#resource-cidoc-crm) | [LiLa](#resource-lila) | — |
+| 💻 Computing & machine learning | [Croissant](#resource-croissant) | [MLSO](#resource-machine-learning-sailor-ontology) | [CS-KG](#resource-cs-kg) | [MLflow Tracking](#resource-mlflow-tracking) |
+
+Structured content includes scientific records, curated collections, and scholarly metadata. Each example illustrates one role; resources can support additional functions.
+
+**Across every domain:** [Validation](#schema-authoring-and-validation) · [Provenance & packaging](#provenance-and-research-objects) · [Discovery & citation](#data-discovery-and-citation) · [Standards & communities](#standards-registries-and-communities)
+
+[🌱 Question-led guide](#start-here) · [📚 Full resource list](#reporting-guidelines) · [🔤 A–Z index](#a-z-index)
 
 <a id="browse-by-task"></a>
 <a id="start-here"></a>

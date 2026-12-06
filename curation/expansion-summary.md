@@ -14,7 +14,7 @@ Updated **6 December 2026**. The first expansion grew the list from 97 to 197 re
 
 Each resource has one description, a stable explicit anchor, and one canonical A–Z pointer. Domain pointers and aliases are navigation aids, not additional resources. All 263 resource identities and existing anchors are retained; descriptions and type labels have received an editorial clarification pass. The original 97 identities and 130 original anchors remain. License and acknowledgement text are unchanged.
 
-The README remains the complete browsable list, with compact icon-led contents, a question-led introduction, three closed dropdown indexes, alphabetized entries, and section return links. Shared resource types are implicit in clear headings; tags distinguish additional roles in mixed groups. Examples remain in the Start Here guide and individual entries; category introductions describe their full scope without selective resource callouts.
+The README remains the complete browsable list, with compact icon-led contents, a landscape map, a domain-by-function matrix, a question-led introduction, three closed dropdown indexes, alphabetized entries, and section return links. Shared resource types are implicit in clear headings; tags distinguish additional roles in mixed groups. Category introductions describe their full scope without selective resource callouts.
 
 ## Editorial and navigation refinement
 
@@ -27,6 +27,14 @@ The follow-up design review studied [Awesome Python](https://github.com/vinta/aw
 - Removed selective resource mentions from section introductions and the redundant standalone resource spotlight; examples remain in the question-led guide.
 
 These are functional labels, not mutually exclusive quality rankings. Types are shown only where they clarify an entry's role.
+
+## Landscape overview
+
+The README now embeds a native Mermaid map of six complementary roles: describing/planning, shared meaning, constraint checking, connecting findings, running/reproducing, and sharing/discovery. Labeled connections explain relationships; the diagram includes an accessible title and description. Plain Markdown links below it provide section navigation without relying on diagram click handlers.
+
+A compact matrix groups the existing domains into 12 rows and provides 46 links to selected resource entries across four functions. Validation, provenance, discovery, and standards have shared cross-domain links below the matrix. Empty example cells are explicitly marked; the matrix is an illustrative navigation aid rather than an exhaustive coverage assessment. The full 17-row domain index remains available.
+
+All 263 resource descriptions and the complete resource-list portion below the overview are unchanged. Diagram source remains in the README, with no added image assets or installed dependencies. A temporary local browser preview rendered the Mermaid source with the documented Mermaid npm distribution and verified the map, matrix, and a matrix-to-resource jump.
 
 The follow-up extends biomedical and materials graphs, surveys, psychology and neuroimaging, research-software metadata, semantic publishing, planning interfaces, mathematics, ecology, humanities Linked Data, and specific NFDI artifacts. Broad topics were narrowed to named reusable artifacts. This is a curated reference, not an exhaustive catalog or feature-equivalence matrix.
 
@@ -66,7 +74,7 @@ Public search does not imply unrestricted bulk access. Code availability does no
 
 `check_readme.py` checks unique canonical descriptions, names, URLs and explicit anchors; internal links; one A–Z pointer per resource; supported tags; displayed count; three balanced dropdowns; alphabetical entry blocks; table columns; heading syntax and whitespace; and correspondence with included audit records.
 
-The structural check passes with **263 resources, 549 internal fragment links, and 17 domain rows**. Existing resource identities, URLs, and explicit anchors are preserved. Local rendering and browser checks confirmed the compact contents, neutral category introduction, platform labels, subsection shortcuts, and functioning A–Z letter navigation. Rendered DOM checks found no missing fragment targets and confirmed three initially closed dropdowns. A local preview approximates GitHub rendering; it is not the live GitHub page.
+The structural check passes with **263 resources, 616 internal fragment links, and 17 domain-index rows**, plus the new 12-row overview matrix. Existing resource identities, URLs, and explicit anchors are preserved. Local rendering and browser checks confirmed the six-node Mermaid map, compact matrix, section links, and matrix-to-resource navigation. Rendered DOM checks found no missing fragment targets; the three dropdowns retain their initially closed state. A local preview approximates GitHub rendering; it is not the live GitHub page.
 
 The current external-link sweep checked **273 URLs**: **249 reachable**, **5 JavaScript shells**, **11 HTTP errors**, **3 network errors**, and **5 possible access/challenge responses**. These are bounded public GET observations (six workers, 15-second timeout), not a certification of API operation or unrestricted licensing. A simple CAPTCHA script reference can conservatively trigger manual review. Publisher/UNECE/BioPortal/SciCrunch restrictions and certificate/network errors are retained transparently in `link-check.csv`; primary documentation and artifacts support the scoped entries independently.
 
