@@ -109,7 +109,7 @@ Full names and common abbreviations appear together. Each link opens the resourc
 <details>
 <summary><strong>🏷️ Resource-type legend</strong> — what each symbol means</summary>
 
-Entries may include up to two type tags. Topic icons identify themes; scientific icons identify disciplinary subsections.
+Headings carry the shared resource type; item tags identify additional roles or distinguish resource types within mixed sections. Topic icons identify themes; scientific icons identify disciplinary subsections.
 
 | Tag | Resource type |
 | --- | --- |
@@ -128,13 +128,13 @@ Entries may include up to two type tags. Topic icons identify themes; scientific
 
 Choose what to report about a study, experiment, or model.
 
-- <a id="resource-apa-jars"></a>[APA JARS](https://apastyle.apa.org/jars) - Reporting standards for quantitative, qualitative, and mixed methods research in psychology. 📋 `Guideline`
-- <a id="resource-astm-d4065"></a>[ASTM D4065](https://doi.org/10.1520/D4065-20) - Standard practice for determining and reporting the dynamic mechanical properties of plastics. Full standard requires access beyond the public scope. 📋 `Guideline`
-- <a id="resource-miappe"></a>[MIAPPE](https://www.miappe.org/) - Minimum information checklist and metadata model for describing plant phenotyping experiments. 📋 `Guideline` 🧩 `Specification`
-- <a id="resource-minseqe"></a>[MINSEQE](https://doi.org/10.5281/zenodo.5706412) - Minimum information recommendations for describing high-throughput nucleotide sequencing experiments. 📋 `Guideline`
-- <a id="resource-miqe-20"></a>[MIQE 2.0](https://doi.org/10.1093/clinchem/hvaf043) - Reporting guidance for quantitative real-time PCR experiments, including experimental design, controls, and analysis. 📋 `Guideline`
-- <a id="resource-model-cards"></a>[Model Cards](https://doi.org/10.1145/3287560.3287596) - Structured documentation of machine learning models, intended uses, evaluation conditions, and limitations. 📋 `Guideline`
-- <a id="resource-rembi"></a>[REMBI](https://doi.org/10.1038/s41592-021-01166-8) - Recommended metadata for biological images, linking image data to experimental and acquisition context. 📋 `Guideline`
+- <a id="resource-apa-jars"></a>[APA JARS](https://apastyle.apa.org/jars) - Reporting standards for quantitative, qualitative, and mixed methods research in psychology.
+- <a id="resource-astm-d4065"></a>[ASTM D4065](https://doi.org/10.1520/D4065-20) - Standard practice for determining and reporting the dynamic mechanical properties of plastics. Full standard requires access beyond the public scope.
+- <a id="resource-miappe"></a>[MIAPPE](https://www.miappe.org/) - Minimum information checklist and metadata model for describing plant phenotyping experiments. 🧩 `Specification`
+- <a id="resource-minseqe"></a>[MINSEQE](https://doi.org/10.5281/zenodo.5706412) - Minimum information recommendations for describing high-throughput nucleotide sequencing experiments.
+- <a id="resource-miqe-20"></a>[MIQE 2.0](https://doi.org/10.1093/clinchem/hvaf043) - Reporting guidance for quantitative real-time PCR experiments, including experimental design, controls, and analysis.
+- <a id="resource-model-cards"></a>[Model Cards](https://doi.org/10.1145/3287560.3287596) - Structured documentation of machine learning models, intended uses, evaluation conditions, and limitations.
+- <a id="resource-rembi"></a>[REMBI](https://doi.org/10.1038/s41592-021-01166-8) - Recommended metadata for biological images, linking image data to experimental and acquisition context.
 
 [↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
@@ -149,63 +149,63 @@ Choose the fields, relationships, and exchange formats for a scientific record. 
 
 ### 🌐 Across Disciplines
 
-- <a id="resource-allotrope-framework"></a>[Allotrope Framework](https://docs.allotrope.org/) - Data formats, models, and ontologies for representing laboratory analytical data and processes. 🧩 `Specification` 🕸️ `Vocabulary`
-- <a id="resource-core-scientific-metadata-model"></a>[Core Scientific Metadata Model (CSMD)](https://icatproject-contrib.github.io/CSMD/) - Model for facility science metadata linking investigations, samples, instruments, datasets, and data files. 🧩 `Specification`
-- <a id="resource-isa"></a>[ISA](https://isa-tools.org/format/specification) - Investigation, Study, and Assay model with ISA-Tab and ISA-JSON formats for experimental metadata. 🧩 `Specification`
-- <a id="resource-scischemaorg"></a>[SciSchema.org](https://scischema.org/) - Expert-annotated schemas for scientific process descriptions, published as JSON Schema and SHACL across multiple disciplines. 🧩 `Specification`
+- <a id="resource-allotrope-framework"></a>[Allotrope Framework](https://docs.allotrope.org/) - Data formats, models, and ontologies for representing laboratory analytical data and processes. 🕸️ `Vocabulary`
+- <a id="resource-core-scientific-metadata-model"></a>[Core Scientific Metadata Model (CSMD)](https://icatproject-contrib.github.io/CSMD/) - Model for facility science metadata linking investigations, samples, instruments, datasets, and data files.
+- <a id="resource-isa"></a>[ISA](https://isa-tools.org/format/specification) - Investigation, Study, and Assay model with ISA-Tab and ISA-JSON formats for experimental metadata.
+- <a id="resource-scischemaorg"></a>[SciSchema.org](https://scischema.org/) - Expert-annotated schemas for scientific process descriptions, published as JSON Schema and SHACL across multiple disciplines.
 
 <a id="chemistry-and-materials"></a>
 
 ### ⚗️ Chemistry and Materials
 
-- <a id="resource-coremeta4cat"></a>[CoreMeta4Cat](https://github.com/nfdi4cat/CoreMeta4Cat) - LinkML metadata reference collection for catalysis research. 🧩 `Specification`
-- <a id="resource-crystallographic-information-framework"></a>[Crystallographic Information Framework (CIF)](https://www.iucr.org/resources/cif) - Exchange format and dictionaries for crystallographic structures, experiments, and results. 🧩 `Specification`
-- <a id="resource-enzymeml"></a>[EnzymeML](https://enzymeml.github.io/) - Exchange format for enzyme reaction experiments, including reaction conditions and kinetic measurements. 🧩 `Specification`
-- <a id="resource-nanomine"></a>[NanoMine](https://pubs.aip.org/aip/apm/article/6/11/111108/121743/NanoMine-schema-An-extensible-data-representation) - Polymer nanocomposite data schema connecting composition, processing, characterization, and material properties. 🧩 `Specification`
-- <a id="resource-nexus"></a>[NeXus](https://fairmat-nfdi.github.io/nexus_definitions/) - Definitions for organizing scientific measurements and associated metadata, including technique-specific application definitions. 🧩 `Specification`
-- <a id="resource-nomad-metainfo"></a>[NOMAD Metainfo](https://docs.nomad-lab.eu/reference/metainfo.html) - Extensible metadata framework for describing materials science calculations, experiments, and their results. 🧩 `Specification`
-- <a id="resource-open-reaction-database"></a>[Open Reaction Database](https://github.com/open-reaction-database/ord-schema) - Reaction data model and tools for recording chemical inputs, conditions, procedures, and outcomes. 🧩 `Specification` 🛠️ `Tool`
-- <a id="resource-optimade"></a>[OPTIMADE](https://www.optimade.org/) - Common API specification and data structures for querying interoperable materials databases. 🧩 `Specification`
+- <a id="resource-coremeta4cat"></a>[CoreMeta4Cat](https://github.com/nfdi4cat/CoreMeta4Cat) - LinkML metadata reference collection for catalysis research.
+- <a id="resource-crystallographic-information-framework"></a>[Crystallographic Information Framework (CIF)](https://www.iucr.org/resources/cif) - Exchange format and dictionaries for crystallographic structures, experiments, and results.
+- <a id="resource-enzymeml"></a>[EnzymeML](https://enzymeml.github.io/) - Exchange format for enzyme reaction experiments, including reaction conditions and kinetic measurements.
+- <a id="resource-nanomine"></a>[NanoMine](https://pubs.aip.org/aip/apm/article/6/11/111108/121743/NanoMine-schema-An-extensible-data-representation) - Polymer nanocomposite data schema connecting composition, processing, characterization, and material properties.
+- <a id="resource-nexus"></a>[NeXus](https://fairmat-nfdi.github.io/nexus_definitions/) - Definitions for organizing scientific measurements and associated metadata, including technique-specific application definitions.
+- <a id="resource-nomad-metainfo"></a>[NOMAD Metainfo](https://docs.nomad-lab.eu/reference/metainfo.html) - Extensible metadata framework for describing materials science calculations, experiments, and their results.
+- <a id="resource-open-reaction-database"></a>[Open Reaction Database](https://github.com/open-reaction-database/ord-schema) - Reaction data model and tools for recording chemical inputs, conditions, procedures, and outcomes. 🛠️ `Tool`
+- <a id="resource-optimade"></a>[OPTIMADE](https://www.optimade.org/) - Common API specification and data structures for querying interoperable materials databases.
 
 <a id="biology-medicine-and-neuroscience"></a>
 
 ### 🧬 Biology, Medicine, and Neuroscience
 
-- <a id="resource-bids"></a>[BIDS](https://bids-specification.readthedocs.io/en/stable/) - Conventions for organizing neuroimaging and related data with structured metadata and directory layouts. 🧩 `Specification`
-- <a id="resource-cdisc"></a>[CDISC](https://www.cdisc.org/standards) - Standards for representing and exchanging clinical research data from collection through analysis and submission. 🧩 `Specification`
-- <a id="resource-dicom"></a>[DICOM](https://www.dicomstandard.org/current) - Standard for medical imaging information, including image objects, acquisition metadata, and exchange services. 🧩 `Specification`
-- <a id="resource-mixs"></a>[MIxS](https://genomicsstandardsconsortium.github.io/mixs/) - Minimum information checklists and environmental extensions for describing sequence data and their sampling context. 📋 `Guideline` 🧩 `Specification`
-- <a id="resource-ncbi-biosample"></a>[NCBI BioSample](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/) - Attribute packages for describing biological source materials used in sequencing and other experiments. 🧩 `Specification`
-- <a id="resource-neurodata-without-borders"></a>[Neurodata Without Borders (NWB)](https://nwb.org/) - Data standard and software ecosystem for neurophysiology recordings and experimental metadata. 🧩 `Specification`
-- <a id="resource-ome-data-model"></a>[OME Data Model](https://docs.openmicroscopy.org/ome-model/6.3.1/) - Model for microscopy images, instruments, acquisition settings, and associated metadata. 🧩 `Specification`
-- <a id="resource-ome-zarr"></a>[OME-Zarr](https://ngff.openmicroscopy.org/) - Next-generation file format for multidimensional bioimaging data and metadata using Zarr storage. 🧩 `Specification`
-- <a id="resource-openehr"></a>[openEHR](https://specifications.openehr.org/) - Specifications and archetype-based models for interoperable electronic health record information. 🧩 `Specification`
-- <a id="resource-openminds"></a>[openMINDS](https://github.com/openMetadataInitiative/openMINDS) - Modular metadata schemas for neuroscience research products, specimens, activities, and their relationships. 🧩 `Specification`
-- <a id="resource-sbml"></a>[SBML](https://sbml.org/) - Exchange format for computational models of biological processes, including reaction networks and model parameters. 🧩 `Specification`
+- <a id="resource-bids"></a>[BIDS](https://bids-specification.readthedocs.io/en/stable/) - Conventions for organizing neuroimaging and related data with structured metadata and directory layouts.
+- <a id="resource-cdisc"></a>[CDISC](https://www.cdisc.org/standards) - Standards for representing and exchanging clinical research data from collection through analysis and submission.
+- <a id="resource-dicom"></a>[DICOM](https://www.dicomstandard.org/current) - Standard for medical imaging information, including image objects, acquisition metadata, and exchange services.
+- <a id="resource-mixs"></a>[MIxS](https://genomicsstandardsconsortium.github.io/mixs/) - Minimum information checklists and environmental extensions for describing sequence data and their sampling context. 📋 `Guideline`
+- <a id="resource-ncbi-biosample"></a>[NCBI BioSample](https://www.ncbi.nlm.nih.gov/biosample/docs/packages/) - Attribute packages for describing biological source materials used in sequencing and other experiments.
+- <a id="resource-neurodata-without-borders"></a>[Neurodata Without Borders (NWB)](https://nwb.org/) - Data standard and software ecosystem for neurophysiology recordings and experimental metadata.
+- <a id="resource-ome-data-model"></a>[OME Data Model](https://docs.openmicroscopy.org/ome-model/6.3.1/) - Model for microscopy images, instruments, acquisition settings, and associated metadata.
+- <a id="resource-ome-zarr"></a>[OME-Zarr](https://ngff.openmicroscopy.org/) - Next-generation file format for multidimensional bioimaging data and metadata using Zarr storage.
+- <a id="resource-openehr"></a>[openEHR](https://specifications.openehr.org/) - Specifications and archetype-based models for interoperable electronic health record information.
+- <a id="resource-openminds"></a>[openMINDS](https://github.com/openMetadataInitiative/openMINDS) - Modular metadata schemas for neuroscience research products, specimens, activities, and their relationships.
+- <a id="resource-sbml"></a>[SBML](https://sbml.org/) - Exchange format for computational models of biological processes, including reaction networks and model parameters.
 
 <a id="earth-and-environmental-sciences"></a>
 
 ### 🌍 Earth and Environmental Sciences
 
-- <a id="resource-cf-conventions"></a>[CF Conventions](https://cfconventions.org/) - Climate and Forecast metadata conventions for interpreting variables, coordinates, and units in scientific datasets. 🧩 `Specification`
+- <a id="resource-cf-conventions"></a>[CF Conventions](https://cfconventions.org/) - Climate and Forecast metadata conventions for interpreting variables, coordinates, and units in scientific datasets.
 - <a id="resource-darwin-core"></a>[Darwin Core](https://dwc.tdwg.org/) - Standard terms for sharing biodiversity information about organisms, occurrences, sampling events, and related entities. 🕸️ `Vocabulary`
-- <a id="resource-ecological-metadata-language"></a>[Ecological Metadata Language (EML)](https://eml.ecoinformatics.org/) - Metadata standard for describing ecological datasets, methods, coverage, entities, and attributes. 🧩 `Specification`
+- <a id="resource-ecological-metadata-language"></a>[Ecological Metadata Language (EML)](https://eml.ecoinformatics.org/) - Metadata standard for describing ecological datasets, methods, coverage, entities, and attributes.
 
 <a id="physics-and-astronomy"></a>
 
 ### ⚛️ Physics and Astronomy
 
-- <a id="resource-edm4hep"></a>[EDM4hep](https://github.com/key4hep/EDM4hep) - Common event data model for high-energy physics simulation, reconstruction, and analysis. 🧩 `Specification`
-- <a id="resource-fits"></a>[FITS](https://fits.gsfc.nasa.gov/fits_standard.html) - Standard format for astronomical data with headers describing arrays, tables, and observations. 🧩 `Specification`
-- <a id="resource-hepdata-submission-format"></a>[HEPData Submission Format](https://hepdata-submission.readthedocs.io/en/latest/) - YAML format for high-energy physics tables, variables, uncertainties, and associated submission metadata. 🧩 `Specification`
-- <a id="resource-ivoa-standards"></a>[IVOA Standards](https://www.ivoa.net/documents/) - Specifications for interoperable astronomical data models, discovery, access, and exchange within the Virtual Observatory. 🧩 `Specification`
+- <a id="resource-edm4hep"></a>[EDM4hep](https://github.com/key4hep/EDM4hep) - Common event data model for high-energy physics simulation, reconstruction, and analysis.
+- <a id="resource-fits"></a>[FITS](https://fits.gsfc.nasa.gov/fits_standard.html) - Standard format for astronomical data with headers describing arrays, tables, and observations.
+- <a id="resource-hepdata-submission-format"></a>[HEPData Submission Format](https://hepdata-submission.readthedocs.io/en/latest/) - YAML format for high-energy physics tables, variables, uncertainties, and associated submission metadata.
+- <a id="resource-ivoa-standards"></a>[IVOA Standards](https://www.ivoa.net/documents/) - Specifications for interoperable astronomical data models, discovery, access, and exchange within the Virtual Observatory.
 
 <a id="social-and-behavioral-sciences"></a>
 
 ### 🧠 Social and Behavioral Sciences
 
-- <a id="resource-ddi"></a>[DDI](https://ddialliance.org/) - Standards for describing social science studies, instruments, variables, and research data across their lifecycle. 🧩 `Specification`
-- <a id="resource-psych-ds"></a>[Psych-DS](https://psychds-docs.readthedocs.io/en/latest/) - Dataset organization and metadata specification for psychological research data. 🧩 `Specification`
+- <a id="resource-ddi"></a>[DDI](https://ddialliance.org/) - Standards for describing social science studies, instruments, variables, and research data across their lifecycle.
+- <a id="resource-psych-ds"></a>[Psych-DS](https://psychds-docs.readthedocs.io/en/latest/) - Dataset organization and metadata specification for psychological research data.
 
 [↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
@@ -221,17 +221,17 @@ Connect records to shared scientific concepts, experimental context, quantity ki
 
 Reuse terms and relationships for describing scientific entities, methods, and events.
 
-- <a id="resource-chemical-methods-ontology"></a>[Chemical Methods Ontology (CHMO)](https://obofoundry.org/ontology/chmo.html) - Vocabulary for methods used to collect, prepare, and characterize chemical and material samples. 🕸️ `Vocabulary`
-- <a id="resource-cognitive-atlas"></a>[Cognitive Atlas](https://www.cognitiveatlas.org/) - Knowledge base connecting cognitive concepts to experimental tasks and their relationships. 🕸️ `Vocabulary`
-- <a id="resource-emmo"></a>[EMMO](https://github.com/emmo-repo/EMMO) - Ontological framework for representing materials, physical phenomena, measurements, and modeling concepts. 🕸️ `Vocabulary`
-- <a id="resource-hed"></a>[HED](https://www.hedtags.org/hed-resources/hed-specification/01_Introduction.html) - Hierarchical Event Descriptors for machine-readable annotation of events in experimental data. 🕸️ `Vocabulary`
+- <a id="resource-chemical-methods-ontology"></a>[Chemical Methods Ontology (CHMO)](https://obofoundry.org/ontology/chmo.html) - Vocabulary for methods used to collect, prepare, and characterize chemical and material samples.
+- <a id="resource-cognitive-atlas"></a>[Cognitive Atlas](https://www.cognitiveatlas.org/) - Knowledge base connecting cognitive concepts to experimental tasks and their relationships.
+- <a id="resource-emmo"></a>[EMMO](https://github.com/emmo-repo/EMMO) - Ontological framework for representing materials, physical phenomena, measurements, and modeling concepts.
+- <a id="resource-hed"></a>[HED](https://www.hedtags.org/hed-resources/hed-specification/01_Introduction.html) - Hierarchical Event Descriptors for machine-readable annotation of events in experimental data.
 - <a id="resource-hed-task-models"></a>[HED Task Models](https://www.hedtags.org/hed-task/) - Structured task descriptions connecting experimental designs, conditions, and cognitive processes. 🧩 `Specification`
-- <a id="resource-metadata4ing"></a>[Metadata4Ing](https://w3id.org/nfdi4ing/metadata4ing/) - Ontology for describing research data generation, investigated objects, methods, tools, and participants. 🕸️ `Vocabulary`
-- <a id="resource-obi"></a>[OBI](https://obi-ontology.org/) - Ontology for Biomedical Investigations covering study designs, assays, instruments, materials, and data. 🕸️ `Vocabulary`
-- <a id="resource-pmd-core-ontology"></a>[PMD Core Ontology (PMDco)](https://w3id.org/pmd/co/) - Ontology for connecting materials, processes, equipment, and data in materials science and engineering. 🕸️ `Vocabulary`
-- <a id="resource-smart-protocols"></a>[SMART Protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC5683383/) - Ontology for representing experimental protocols, including steps, reagents, equipment, and sample information. 🕸️ `Vocabulary`
-- <a id="resource-sosassn"></a>[SOSA/SSN](https://www.w3.org/TR/vocab-ssn/) - W3C ontologies for sensors, observations, sampling, actuators, and their scientific context. 🕸️ `Vocabulary`
-- <a id="resource-the-world-avatar"></a>[The World Avatar](https://github.com/TheWorldAvatar) - Knowledge graph ecosystem with domain ontologies and agents, including chemistry and laboratory representations. 🕸️ `Vocabulary` 🛠️ `Tool`
+- <a id="resource-metadata4ing"></a>[Metadata4Ing](https://w3id.org/nfdi4ing/metadata4ing/) - Ontology for describing research data generation, investigated objects, methods, tools, and participants.
+- <a id="resource-obi"></a>[OBI](https://obi-ontology.org/) - Ontology for Biomedical Investigations covering study designs, assays, instruments, materials, and data.
+- <a id="resource-pmd-core-ontology"></a>[PMD Core Ontology (PMDco)](https://w3id.org/pmd/co/) - Ontology for connecting materials, processes, equipment, and data in materials science and engineering.
+- <a id="resource-smart-protocols"></a>[SMART Protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC5683383/) - Ontology for representing experimental protocols, including steps, reagents, equipment, and sample information.
+- <a id="resource-sosassn"></a>[SOSA/SSN](https://www.w3.org/TR/vocab-ssn/) - W3C ontologies for sensors, observations, sampling, actuators, and their scientific context.
+- <a id="resource-the-world-avatar"></a>[The World Avatar](https://github.com/TheWorldAvatar) - Knowledge graph ecosystem with domain ontologies and agents, including chemistry and laboratory representations. 🛠️ `Tool`
 
 <a id="quantities-and-measurement-units"></a>
 
@@ -257,10 +257,10 @@ Specify procedures, execute analyses, and document laboratory work.
 
 Represent laboratory operations and communicate with instruments.
 
-- <a id="resource-autoprotocol"></a>[Autoprotocol](https://autoprotocol.org/) - Structured language for specifying experimental operations and their parameters for laboratory automation. 🧩 `Specification`
-- <a id="resource-labop"></a>[LabOP](https://bioprotocols.github.io/labop/) - Laboratory Open Protocol language for representing protocol primitives, control flow, and protocol execution. 🧩 `Specification` 🛠️ `Tool`
-- <a id="resource-sila-2"></a>[SiLA 2](https://sila-standard.com/) - Communication standard for integrating laboratory instruments, services, and automation software. 🧩 `Specification`
-- <a id="resource-xdl"></a>[XDL](https://pubmed.ncbi.nlm.nih.gov/33004517/) - Chemical Description Language for representing synthesis procedures in a form that supports automated execution. 🧩 `Specification`
+- <a id="resource-autoprotocol"></a>[Autoprotocol](https://autoprotocol.org/) - Structured language for specifying experimental operations and their parameters for laboratory automation.
+- <a id="resource-labop"></a>[LabOP](https://bioprotocols.github.io/labop/) - Laboratory Open Protocol language for representing protocol primitives, control flow, and protocol execution. 🛠️ `Tool`
+- <a id="resource-sila-2"></a>[SiLA 2](https://sila-standard.com/) - Communication standard for integrating laboratory instruments, services, and automation software.
+- <a id="resource-xdl"></a>[XDL](https://pubmed.ncbi.nlm.nih.gov/33004517/) - Chemical Description Language for representing synthesis procedures in a form that supports automated execution.
 
 <a id="computational-workflows"></a>
 
@@ -279,8 +279,8 @@ Describe and run scientific analyses and simulations.
 
 Record experiments and publish reusable procedural descriptions.
 
-- <a id="resource-chemotion"></a>[Chemotion](https://chemotion.net/) - Electronic laboratory notebook and repository for recording, managing, and sharing chemical experiments and analytical data. 🛠️ `Tool`
-- <a id="resource-protocolsio"></a>[protocols.io](https://www.protocols.io/) - Platform for publishing, versioning, and sharing step-by-step research protocols. 🛠️ `Tool`
+- <a id="resource-chemotion"></a>[Chemotion](https://chemotion.net/) - Electronic laboratory notebook and repository for recording, managing, and sharing chemical experiments and analytical data.
+- <a id="resource-protocolsio"></a>[protocols.io](https://www.protocols.io/) - Platform for publishing, versioning, and sharing step-by-step research protocols.
 
 [↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
@@ -368,7 +368,7 @@ Find established resources and the communities developing or coordinating them.
 
 ## 🤝 Contributing
 
-Suggest additions or corrections through an [issue](https://github.com/scischema/awesome-machine-actionable-science/issues) or [pull request](https://github.com/scischema/awesome-machine-actionable-science/pulls). Include an authoritative public link, a concise description, and one primary thematic location. Choose up to two tags from the [legend](#legend). Add the resource to the A–Z index and, where useful, the domain guide. Keep entries alphabetical within their subsection and include common abbreviations with the full name.
+Suggest additions or corrections through an [issue](https://github.com/scischema/awesome-machine-actionable-science/issues) or [pull request](https://github.com/scischema/awesome-machine-actionable-science/pulls). Include an authoritative public link, a concise description, and one primary thematic location. Use up to two tags from the [legend](#legend) only where they add information beyond the heading. Add the resource to the A–Z index and, where useful, the domain guide. Keep entries alphabetical within their subsection and include common abbreviations with the full name.
 
 <a id="license"></a>
 
