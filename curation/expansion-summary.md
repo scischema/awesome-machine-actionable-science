@@ -1,6 +1,6 @@
 # Curation summary and maintenance notes
 
-Updated **6 December 2026**. The first expansion grew the list from 97 to 197 resources (commit `709ac21`). This follow-up adds 66 scoped resources, bringing the list to **263**. Consult Git history for the publication commit, attributed to `Codex <codex@openai.com>`.
+Updated **6 December 2026**. The first expansion grew the list from 97 to 197 resources (commit `709ac21`); the lead review added 66 resources (commit `ce6dab4`), bringing the list to **263**. The current editorial revision clarifies roles and improves navigation. Consult Git history for authorship and publication records.
 
 ## Organization and scope
 
@@ -10,11 +10,23 @@ Updated **6 December 2026**. The first expansion grew the list from 97 to 197 re
 | Disciplinary starting-point rows | 10 | 17 | 17 |
 | Start Here questions | 8 | 13 | 13 |
 | Main resource themes | 8 | 12 | 12 |
-| Resource types in the legend | 6 | 8 | 8 |
+| Resource types in the legend | 6 | 8 | 10 |
 
-Each resource has one description, a stable explicit anchor, and one canonical A–Z pointer. Domain pointers and aliases are navigation aids, not additional resources. All 197 first-expansion descriptions and their anchors are retained. The original 97 identities and 130 original anchors remain. License and acknowledgement text are unchanged.
+Each resource has one description, a stable explicit anchor, and one canonical A–Z pointer. Domain pointers and aliases are navigation aids, not additional resources. All 263 resource identities and existing anchors are retained; descriptions and type labels have received an editorial clarification pass. The original 97 identities and 130 original anchors remain. License and acknowledgement text are unchanged.
 
-The README remains the complete browsable list, with icon-based contents, a question-led introduction, three closed dropdown indexes, alphabetized entries, and section return links. Shared resource types are implicit in clear headings; tags distinguish additional roles in mixed groups. SciSchema.org remains alongside ISA in the record-structuring route and retains its landscape description.
+The README remains the complete browsable list, with compact icon-led contents, a question-led introduction, three closed dropdown indexes, alphabetized entries, and section return links. Shared resource types are implicit in clear headings; tags distinguish additional roles in mixed groups. Examples remain in the Start Here guide and individual entries; category introductions describe their full scope without selective resource callouts.
+
+## Editorial and navigation refinement
+
+The follow-up design review studied [Awesome Python](https://github.com/vinta/awesome-python), [Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), and the maintainer's [oral-history](https://github.com/jd-coderepos/awesome-oral-history-ai) and [peer-review](https://github.com/jd-coderepos/awesome-scientific-peer-review) lists. The adopted patterns are functional grouping, brief category introductions, direct subsection navigation, consistent entry descriptions, and limited metadata tags. No external branding or layout assets were copied.
+
+- Grouped the 12 themes into a two-column contents table while retaining the existing section names and anchors.
+- Added 29 subsection shortcuts and 24 A–Z letter shortcuts, preserving the three-dropdown structure.
+- Added 🖥️ Platform and 🗄️ Repository roles, distinguishing integrated research environments and artifact archives from focused software tools.
+- Reviewed 19 entries for their principal roles and synchronized the evidence register. Reusable capture templates remain distinct from their host platform.
+- Removed selective resource mentions from section introductions and the redundant standalone resource spotlight; examples remain in the question-led guide.
+
+These are functional labels, not mutually exclusive quality rankings. Types are shown only where they clarify an entry's role.
 
 The follow-up extends biomedical and materials graphs, surveys, psychology and neuroimaging, research-software metadata, semantic publishing, planning interfaces, mathematics, ecology, humanities Linked Data, and specific NFDI artifacts. Broad topics were narrowed to named reusable artifacts. This is a curated reference, not an exhaustive catalog or feature-equivalence matrix.
 
@@ -54,7 +66,7 @@ Public search does not imply unrestricted bulk access. Code availability does no
 
 `check_readme.py` checks unique canonical descriptions, names, URLs and explicit anchors; internal links; one A–Z pointer per resource; supported tags; displayed count; three balanced dropdowns; alphabetical entry blocks; table columns; heading syntax and whitespace; and correspondence with included audit records.
 
-The structural check passes with **263 resources, 503 internal fragment links, and 17 domain rows**. All 197 existing descriptions and 251 explicit anchors were preserved. The Markdown was parsed and locally rendered; the contents and expanded graph section were visually inspected. Rendered DOM checks confirmed 263 resource anchors, no missing fragment targets, and three initially closed dropdowns. This was a local preview, not a live GitHub rendering of unpublished changes.
+The structural check passes with **263 resources, 549 internal fragment links, and 17 domain rows**. Existing resource identities, URLs, and explicit anchors are preserved. Local rendering and browser checks confirmed the compact contents, neutral category introduction, platform labels, subsection shortcuts, and functioning A–Z letter navigation. Rendered DOM checks found no missing fragment targets and confirmed three initially closed dropdowns. A local preview approximates GitHub rendering; it is not the live GitHub page.
 
 The current external-link sweep checked **273 URLs**: **249 reachable**, **5 JavaScript shells**, **11 HTTP errors**, **3 network errors**, and **5 possible access/challenge responses**. These are bounded public GET observations (six workers, 15-second timeout), not a certification of API operation or unrestricted licensing. A simple CAPTCHA script reference can conservatively trigger manual review. Publisher/UNECE/BioPortal/SciCrunch restrictions and certificate/network errors are retained transparently in `link-check.csv`; primary documentation and artifacts support the scoped entries independently.
 

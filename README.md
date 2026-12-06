@@ -10,20 +10,16 @@ A curated list of schemas, scientific knowledge graphs, structured evidence, sta
 
 ## 📑 Contents
 
-🌱 [Start Here](#start-here)<br>
-🧭 [Find Resources](#find-resources)<br>
-📋 [Reporting Guidelines](#reporting-guidelines)<br>
-🧩 [Scientific Data Models and Formats](#scientific-data-models-and-formats)<br>
-🕸️ [Scientific Meaning and Measurement](#scientific-meaning-and-measurement)<br>
-🌐 [Scientific Knowledge Graphs and Structured Findings](#scientific-knowledge-graphs-and-structured-findings)<br>
-💬 [Scientific Claims, Evidence, and Semantic Publishing](#claims-evidence-and-semantic-publishing)<br>
-🧪 [Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools)<br>
-💻 [Research Software, Computational Methods, and Interfaces](#research-software-methods-and-interfaces)<br>
-🔗 [Provenance and Research Objects](#provenance-and-research-objects)<br>
-🔎 [Data Discovery and Citation](#data-discovery-and-citation)<br>
-🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation)<br>
-🗓️ [Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management)<br>
-🗂️ [Standards Registries and Communities](#standards-registries-and-communities)
+🌱 [Start Here](#start-here) · 🧭 [Find Resources](#find-resources)
+
+| Describe and connect research | Reuse and manage research |
+| --- | --- |
+| 📋 [Reporting Guidelines](#reporting-guidelines) | 🧪 [Protocols, Workflows, and Laboratory Tools](#protocols-workflows-and-laboratory-tools) |
+| 🧩 [Scientific Data Models and Formats](#scientific-data-models-and-formats) | 💻 [Research Software, Computational Methods, and Interfaces](#research-software-methods-and-interfaces) |
+| 🕸️ [Scientific Meaning and Measurement](#scientific-meaning-and-measurement) | 🔎 [Data Discovery and Citation](#data-discovery-and-citation) |
+| 🌐 [Scientific Knowledge Graphs and Structured Findings](#scientific-knowledge-graphs-and-structured-findings) | 🛠️ [Schema Authoring and Validation](#schema-authoring-and-validation) |
+| 💬 [Scientific Claims, Evidence, and Semantic Publishing](#claims-evidence-and-semantic-publishing) | 🗓️ [Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) |
+| 🔗 [Provenance and Research Objects](#provenance-and-research-objects) | 🗂️ [Standards Registries and Communities](#standards-registries-and-communities) |
 
 <a id="browse-by-task"></a>
 <a id="start-here"></a>
@@ -49,8 +45,6 @@ Start with the question you need to answer. The examples illustrate complementar
 | How can I share a research plan? | Structured registration templates or interoperable data management plans. | [OSF Registrations](#resource-osf-registrations) for study intentions; [RDA DMP Common Standard](#resource-rda-dmp-common-standard) for stewardship records.<br>→ [🗓️ Research Planning and Machine-Actionable Data Management](#research-planning-and-data-management) |
 
 **How the pieces fit:** a reporting guideline identifies information to capture; a scientific data model structures it; a vocabulary supplies shared terms; a validator checks encoded constraints. Protocols, provenance, and discovery metadata support execution, traceability, and reuse.
-
-**SciSchema.org’s role:** [SciSchema.org](#resource-scischemaorg) supplies expert-annotated schemas for describing specific scientific processes across disciplines, with JSON Schema and SHACL representations. These process schemas complement reporting guidelines, scientific vocabularies, and workflow languages.
 
 <a id="find-resources"></a>
 
@@ -94,32 +88,34 @@ These are disciplinary starting points. Cross-disciplinary resources also apply,
 
 Full names and common abbreviations appear together. Each link opens the resource’s entry in this README. Historical names and grouped components appear in the aliases row.
 
+**Jump to:** [A](#index-a) · [B](#index-b) · [C](#index-c) · [D](#index-d) · [E](#index-e) · [F](#index-f) · [G](#index-g) · [H](#index-h) · [I](#index-i) · [J](#index-j) · [K](#index-k) · [L](#index-l) · [M](#index-m) · [N](#index-n) · [O](#index-o) · [P](#index-p) · [Q](#index-q) · [R](#index-r) · [S](#index-s) · [T](#index-t) · [U](#index-u) · [W](#index-w) · [X](#index-x) · [Z](#index-z)
+
 | Initial | Resources |
 | --- | --- |
-| **A** | [AgroPortal](#resource-agroportal) · [AGROVOC](#resource-agrovoc) · [AiiDA](#resource-aiida) · [Allotrope Framework](#resource-allotrope-framework) · [AMiner Citation Networks](#resource-aminer-citation-networks) · [APA JARS](#resource-apa-jars) · [ARIADNE Ontology (AO-Cat)](#resource-ao-cat) · [ASTM D4065](#resource-astm-d4065) · [Autoprotocol](#resource-autoprotocol) |
-| **B** | [BattINFO](#resource-battinfo) · [BIDS](#resource-bids) · [Binder](#resource-binder) · [bio.tools](#resource-bio-tools) · [BioCompute Objects](#resource-biocompute-objects) · [Biological Expression Language (BEL)](#resource-bel) · [Bioschemas](#resource-bioschemas) · [biotoolsSchema](#resource-biotoolsschema) · [BrainMap](#resource-brainmap) |
-| **C** | [CDISC](#resource-cdisc) · [CEDAR](#resource-cedar) · [CERN Analysis Preservation](#resource-cern-analysis-preservation) · [CESSDA Data Catalogue](#resource-cessda-data-catalogue) · [CESSDA Metadata Model (CMM)](#resource-cessda-metadata-model) · [CESSDA Vocabulary Service](#resource-cessda-vocabulary-service) · [CF Conventions](#resource-cf-conventions) · [Chemical Methods Ontology (CHMO)](#resource-chemical-methods-ontology) · [Chemotion](#resource-chemotion) · [CIDOC CRM](#resource-cidoc-crm) · [Citation File Format (CFF)](#resource-citation-file-format) · [CLARIN CMDI](#resource-clarin-cmdi) · [CodeMeta](#resource-codemeta) · [Cognitive Atlas](#resource-cognitive-atlas) · [Cognitive Paradigm Ontology (CogPO)](#resource-cognitive-paradigm-ontology) · [COMBINE Archive](#resource-combine-archive) · [Common API for machine-actionable DMPs](#resource-common-madmp-api) · [Common Workflow Language (CWL)](#resource-common-workflow-language) · [Contributor Roles Taxonomy (CRediT)](#resource-credit) · [Cooperation Databank (CoDa)](#resource-cooperation-databank) · [Core Scientific Metadata Model (CSMD)](#resource-core-scientific-metadata-model) · [CoreMeta4Cat](#resource-coremeta4cat) · [CRMinf](#resource-crminf) · [CRMsci](#resource-crmsci) · [CRMsoc](#resource-crmsoc) · [Croissant](#resource-croissant) · [Crystallographic Information Framework (CIF)](#resource-crystallographic-information-framework) · [CS-KG](#resource-cs-kg) |
-| **D** | [Darwin Core](#resource-darwin-core) · [Data Stewardship Wizard](#resource-data-stewardship-wizard) · [Data Tag Suite (DATS)](#resource-data-tag-suite) · [DataCite Metadata Schema](#resource-datacite-metadata-schema) · [DataCite PID Graph](#resource-datacite-pid-graph) · [DataDesc](#resource-datadesc) · [DCAT](#resource-dcat) · [DCMI Metadata Standards Index](#resource-dcmi-metadata-standards-index) · [DDI](#resource-ddi) · [DICOM](#resource-dicom) · [DMPonline](#resource-dmponline) · [DMPTool](#resource-dmptool) · [Dockstore](#resource-dockstore) · [Dublin Core Terms](#resource-dublin-core-terms) |
-| **E** | [EarthChem](#resource-earthchem) · [Ecological Metadata Language (EML)](#resource-ecological-metadata-language) · [Ecological Traitdata Standard (ETS)](#resource-ecological-traitdata-standard) · [EDAM](#resource-edam) · [EDM4hep](#resource-edm4hep) · [EFI Forecast Standards](#resource-efi-forecast-standards) · [ELSST](#resource-elsst) · [EMMO](#resource-emmo) · [ENVO](#resource-envo) · [EnzymeML](#resource-enzymeml) · [European Question Bank (EQB)](#resource-european-question-bank) · [European Social Survey (ESS)](#resource-european-social-survey) · [Evidence and Conclusion Ontology (ECO)](#resource-evidence-and-conclusion-ontology) · [Experiment Factory Library](#resource-experiment-factory-library) |
-| **F** | [F-UJI](#resource-fuji) · [FAIR Evaluator](#resource-fair-evaluator) · [FAIR4RS Principles](#resource-fair4rs-principles) · [FAIRsharing](#resource-fairsharing) · [FITS](#resource-fits) · [Functional Mock-up Interface (FMI)](#resource-functional-mock-up-interface) |
-| **G** | [GA4GH execution and registry APIs](#resource-ga4gh-apis) · [Gene Ontology and annotations](#resource-gene-ontology-and-annotations) · [Generic Statistical Business Process Model (GSBPM)](#resource-gsbpm) · [Generic Statistical Information Model (GSIM)](#resource-gsim) · [GESIS KG](#resource-gesis-kg) · [GESIS Methods Hub](#resource-gesis-methods-hub) · [GESIS Variables Relations vocabulary](#resource-gesis-variables-relations) · [Global Network of Biomedical Relationships (GNBR)](#resource-gnbr) · [Guix-HPC](#resource-guix-hpc) |
-| **H** | [HED](#resource-hed) · [HED Task Models](#resource-hed-task-models) · [HEPData Submission Format](#resource-hepdata-submission-format) · [Hetionet](#resource-hetionet) |
-| **I** | [ICPSR Metadata Exports](#resource-icpsr-metadata-exports) · [IIIF Presentation API](#resource-iiif-presentation-api) · [INDRA CoGEx](#resource-indra-cogex) · [Information Artifact Ontology (IAO)](#resource-iao) · [INSPIRE-HEP API](#resource-inspire-hep-api) · [Intelligence Task Ontology and Knowledge Graph (ITO)](#resource-intelligence-task-ontology-and-knowledge-graph) · [IPUMS International](#resource-ipums-international) · [ISA](#resource-isa) · [IVOA Standards](#resource-ivoa-standards) |
-| **J** | [JATS](#resource-jats) · [JSON Schema](#resource-json-schema) · [JSON-LD](#resource-json-ld) |
-| **K** | [KG-Registry](#resource-kg-registry) |
-| **L** | [LabOP](#resource-labop) · [LiLa: Linking Latin](#resource-lila) · [Linked Art](#resource-linked-art) · [LinkML](#resource-linkml) |
-| **M** | [Machine Learning Sailor Ontology (MLSO)](#resource-machine-learning-sailor-ontology) · [MaRDI Knowledge Graph](#resource-mardi-knowledge-graph) · [Materials Experiment Knowledge Graph (MekG)](#resource-mekg) · [Materials Literature Reconstruction (MatLitRecon)](#resource-matlitrecon) · [MathHub](#resource-mathhub) · [Mathlib](#resource-mathlib) · [MathML](#resource-mathml) · [MatKG](#resource-matkg) · [MatPortal](#resource-matportal) · [metaBUS taxonomy](#resource-metabus-taxonomy) · [Metadata4Ing](#resource-metadata4ing) · [MEX](#resource-mex) · [MGED-KG](#resource-mged-kg) · [MIAPPE](#resource-miappe) · [Micropublications](#resource-micropublications) · [MINSEQE](#resource-minseqe) · [MIQE 2.0](#resource-miqe-20) · [MISSY](#resource-missy) · [MIxS](#resource-mixs) · [Mizar Mathematical Library (MML)](#resource-mizar-mathematical-library) · [ML-Schema](#resource-ml-schema) · [MLflow Tracking](#resource-mlflow-tracking) · [MMLKG](#resource-mmlkg) · [Model Cards](#resource-model-cards) · [Modelica](#resource-modelica) · [MolKG](#resource-molkg) · [Monarch Initiative](#resource-monarch-initiative) · [MultiCat-KG](#resource-multicat-kg) |
-| **N** | [NanoMine](#resource-nanomine) · [Nanopublications](#resource-nanopublications) · [NCBI BioSample](#resource-ncbi-biosample) · [Neurodata Without Borders (NWB)](#resource-neurodata-without-borders) · [Neuroimaging Meta-Analysis Data Structure (NIMADS)](#resource-nimads) · [NeuroQuery](#resource-neuroquery) · [Neurostore / Neurosynth Compose](#resource-neurostore) · [Neurosynth](#resource-neurosynth) · [NeuroVault](#resource-neurovault) · [NeXus](#resource-nexus) · [NFDI-MatWerk](#resource-nfdi-matwerk) · [NFDI4Cat](#resource-nfdi4cat) · [NFDI4Chem](#resource-nfdi4chem) · [NFDI4Earth Knowledge Hub](#resource-nfdi4earth-knowledge-hub) · [NFDI4Health Metadata Schema](#resource-nfdi4health-metadata-schema) · [NFDI4Ing](#resource-nfdi4ing) · [NiMARE](#resource-nimare) · [NIST Materials Data Curation System (MDCS)](#resource-nist-materials-data-curation-system) · [NOMAD Metainfo](#resource-nomad-metainfo) |
-| **O** | [OBI](#resource-obi) · [OBO Foundry](#resource-obo-foundry) · [OMDoc](#resource-omdoc) · [OME Data Model](#resource-ome-data-model) · [OME-Zarr](#resource-ome-zarr) · [OMOP Common Data Model](#resource-omop-common-data-model) · [OntoDM-core](#resource-ontodm-core) · [OntoGen](#resource-ontogen) · [Ontology of Units of Measure (OM)](#resource-ontology-of-units-of-measure) · [Open Energy Knowledge Graph (OEKG)](#resource-open-energy-knowledge-graph) · [Open Energy Ontology (OEO)](#resource-open-energy-ontology) · [Open Provenance Model for Workflows (OPMW)](#resource-opmw) · [Open Reaction Database](#resource-open-reaction-database) · [OpenAIRE Graph](#resource-openaire-graph) · [OpenAlex](#resource-openalex) · [OpenBiodiv](#resource-openbiodiv) · [OpenCitations](#resource-opencitations) · [openEHR](#resource-openehr) · [OpenMath](#resource-openmath) · [openMINDS](#resource-openminds) · [OpenML](#resource-openml) · [OPTIMADE](#resource-optimade) · [ORCID](#resource-orcid) · [ORKG](#resource-orkg) · [ORKG Templates](#resource-orkg-templates) · [OSF Registrations](#resource-osf-registrations) |
-| **P** | [P-Plan](#resource-p-plan) · [PhySci](#resource-physci) · [PMD Core Ontology (PMDco)](#resource-pmd-core-ontology) · [PrimeKG](#resource-primekg) · [protocols.io](#resource-protocolsio) · [PROV-O](#resource-prov-o) · [Psych-DS](#resource-psych-ds) · [PsychArchives](#resource-psycharchives) · [Psychological Research Preregistration–Quantitative (PRP-QUANT)](#resource-prp-quant) · [PsychOpen CAMA](#resource-psychopen-cama) · [PsychPorta](#resource-psychporta) · [PubChemRDF](#resource-pubchemrdf) · [PubMed Knowledge Graph 2.0](#resource-pubmed-knowledge-graph-2-0) · [pySHACL](#resource-pyshacl) |
-| **Q** | [QUDT](#resource-qudt) · [Question and Test Interoperability (QTI)](#resource-question-and-test-interoperability) · [QuestionLink](#resource-questionlink) |
-| **R** | [RDA DMP Common Standard](#resource-rda-dmp-common-standard) · [RDA Metadata Standards Catalog](#resource-rda-metadata-standards-catalog) · [Reac4Cat](#resource-reac4cat) · [Reactome](#resource-reactome) · [REANA](#resource-reana) · [REMBI](#resource-rembi) · [ReproZip](#resource-reprozip) · [Research Articles in Simplified HTML (RASH)](#resource-rash) · [Research Graph metamodel](#resource-research-graph-metamodel) · [Research Organization Registry (ROR)](#resource-research-organization-registry) · [Research Resource Identifiers (RRID)](#resource-rrid) · [Research Software Directory](#resource-research-software-directory) · [RO-Crate](#resource-ro-crate) |
-| **S** | [SBML](#resource-sbml) · [Schema.org](#resource-schemaorg) · [SchemaMiner](#resource-schemaminer) · [ScholarlyData](#resource-scholarlydata) · [Scholia](#resource-scholia) · [Scholix / ScholeXplorer](#resource-scholix-scholexplorer) · [SciAtlas](#resource-sciatlas) · [Science Explorer (SciX/ADS)](#resource-scix-ads) · [Science-on-Schema.org (SOSO)](#resource-science-on-schemaorg-soso) · [Scientific Knowledge Graphs Interoperability Framework (SKG-IF)](#resource-skg-if) · [SciER](#resource-scier) · [SciERC](#resource-scierc) · [SciFact](#resource-scifact) · [SciSchema.org](#resource-scischemaorg) · [SDMX](#resource-sdmx) · [SED-ML](#resource-sed-ml) · [Semantic Scholar Academic Graph](#resource-semantic-scholar-academic-graph) · [SemMedDB](#resource-semmeddb) · [SemOpenAlex](#resource-semopenalex) · [SEPIO](#resource-sepio) · [SHACL](#resource-shacl) · [SiLA 2](#resource-sila-2) · [SIO](#resource-sio) · [SMART Protocols](#resource-smart-protocols) · [Software Heritage](#resource-software-heritage) · [Software Ontology (SWO)](#resource-software-ontology) · [SoftwareKG](#resource-softwarekg) · [Solid-state Synthesis Dataset](#resource-solid-state-synthesis-dataset) · [Solution-based Inorganic Synthesis Dataset](#resource-solution-synthesis-dataset) · [SOMEF](#resource-somef) · [SoMeSci](#resource-somesci) · [SOSA/SSN](#resource-sosassn) · [SPAR Ontologies](#resource-spar-ontologies) · [SPASE](#resource-spase) · [SPOKE](#resource-spoke) · [SWAN](#resource-swan) · [SWHID](#resource-swhid) |
-| **T** | [TEI](#resource-tei) · [The World Avatar](#resource-the-world-avatar) · [TreatmentBank](#resource-treatmentbank) |
-| **U** | [UCUM](#resource-ucum) · [Unified Astronomy Thesaurus (UAT)](#resource-unified-astronomy-thesaurus) · [Unified Study Definitions Model (USDM)](#resource-usdm) · [UniProt RDF](#resource-uniprot-rdf) |
-| **W** | [Web Annotation Data Model](#resource-web-annotation-data-model) · [Workflow Run RO-Crate](#resource-workflow-run-ro-crate) · [WorkflowHub](#resource-workflowhub) |
-| **X** | [XDL](#resource-xdl) |
-| **Z** | [ZIS](#resource-zis) · [ZPID Vocabularies](#resource-zpid-vocabularies) |
+| <a id="index-a"></a>**A** | [AgroPortal](#resource-agroportal) · [AGROVOC](#resource-agrovoc) · [AiiDA](#resource-aiida) · [Allotrope Framework](#resource-allotrope-framework) · [AMiner Citation Networks](#resource-aminer-citation-networks) · [APA JARS](#resource-apa-jars) · [ARIADNE Ontology (AO-Cat)](#resource-ao-cat) · [ASTM D4065](#resource-astm-d4065) · [Autoprotocol](#resource-autoprotocol) |
+| <a id="index-b"></a>**B** | [BattINFO](#resource-battinfo) · [BIDS](#resource-bids) · [Binder](#resource-binder) · [bio.tools](#resource-bio-tools) · [BioCompute Objects](#resource-biocompute-objects) · [Biological Expression Language (BEL)](#resource-bel) · [Bioschemas](#resource-bioschemas) · [biotoolsSchema](#resource-biotoolsschema) · [BrainMap](#resource-brainmap) |
+| <a id="index-c"></a>**C** | [CDISC](#resource-cdisc) · [CEDAR](#resource-cedar) · [CERN Analysis Preservation](#resource-cern-analysis-preservation) · [CESSDA Data Catalogue](#resource-cessda-data-catalogue) · [CESSDA Metadata Model (CMM)](#resource-cessda-metadata-model) · [CESSDA Vocabulary Service](#resource-cessda-vocabulary-service) · [CF Conventions](#resource-cf-conventions) · [Chemical Methods Ontology (CHMO)](#resource-chemical-methods-ontology) · [Chemotion](#resource-chemotion) · [CIDOC CRM](#resource-cidoc-crm) · [Citation File Format (CFF)](#resource-citation-file-format) · [CLARIN CMDI](#resource-clarin-cmdi) · [CodeMeta](#resource-codemeta) · [Cognitive Atlas](#resource-cognitive-atlas) · [Cognitive Paradigm Ontology (CogPO)](#resource-cognitive-paradigm-ontology) · [COMBINE Archive](#resource-combine-archive) · [Common API for machine-actionable DMPs](#resource-common-madmp-api) · [Common Workflow Language (CWL)](#resource-common-workflow-language) · [Contributor Roles Taxonomy (CRediT)](#resource-credit) · [Cooperation Databank (CoDa)](#resource-cooperation-databank) · [Core Scientific Metadata Model (CSMD)](#resource-core-scientific-metadata-model) · [CoreMeta4Cat](#resource-coremeta4cat) · [CRMinf](#resource-crminf) · [CRMsci](#resource-crmsci) · [CRMsoc](#resource-crmsoc) · [Croissant](#resource-croissant) · [Crystallographic Information Framework (CIF)](#resource-crystallographic-information-framework) · [CS-KG](#resource-cs-kg) |
+| <a id="index-d"></a>**D** | [Darwin Core](#resource-darwin-core) · [Data Stewardship Wizard](#resource-data-stewardship-wizard) · [Data Tag Suite (DATS)](#resource-data-tag-suite) · [DataCite Metadata Schema](#resource-datacite-metadata-schema) · [DataCite PID Graph](#resource-datacite-pid-graph) · [DataDesc](#resource-datadesc) · [DCAT](#resource-dcat) · [DCMI Metadata Standards Index](#resource-dcmi-metadata-standards-index) · [DDI](#resource-ddi) · [DICOM](#resource-dicom) · [DMPonline](#resource-dmponline) · [DMPTool](#resource-dmptool) · [Dockstore](#resource-dockstore) · [Dublin Core Terms](#resource-dublin-core-terms) |
+| <a id="index-e"></a>**E** | [EarthChem](#resource-earthchem) · [Ecological Metadata Language (EML)](#resource-ecological-metadata-language) · [Ecological Traitdata Standard (ETS)](#resource-ecological-traitdata-standard) · [EDAM](#resource-edam) · [EDM4hep](#resource-edm4hep) · [EFI Forecast Standards](#resource-efi-forecast-standards) · [ELSST](#resource-elsst) · [EMMO](#resource-emmo) · [ENVO](#resource-envo) · [EnzymeML](#resource-enzymeml) · [European Question Bank (EQB)](#resource-european-question-bank) · [European Social Survey (ESS)](#resource-european-social-survey) · [Evidence and Conclusion Ontology (ECO)](#resource-evidence-and-conclusion-ontology) · [Experiment Factory Library](#resource-experiment-factory-library) |
+| <a id="index-f"></a>**F** | [F-UJI](#resource-fuji) · [FAIR Evaluator](#resource-fair-evaluator) · [FAIR4RS Principles](#resource-fair4rs-principles) · [FAIRsharing](#resource-fairsharing) · [FITS](#resource-fits) · [Functional Mock-up Interface (FMI)](#resource-functional-mock-up-interface) |
+| <a id="index-g"></a>**G** | [GA4GH execution and registry APIs](#resource-ga4gh-apis) · [Gene Ontology and annotations](#resource-gene-ontology-and-annotations) · [Generic Statistical Business Process Model (GSBPM)](#resource-gsbpm) · [Generic Statistical Information Model (GSIM)](#resource-gsim) · [GESIS KG](#resource-gesis-kg) · [GESIS Methods Hub](#resource-gesis-methods-hub) · [GESIS Variables Relations vocabulary](#resource-gesis-variables-relations) · [Global Network of Biomedical Relationships (GNBR)](#resource-gnbr) · [Guix-HPC](#resource-guix-hpc) |
+| <a id="index-h"></a>**H** | [HED](#resource-hed) · [HED Task Models](#resource-hed-task-models) · [HEPData Submission Format](#resource-hepdata-submission-format) · [Hetionet](#resource-hetionet) |
+| <a id="index-i"></a>**I** | [ICPSR Metadata Exports](#resource-icpsr-metadata-exports) · [IIIF Presentation API](#resource-iiif-presentation-api) · [INDRA CoGEx](#resource-indra-cogex) · [Information Artifact Ontology (IAO)](#resource-iao) · [INSPIRE-HEP API](#resource-inspire-hep-api) · [Intelligence Task Ontology and Knowledge Graph (ITO)](#resource-intelligence-task-ontology-and-knowledge-graph) · [IPUMS International](#resource-ipums-international) · [ISA](#resource-isa) · [IVOA Standards](#resource-ivoa-standards) |
+| <a id="index-j"></a>**J** | [JATS](#resource-jats) · [JSON Schema](#resource-json-schema) · [JSON-LD](#resource-json-ld) |
+| <a id="index-k"></a>**K** | [KG-Registry](#resource-kg-registry) |
+| <a id="index-l"></a>**L** | [LabOP](#resource-labop) · [LiLa: Linking Latin](#resource-lila) · [Linked Art](#resource-linked-art) · [LinkML](#resource-linkml) |
+| <a id="index-m"></a>**M** | [Machine Learning Sailor Ontology (MLSO)](#resource-machine-learning-sailor-ontology) · [MaRDI Knowledge Graph](#resource-mardi-knowledge-graph) · [Materials Experiment Knowledge Graph (MekG)](#resource-mekg) · [Materials Literature Reconstruction (MatLitRecon)](#resource-matlitrecon) · [MathHub](#resource-mathhub) · [Mathlib](#resource-mathlib) · [MathML](#resource-mathml) · [MatKG](#resource-matkg) · [MatPortal](#resource-matportal) · [metaBUS taxonomy](#resource-metabus-taxonomy) · [Metadata4Ing](#resource-metadata4ing) · [MEX](#resource-mex) · [MGED-KG](#resource-mged-kg) · [MIAPPE](#resource-miappe) · [Micropublications](#resource-micropublications) · [MINSEQE](#resource-minseqe) · [MIQE 2.0](#resource-miqe-20) · [MISSY](#resource-missy) · [MIxS](#resource-mixs) · [Mizar Mathematical Library (MML)](#resource-mizar-mathematical-library) · [ML-Schema](#resource-ml-schema) · [MLflow Tracking](#resource-mlflow-tracking) · [MMLKG](#resource-mmlkg) · [Model Cards](#resource-model-cards) · [Modelica](#resource-modelica) · [MolKG](#resource-molkg) · [Monarch Initiative](#resource-monarch-initiative) · [MultiCat-KG](#resource-multicat-kg) |
+| <a id="index-n"></a>**N** | [NanoMine](#resource-nanomine) · [Nanopublications](#resource-nanopublications) · [NCBI BioSample](#resource-ncbi-biosample) · [Neurodata Without Borders (NWB)](#resource-neurodata-without-borders) · [Neuroimaging Meta-Analysis Data Structure (NIMADS)](#resource-nimads) · [NeuroQuery](#resource-neuroquery) · [Neurostore / Neurosynth Compose](#resource-neurostore) · [Neurosynth](#resource-neurosynth) · [NeuroVault](#resource-neurovault) · [NeXus](#resource-nexus) · [NFDI-MatWerk](#resource-nfdi-matwerk) · [NFDI4Cat](#resource-nfdi4cat) · [NFDI4Chem](#resource-nfdi4chem) · [NFDI4Earth Knowledge Hub](#resource-nfdi4earth-knowledge-hub) · [NFDI4Health Metadata Schema](#resource-nfdi4health-metadata-schema) · [NFDI4Ing](#resource-nfdi4ing) · [NiMARE](#resource-nimare) · [NIST Materials Data Curation System (MDCS)](#resource-nist-materials-data-curation-system) · [NOMAD Metainfo](#resource-nomad-metainfo) |
+| <a id="index-o"></a>**O** | [OBI](#resource-obi) · [OBO Foundry](#resource-obo-foundry) · [OMDoc](#resource-omdoc) · [OME Data Model](#resource-ome-data-model) · [OME-Zarr](#resource-ome-zarr) · [OMOP Common Data Model](#resource-omop-common-data-model) · [OntoDM-core](#resource-ontodm-core) · [OntoGen](#resource-ontogen) · [Ontology of Units of Measure (OM)](#resource-ontology-of-units-of-measure) · [Open Energy Knowledge Graph (OEKG)](#resource-open-energy-knowledge-graph) · [Open Energy Ontology (OEO)](#resource-open-energy-ontology) · [Open Provenance Model for Workflows (OPMW)](#resource-opmw) · [Open Reaction Database](#resource-open-reaction-database) · [OpenAIRE Graph](#resource-openaire-graph) · [OpenAlex](#resource-openalex) · [OpenBiodiv](#resource-openbiodiv) · [OpenCitations](#resource-opencitations) · [openEHR](#resource-openehr) · [OpenMath](#resource-openmath) · [openMINDS](#resource-openminds) · [OpenML](#resource-openml) · [OPTIMADE](#resource-optimade) · [ORCID](#resource-orcid) · [ORKG](#resource-orkg) · [ORKG Templates](#resource-orkg-templates) · [OSF Registrations](#resource-osf-registrations) |
+| <a id="index-p"></a>**P** | [P-Plan](#resource-p-plan) · [PhySci](#resource-physci) · [PMD Core Ontology (PMDco)](#resource-pmd-core-ontology) · [PrimeKG](#resource-primekg) · [protocols.io](#resource-protocolsio) · [PROV-O](#resource-prov-o) · [Psych-DS](#resource-psych-ds) · [PsychArchives](#resource-psycharchives) · [Psychological Research Preregistration–Quantitative (PRP-QUANT)](#resource-prp-quant) · [PsychOpen CAMA](#resource-psychopen-cama) · [PsychPorta](#resource-psychporta) · [PubChemRDF](#resource-pubchemrdf) · [PubMed Knowledge Graph 2.0](#resource-pubmed-knowledge-graph-2-0) · [pySHACL](#resource-pyshacl) |
+| <a id="index-q"></a>**Q** | [QUDT](#resource-qudt) · [Question and Test Interoperability (QTI)](#resource-question-and-test-interoperability) · [QuestionLink](#resource-questionlink) |
+| <a id="index-r"></a>**R** | [RDA DMP Common Standard](#resource-rda-dmp-common-standard) · [RDA Metadata Standards Catalog](#resource-rda-metadata-standards-catalog) · [Reac4Cat](#resource-reac4cat) · [Reactome](#resource-reactome) · [REANA](#resource-reana) · [REMBI](#resource-rembi) · [ReproZip](#resource-reprozip) · [Research Articles in Simplified HTML (RASH)](#resource-rash) · [Research Graph metamodel](#resource-research-graph-metamodel) · [Research Organization Registry (ROR)](#resource-research-organization-registry) · [Research Resource Identifiers (RRID)](#resource-rrid) · [Research Software Directory](#resource-research-software-directory) · [RO-Crate](#resource-ro-crate) |
+| <a id="index-s"></a>**S** | [SBML](#resource-sbml) · [Schema.org](#resource-schemaorg) · [SchemaMiner](#resource-schemaminer) · [ScholarlyData](#resource-scholarlydata) · [Scholia](#resource-scholia) · [Scholix / ScholeXplorer](#resource-scholix-scholexplorer) · [SciAtlas](#resource-sciatlas) · [Science Explorer (SciX/ADS)](#resource-scix-ads) · [Science-on-Schema.org (SOSO)](#resource-science-on-schemaorg-soso) · [Scientific Knowledge Graphs Interoperability Framework (SKG-IF)](#resource-skg-if) · [SciER](#resource-scier) · [SciERC](#resource-scierc) · [SciFact](#resource-scifact) · [SciSchema.org](#resource-scischemaorg) · [SDMX](#resource-sdmx) · [SED-ML](#resource-sed-ml) · [Semantic Scholar Academic Graph](#resource-semantic-scholar-academic-graph) · [SemMedDB](#resource-semmeddb) · [SemOpenAlex](#resource-semopenalex) · [SEPIO](#resource-sepio) · [SHACL](#resource-shacl) · [SiLA 2](#resource-sila-2) · [SIO](#resource-sio) · [SMART Protocols](#resource-smart-protocols) · [Software Heritage](#resource-software-heritage) · [Software Ontology (SWO)](#resource-software-ontology) · [SoftwareKG](#resource-softwarekg) · [Solid-state Synthesis Dataset](#resource-solid-state-synthesis-dataset) · [Solution-based Inorganic Synthesis Dataset](#resource-solution-synthesis-dataset) · [SOMEF](#resource-somef) · [SoMeSci](#resource-somesci) · [SOSA/SSN](#resource-sosassn) · [SPAR Ontologies](#resource-spar-ontologies) · [SPASE](#resource-spase) · [SPOKE](#resource-spoke) · [SWAN](#resource-swan) · [SWHID](#resource-swhid) |
+| <a id="index-t"></a>**T** | [TEI](#resource-tei) · [The World Avatar](#resource-the-world-avatar) · [TreatmentBank](#resource-treatmentbank) |
+| <a id="index-u"></a>**U** | [UCUM](#resource-ucum) · [Unified Astronomy Thesaurus (UAT)](#resource-unified-astronomy-thesaurus) · [Unified Study Definitions Model (USDM)](#resource-usdm) · [UniProt RDF](#resource-uniprot-rdf) |
+| <a id="index-w"></a>**W** | [Web Annotation Data Model](#resource-web-annotation-data-model) · [Workflow Run RO-Crate](#resource-workflow-run-ro-crate) · [WorkflowHub](#resource-workflowhub) |
+| <a id="index-x"></a>**X** | [XDL](#resource-xdl) |
+| <a id="index-z"></a>**Z** | [ZIS](#resource-zis) · [ZPID Vocabularies](#resource-zpid-vocabularies) |
 | **Aliases / components** | [AI-KG → CS-KG](#resource-cs-kg) · [CS-KG 2.0 → CS-KG](#resource-cs-kg) · [SoftwareKG Social / SoftwareKG PubMed → SoftwareKG](#resource-softwarekg) · [OpenBiodiv-O → OpenBiodiv](#resource-openbiodiv) · [DDI-Codebook / DDI-Lifecycle / DDI-CDI → DDI](#resource-ddi) · [TRS / WES / TES / DRS → GA4GH execution and registry APIs](#resource-ga4gh-apis) |
 
 </details>
@@ -129,14 +125,16 @@ Full names and common abbreviations appear together. Each link opens the resourc
 <details>
 <summary><strong>🏷️ Resource-type legend</strong> — what each symbol means</summary>
 
-Headings carry the shared resource type; item tags identify additional roles or distinguish resource types within mixed sections. Topic icons identify themes; scientific icons identify disciplinary subsections.
+Headings identify themes and shared resource types. Item tags clarify roles in mixed sections; they are omitted when the heading is sufficient. Types describe function, not access conditions or quality.
 
 | Tag | Resource type |
 | --- | --- |
 | 📋 `Guideline` | Reporting recommendations, checklists, or documentation templates. |
 | 🧩 `Specification` | Data models, schemas, exchange formats, APIs, or protocol and workflow languages. |
 | 🕸️ `Vocabulary` | Ontologies, controlled terms, or quantity and unit vocabularies. |
-| 🛠️ `Tool` | Software or hosted platforms for authoring, validation, execution, or data management. |
+| 🛠️ `Tool` | Software for focused tasks such as extraction, conversion, validation, or analysis. |
+| 🖥️ `Platform` | Integrated environments for creating, curating, sharing, or running research. |
+| 🗄️ `Repository` | Archives and repositories that preserve and distribute research artifacts. |
 | 🗂️ `Registry` | Catalogs and portals for finding standards, data, software, or workflows. |
 | 👥 `Community` | Initiatives coordinating disciplinary research data practices and infrastructure. |
 | 🌐 `Knowledge graph` | Populated, linked scientific content or scholarly metadata; not an ontology alone. |
@@ -167,6 +165,8 @@ Choose what to report about a study, experiment, or model.
 ## 🧩 Scientific Data Models and Formats
 
 Choose the fields, relationships, and exchange formats for a scientific record. The subsections group each resource by its principal application area.
+
+**Jump to:** [Across disciplines](#across-disciplines) · [Chemistry & materials](#chemistry-and-materials) · [Life & health sciences](#biology-medicine-and-neuroscience) · [Earth & environment](#earth-and-environmental-sciences) · [Physics & astronomy](#physics-and-astronomy) · [Social & behavioral sciences](#social-and-behavioral-sciences) · [Engineering](#engineering-and-simulation) · [Mathematics](#mathematics-and-formal-models) · [Humanities & linguistics](#humanities-and-linguistics)
 
 <a id="across-disciplines"></a>
 
@@ -275,6 +275,8 @@ Choose the fields, relationships, and exchange formats for a scientific record. 
 
 Connect records to shared scientific concepts, experimental context, quantity kinds, and units.
 
+**Jump to:** [Ontologies & vocabularies](#ontologies-and-scientific-vocabularies) · [Quantities & units](#quantities-and-measurement-units)
+
 <a id="ontologies-and-scientific-vocabularies"></a>
 
 ### 🕸️ Ontologies and Scientific Vocabularies
@@ -312,7 +314,7 @@ Reuse terms and relationships for describing scientific entities, methods, and e
 - <a id="resource-smart-protocols"></a>[SMART Protocols](https://pmc.ncbi.nlm.nih.gov/articles/PMC5683383/) - Ontology for representing experimental protocols, including steps, reagents, equipment, and sample information.
 - <a id="resource-software-ontology"></a>[Software Ontology (SWO)](https://github.com/allysonlister/swo) - Ontology for describing software, tasks, versions, licenses, and related data and provenance in scientific workflows.
 - <a id="resource-sosassn"></a>[SOSA/SSN](https://www.w3.org/TR/vocab-ssn/) - W3C ontologies for sensors, observations, sampling, actuators, and their scientific context.
-- <a id="resource-the-world-avatar"></a>[The World Avatar](https://github.com/TheWorldAvatar) - Knowledge graph ecosystem with domain ontologies and agents, including chemistry and laboratory representations. 🛠️ `Tool`
+- <a id="resource-the-world-avatar"></a>[The World Avatar](https://github.com/TheWorldAvatar) - Knowledge graph platform combining domain ontologies with software agents for scientific data integration and computational services. 🖥️ `Platform`
 - <a id="resource-unified-astronomy-thesaurus"></a>[Unified Astronomy Thesaurus (UAT)](https://astrothesaurus.org/) - Controlled astronomical concepts and relationships with downloadable releases and a vocabulary API.
 
 <a id="quantities-and-measurement-units"></a>
@@ -331,13 +333,15 @@ Identify the quantity being measured and how its value is expressed.
 
 ## 🌐 Scientific Knowledge Graphs and Structured Findings
 
-Find reusable scientific content: extracted relations, curated domain knowledge, annotated records, and structured findings. Graph structure does not guarantee that an extracted assertion is correct.
+Explore structured scientific knowledge, extracted relations, curated records, and reusable findings.
+
+**Jump to:** [Literature-derived graphs](#literature-derived-graphs) · [Curated & integrated graphs](#curated-and-integrated-graphs) · [Evidence synthesis](#structured-evidence-synthesis) · [Annotated corpora](#annotated-scientific-corpora) · [Structured records](#structured-research-datasets) · [Formal mathematics](#formal-mathematical-knowledge)
 
 <a id="literature-derived-graphs"></a>
 
 ### 🌐 Literature-Derived Knowledge Graphs
 
-Extract scientific entities and relationships from publications; consult each resource’s provenance and extraction limitations.
+Explore scientific entities and relationships extracted from publications, with links to their evidence.
 
 - <a id="resource-cs-kg"></a>[CS-KG](https://scholkg.kmi.open.ac.uk/) - Literature-derived computer-science entities and relations, including tasks, methods, materials, and metrics; supersedes AI-KG.
 - <a id="resource-gnbr"></a>[Global Network of Biomedical Relationships (GNBR)](https://zenodo.org/records/3346007) - Versioned biomedical relation networks with entity identifiers, relation themes, weights, and PubMed evidence; consult the release warning about missing citations.
@@ -354,7 +358,7 @@ Extract scientific entities and relationships from publications; consult each re
 
 ### 🌐 Curated and Integrated Knowledge Graphs
 
-Combine expert curation or structured databases. GESIS KG principally connects research metadata and variables; ORKG represents research contributions.
+Explore linked scientific records assembled through expert curation or integration of existing datasets.
 
 - <a id="resource-gene-ontology-and-annotations"></a>[Gene Ontology and annotations](https://geneontology.org/) - Ontology of gene-product functions together with separately released, evidence-attributed annotations; use matched releases. 🕸️ `Vocabulary` 📦 `Dataset`
 - <a id="resource-gesis-kg"></a>[GESIS KG](https://data.gesis.org/gesiskg/site/) - Linked social-science metadata connecting datasets, publications, variables, instruments, and methods through RDF and public APIs.
@@ -366,7 +370,7 @@ Combine expert curation or structured databases. GESIS KG principally connects r
 - <a id="resource-molkg"></a>[MolKG](https://github.com/pat-jj/Gode) - Molecular knowledge graph distributed with the GODE research code, including processed chemical relations and graph-construction scripts.
 - <a id="resource-monarch-initiative"></a>[Monarch Initiative](https://monarchinitiative.org/) - Integrated genotype–phenotype knowledge with cross-species links and programmatic graph access for biomedical research.
 - <a id="resource-open-energy-knowledge-graph"></a>[Open Energy Knowledge Graph (OEKG)](https://openenergyplatform.github.io/organisation/family_members/knowledge-representation/oekg/) - RDF knowledge graph connecting energy-system scenarios, studies, and assumptions using the Open Energy Ontology.
-- <a id="resource-orkg"></a>[ORKG](https://orkg.org/about) - Scientific contribution graph supporting structured descriptions and comparisons of research findings; uses ORKG Templates for data capture. 🛠️ `Tool`
+- <a id="resource-orkg"></a>[ORKG](https://orkg.org/about) - Platform for describing, curating, and comparing research contributions in a knowledge graph. 🖥️ `Platform`
 - <a id="resource-primekg"></a>[PrimeKG](https://zitniklab.hms.harvard.edu/projects/PrimeKG/) - Precision-medicine graph integrating biomedical resources across diseases, genes, drugs, pathways, and phenotypes.
 - <a id="resource-pubchemrdf"></a>[PubChemRDF](https://pubchem.ncbi.nlm.nih.gov/docs/rdf) - RDF representation linking chemical compounds, substances, bioassays, and related biological knowledge.
 - <a id="resource-reactome"></a>[Reactome](https://reactome.org/ContentService/) - Curated biological pathway and reaction knowledge with a documented data model, graph downloads, and content API.
@@ -377,22 +381,22 @@ Combine expert curation or structured databases. GESIS KG principally connects r
 
 ### 📊 Structured Evidence Synthesis
 
-Reuse coded studies and their findings. Distinguish statistical meta-analysis from predictive literature-based mapping.
+Compare coded study findings using meta-analytic datasets and synthesis software.
 
 - <a id="resource-brainmap"></a>[BrainMap](https://brainmap.org/sleuth/) - Curated neuroimaging experiments, coordinates, and coded study metadata for meta-analysis; querying through Sleuth requires a BrainMap account. 📦 `Dataset`
 - <a id="resource-cooperation-databank"></a>[Cooperation Databank (CoDa)](https://cooperationdatabank.org/about-coda/) - Ontology-backed records of human-cooperation studies and findings supporting queryable, on-demand research synthesis. 🌐 `Knowledge graph` 📦 `Dataset`
 - <a id="resource-neuroquery"></a>[NeuroQuery](https://github.com/neuroquery/neuroquery) - Literature-trained predictive brain mapping with reusable data and software; predictive synthesis rather than conventional statistical meta-analysis. 🛠️ `Tool` 📦 `Dataset`
-- <a id="resource-neurostore"></a>[Neurostore / Neurosynth Compose](https://github.com/neurostuff/neurostore) - Study and image metadata APIs with curation and reproducible neuroimaging meta-analysis workflows; complements the NIMADS interchange format. 🛠️ `Tool`
+- <a id="resource-neurostore"></a>[Neurostore / Neurosynth Compose](https://github.com/neurostuff/neurostore) - Neuroimaging study-data and meta-analysis platform combining Neurostore metadata APIs with Neurosynth Compose curation and analysis workflows. 🖥️ `Platform`
 - <a id="resource-neurosynth"></a>[Neurosynth](https://www.neurosynth.org/) - Literature-derived fMRI activation records and automated synthesis; links to the newer Neurosynth Compose workflow. 📦 `Dataset` 🛠️ `Tool`
-- <a id="resource-neurovault"></a>[NeuroVault](https://neurovault.org/api-docs/) - Repository of unthresholded neuroimaging statistical maps with JSON APIs for images, collections, and atlases. 📦 `Dataset`
+- <a id="resource-neurovault"></a>[NeuroVault](https://neurovault.org/api-docs/) - Repository of unthresholded neuroimaging statistical maps with JSON APIs for images, collections, and atlases. 📦 `Dataset` 🗄️ `Repository`
 - <a id="resource-nimare"></a>[NiMARE](https://nimare.readthedocs.io/en/stable/) - Neuroimaging synthesis software with structured study data for coordinate- and image-based meta-analysis. 🛠️ `Tool`
-- <a id="resource-psychopen-cama"></a>[PsychOpen CAMA](https://cama.psychopen.eu/) - Standardized, downloadable meta-analytic datasets and reusable analyses supporting community updates of psychological evidence. 📦 `Dataset` 🛠️ `Tool`
+- <a id="resource-psychopen-cama"></a>[PsychOpen CAMA](https://cama.psychopen.eu/) - Platform for sharing meta-analytic datasets, reproducing analyses, and collaboratively updating psychological evidence. 📦 `Dataset` 🖥️ `Platform`
 
 <a id="annotated-scientific-corpora"></a>
 
 ### 📦 Annotated Scientific Corpora
 
-Train or evaluate acquisition of structured scientific knowledge; these are annotated datasets, rather than raw full-text collections.
+Find annotated corpora for extracting scientific entities, relationships, and evidence.
 
 - <a id="resource-scier"></a>[SciER](https://github.com/edzq/SciER) - Annotated full-text scientific documents identifying datasets, methods, tasks, and their relations for information-extraction research.
 - <a id="resource-scierc"></a>[SciERC](https://nlp.cs.washington.edu/sciIE/) - Scientific abstract annotations for entities, relations, and coreference, supporting evaluation of knowledge-graph construction.
@@ -403,7 +407,7 @@ Train or evaluate acquisition of structured scientific knowledge; these are anno
 
 ### 📦 Structured Research Records and Harmonization
 
-Reuse documented measurements, treatments, variables, and instrument correspondences. Documentation access and underlying data access can differ.
+Reuse structured measurements, experimental records, and survey-variable correspondences.
 
 - <a id="resource-european-question-bank"></a>[European Question Bank (EQB)](https://www.cessda.eu/Tools/EQB) - DDI-based discovery of survey questions and associated study metadata from European social-science archives. 🗂️ `Registry`
 - <a id="resource-european-social-survey"></a>[European Social Survey (ESS)](https://api.ess.sikt.no/docs) - Cross-national survey data and variable documentation, with a beta DOI-based data-file download API requiring a registered user identifier. 📦 `Dataset`
@@ -419,7 +423,7 @@ Reuse documented measurements, treatments, variables, and instrument corresponde
 
 ### ∑ Formal Mathematical Knowledge
 
-Reuse formal definitions, dependencies, and proofs; a graph export and a proof-checked library serve different purposes.
+Explore formal definitions, theorems, proofs, and their linked representations.
 
 - <a id="resource-mathhub"></a>[MathHub](https://docs.mathhub.info/legacy/libraries) - Mathematical archive conventions and libraries of formal or semiformal documents; the current portal uses FLAMS, while these library-layout docs are legacy. 🗂️ `Registry`
 - <a id="resource-mathlib"></a>[Mathlib](https://mathlib.org/) - Community library of mathematical definitions and machine-checked proofs in Lean, reusable through formal imports. 📦 `Dataset`
@@ -432,7 +436,9 @@ Reuse formal definitions, dependencies, and proofs; a graph export and a proof-c
 
 ## 💬 Scientific Claims, Evidence, and Semantic Publishing
 
-Represent what is asserted, what supports it, and how it is communicated. An evidence-type vocabulary, an evidence item, and a provenance record play different roles. See also [Nanopublications](#resource-nanopublications) and [PROV-O](#resource-prov-o).
+Represent scientific assertions, their supporting evidence, and their communication in research publications.
+
+**Jump to:** [Claims & evidence models](#claims-and-evidence-models) · [Semantic publishing](#semantic-publishing)
 
 <a id="claims-and-evidence-models"></a>
 
@@ -463,6 +469,8 @@ Represent what is asserted, what supports it, and how it is communicated. An evi
 
 Specify procedures, execute analyses, and document laboratory work.
 
+**Jump to:** [Protocols & instruments](#laboratory-protocols-and-automation) · [Computational workflows](#computational-workflows) · [Records & protocol sharing](#laboratory-records-and-protocol-sharing)
+
 <a id="laboratory-protocols-and-automation"></a>
 
 ### 🧪 Laboratory Protocols and Instrument Interfaces
@@ -483,7 +491,7 @@ Describe and run scientific analyses and simulations.
 - <a id="resource-aiida"></a>[AiiDA](https://www.aiida.net/) - Workflow infrastructure for automated computational science with persistent data provenance. 🛠️ `Tool`
 - <a id="resource-common-workflow-language"></a>[Common Workflow Language (CWL)](https://www.commonwl.org/specification/) - Open specifications for describing command-line tools and portable computational workflows. 🧩 `Specification`
 - <a id="resource-dockstore"></a>[Dockstore](https://docs.dockstore.org/en/stable/dictionary.html) - Registry of computational tools and workflows with descriptor files and a GA4GH Tool Registry Service interface. 🗂️ `Registry`
-- <a id="resource-reana"></a>[REANA](https://www.reana.io/) - Platform for running reproducible, containerized scientific analysis workflows. 🛠️ `Tool`
+- <a id="resource-reana"></a>[REANA](https://www.reana.io/) - Platform for running reproducible, containerized scientific analysis workflows. 🖥️ `Platform`
 - <a id="resource-sed-ml"></a>[SED-ML](https://sed-ml.org/) - Simulation Experiment Description Markup Language for specifying model simulations, analyses, and outputs. 🧩 `Specification`
 
 <a id="laboratory-records-and-protocol-sharing"></a>
@@ -492,9 +500,9 @@ Describe and run scientific analyses and simulations.
 
 Record experiments and publish reusable procedural descriptions.
 
-- <a id="resource-chemotion"></a>[Chemotion](https://chemotion.net/) - Electronic laboratory notebook and repository for recording, managing, and sharing chemical experiments and analytical data.
+- <a id="resource-chemotion"></a>[Chemotion](https://chemotion.net/) - Electronic laboratory notebook and repository platform for recording, managing, and sharing chemical experiments and analytical data. 🖥️ `Platform`
 - <a id="resource-experiment-factory-library"></a>[Experiment Factory Library](https://github.com/expfactory/experiments) - Reusable behavioral experiments with JSON configuration files, a machine-readable library manifest, and standardized result conventions. 🛠️ `Tool`
-- <a id="resource-protocolsio"></a>[protocols.io](https://www.protocols.io/) - Platform for publishing, versioning, and sharing step-by-step research protocols.
+- <a id="resource-protocolsio"></a>[protocols.io](https://www.protocols.io/) - Platform for publishing, versioning, and sharing step-by-step research protocols. 🖥️ `Platform`
 
 [↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
@@ -502,7 +510,9 @@ Record experiments and publish reusable procedural descriptions.
 
 ## 💻 Research Software, Computational Methods, and Interfaces
 
-Describe, identify, discover, and reuse computational research artifacts. [CWL](#resource-common-workflow-language), [AiiDA](#resource-aiida), [REANA](#resource-reana), and [Workflow Run RO-Crate](#resource-workflow-run-ro-crate) cover complementary execution and provenance roles.
+Describe, discover, identify, and reuse computational research artifacts and reproducible execution environments.
+
+**Jump to:** [Software metadata](#software-metadata) · [Execution APIs](#software-interfaces) · [Discovery](#software-discovery) · [Identity & preservation](#software-preservation) · [Reproducible environments](#reproducible-environments)
 
 <a id="software-metadata"></a>
 
@@ -537,7 +547,7 @@ Describe, identify, discover, and reuse computational research artifacts. [CWL](
 ### 🔗 Software Identity and Preservation
 
 - <a id="resource-rrid"></a>[Research Resource Identifiers (RRID)](https://scicrunch.org/resources) - Persistent identifiers for research resources such as software, antibodies, and instruments, with resolver metadata in JSON and XML. 🗂️ `Registry`
-- <a id="resource-software-heritage"></a>[Software Heritage](https://www.softwareheritage.org/) - Source-code archive and retrieval infrastructure preserving research software histories; archived objects can be referenced with SWHIDs. 🛠️ `Tool`
+- <a id="resource-software-heritage"></a>[Software Heritage](https://www.softwareheritage.org/) - Source-code archive and retrieval infrastructure preserving research software histories; archived objects can be referenced with SWHIDs. 🗄️ `Repository`
 - <a id="resource-swhid"></a>[SWHID](https://www.swhid.org/) - Intrinsic identifiers for software source objects, with optional contextual qualifiers for precise provenance and citation. 🧩 `Specification`
 
 <a id="reproducible-environments"></a>
@@ -557,7 +567,7 @@ Describe, identify, discover, and reuse computational research artifacts. [CWL](
 Record how results were produced and package the artifacts needed to understand or reproduce them.
 
 - <a id="resource-biocompute-objects"></a>[BioCompute Objects](https://docs.biocomputeobject.org/) - Structured records of computational analyses, including execution, parameters, inputs, outputs, and provenance. 🧩 `Specification`
-- <a id="resource-cern-analysis-preservation"></a>[CERN Analysis Preservation](https://cernanalysispreservation.readthedocs.io/en/latest/) - Platform for preserving particle physics analyses with their documentation, software, datasets, and workflows. 🛠️ `Tool`
+- <a id="resource-cern-analysis-preservation"></a>[CERN Analysis Preservation](https://cernanalysispreservation.readthedocs.io/en/latest/) - Platform for preserving particle physics analyses with their documentation, software, datasets, and workflows. 🖥️ `Platform`
 - <a id="resource-combine-archive"></a>[COMBINE Archive](https://co.mbine.org/standards/) - Archive format for bundling computational biology models, simulation descriptions, and associated metadata. 🧩 `Specification`
 - <a id="resource-nanopublications"></a>[Nanopublications](https://nanopub.net/) - Small, identifiable knowledge publications that package assertions with provenance and publication information. 🧩 `Specification`
 - <a id="resource-opmw"></a>[Open Provenance Model for Workflows (OPMW)](https://www.opmw.org/) - Ontology for abstract scientific workflow templates and execution traces, extending Open Provenance Model and PROV concepts. 🕸️ `Vocabulary`
@@ -584,7 +594,7 @@ Describe research outputs so that people and services can find, interpret, and c
 - <a id="resource-earthchem"></a>[EarthChem](https://www.earthchem.org/) - Geochemical data infrastructure with data submission templates, vocabularies, and repository services. 🛠️ `Tool`
 - <a id="resource-icpsr-metadata-exports"></a>[ICPSR Metadata Exports](https://www.icpsr.umich.edu/sites/icpsr/about/repository-operations/accessing-metadata) - Study-level DDI Codebook and Dublin Core metadata exports from a social-science archive; older harvesting endpoints have been retired. 🛠️ `Tool`
 - <a id="resource-nfdi4earth-knowledge-hub"></a>[NFDI4Earth Knowledge Hub](https://knowledgehub.nfdi4earth.de/) - Earth-system research-resource metadata represented in RDF, with harvesting pipelines, an ontology, and a documented SPARQL interface. 🌐 `Knowledge graph`
-- <a id="resource-psycharchives"></a>[PsychArchives](https://www.psycharchives.org/en/about) - Psychology repository linking research-object types with structured metadata; individual objects can carry access restrictions. 🛠️ `Tool`
+- <a id="resource-psycharchives"></a>[PsychArchives](https://www.psycharchives.org/en/about) - Psychology repository linking research-object types with structured metadata; individual objects can carry access restrictions. 🗄️ `Repository`
 - <a id="resource-schemaorg"></a>[Schema.org](https://schema.org/) - Shared web vocabulary with terms for datasets, research resources, actions, and measurements. 🕸️ `Vocabulary`
 - <a id="resource-science-on-schemaorg-soso"></a>[Science-on-Schema.org (SOSO)](https://github.com/ESIPFed/science-on-schema.org) - Community guidelines for describing scientific datasets and repositories using Schema.org. 🧩 `Specification`
 
@@ -592,7 +602,7 @@ Describe research outputs so that people and services can find, interpret, and c
 
 ### 🔗 Scholarly Graphs and Research Artifact Links
 
-Find links among documents, people, organizations, software, datasets, and funding. These primarily describe research outputs and their relationships, rather than the scientific claims inside them.
+Find metadata linking publications, people, organizations, datasets, software, and funding.
 
 - <a id="resource-aminer-citation-networks"></a>[AMiner Citation Networks](https://www.aminer.cn/aboutus/en-US/articles/655db2202ab17a072284bc0c) - Versioned ACM and DBLP citation datasets with structured publication, author, venue, and reference records; fields vary by release. 📦 `Dataset`
 - <a id="resource-datacite-pid-graph"></a>[DataCite PID Graph](https://support.datacite.org/docs/datacite-graphql-api-guide) - GraphQL access to relationships among research outputs, people, organizations, and funding through persistent identifiers. 🌐 `Knowledge graph`
@@ -607,7 +617,7 @@ Find links among documents, people, organizations, software, datasets, and fundi
 - <a id="resource-scholarlydata"></a>[ScholarlyData](https://www.scholarlydata.org/) - Conference, event, and participant metadata using a conference ontology, with RDF dumps, alignments, and SPARQL access. 🌐 `Knowledge graph`
 - <a id="resource-scholia"></a>[Scholia](https://scholia.toolforge.org/) - SPARQL-based scholarly profiles and topic views over Wikidata; an interface to Wikidata rather than a separate source graph. 🛠️ `Tool`
 - <a id="resource-scholix-scholexplorer"></a>[Scholix / ScholeXplorer](https://scholexplorer.openaire.eu/) - Scholix-format links between literature and research data, aggregated for programmatic discovery of related artifacts. 🧩 `Specification` 🌐 `Knowledge graph`
-- <a id="resource-scix-ads"></a>[Science Explorer (SciX/ADS)](https://ui.adsabs.harvard.edu/blog/scix-launch) - Scientific literature discovery extending ADS into NASA science domains, with citation and artifact metadata APIs; API access requires a registered token. 🛠️ `Tool`
+- <a id="resource-scix-ads"></a>[Science Explorer (SciX/ADS)](https://ui.adsabs.harvard.edu/blog/scix-launch) - Scientific literature discovery extending ADS into NASA science domains, with citation and artifact metadata APIs; API access requires a registered token. 🖥️ `Platform`
 - <a id="resource-skg-if"></a>[Scientific Knowledge Graphs Interoperability Framework (SKG-IF)](https://skg-if.github.io/) - Shared scholarly-graph data model, JSON-LD context, examples, and API specifications; extensions have separate development status. 🧩 `Specification`
 - <a id="resource-semantic-scholar-academic-graph"></a>[Semantic Scholar Academic Graph](https://api.semanticscholar.org/api-docs) - Paper, author, citation, and reference records through a documented graph API and dataset releases; access limits apply. 🌐 `Knowledge graph`
 - <a id="resource-semopenalex"></a>[SemOpenAlex](https://github.com/metaphacts/semopenalex) - RDF representation of OpenAlex scholarly metadata, with snapshot-to-TriG conversion scripts for regenerating the graph. 🌐 `Knowledge graph`
@@ -620,15 +630,15 @@ Find links among documents, people, organizations, software, datasets, and fundi
 
 Create models and templates, extract structured descriptions, and check records against machine-enforceable constraints.
 
-- <a id="resource-cedar"></a>[CEDAR](https://metadatacenter.org/) - Tools for building ontology-linked metadata templates and collecting structured research metadata. 🛠️ `Tool`
+- <a id="resource-cedar"></a>[CEDAR](https://metadatacenter.org/) - Platform for designing ontology-linked metadata templates and collecting structured research metadata. 🖥️ `Platform`
 - <a id="resource-fuji"></a>[F-UJI](https://github.com/pangaea-data-publisher/fuji) - Automated FAIR-data assessment with a documented API and structured results; assesses FAIR indicators rather than scientific validity. 🛠️ `Tool`
 - <a id="resource-fair-evaluator"></a>[FAIR Evaluator](https://github.com/FAIRMetrics/Metrics/tree/master/MetricsEvaluatorCode) - Reference implementation of machine-readable FAIR maturity-indicator tests and evaluation; inspect component deprecations before reuse. 🛠️ `Tool`
 - <a id="resource-json-schema"></a>[JSON Schema](https://json-schema.org/) - Vocabulary for describing JSON data structures and validating types, required properties, and other constraints. 🧩 `Specification`
 - <a id="resource-json-ld"></a>[JSON-LD](https://www.w3.org/TR/json-ld11/) - JSON-based format for expressing linked data and connecting data fields to shared identifiers. 🧩 `Specification`
 - <a id="resource-linkml"></a>[LinkML](https://linkml.io/linkml/) - Modeling framework for defining schemas in YAML and generating validation, documentation, and exchange artifacts. 🧩 `Specification` 🛠️ `Tool`
-- <a id="resource-nist-materials-data-curation-system"></a>[NIST Materials Data Curation System (MDCS)](https://www.nist.gov/programs-projects/materials-data-curation-system) - Schema-driven infrastructure for collecting and sharing structured materials data. 🛠️ `Tool`
+- <a id="resource-nist-materials-data-curation-system"></a>[NIST Materials Data Curation System (MDCS)](https://www.nist.gov/programs-projects/materials-data-curation-system) - Schema-driven platform for collecting, searching, and sharing structured materials data. 🖥️ `Platform`
 - <a id="resource-ontogen"></a>[OntoGen](https://github.com/schwallergroup/ontorag/tree/main/src/OntoGen) - Scientific-literature term, definition, and relationship extraction with taxonomy generation; generated structures require expert review. 🛠️ `Tool`
-- <a id="resource-orkg-templates"></a>[ORKG Templates](https://orkg.org/) - Data-capture templates for structuring research contributions in the [ORKG](#resource-orkg) graph. 🛠️ `Tool`
+- <a id="resource-orkg-templates"></a>[ORKG Templates](https://orkg.org/) - Reusable data-capture templates for structuring research descriptions in the [ORKG](#resource-orkg) platform. 🧩 `Specification`
 - <a id="resource-pyshacl"></a>[pySHACL](https://github.com/RDFLib/pySHACL) - Python implementation for validating RDF data graphs against SHACL shapes. 🛠️ `Tool`
 - <a id="resource-schemaminer"></a>[SchemaMiner](https://github.com/sciknoworg/schema-miner) - Scientific schema mining from literature with iterative refinement and human review. 🛠️ `Tool`
 - <a id="resource-shacl"></a>[SHACL](https://www.w3.org/TR/shacl/) - W3C language for defining and validating constraints over RDF graphs. 🧩 `Specification`
@@ -639,14 +649,14 @@ Create models and templates, extract structured descriptions, and check records 
 
 ## 🗓️ Research Planning and Machine-Actionable Data Management
 
-Capture research intentions and stewardship information in reusable records. A registration questionnaire, an interoperable DMP, and an executable workflow are different artifacts.
+Record study intentions and exchange data-management plans using structured templates, models, and services.
 
 - <a id="resource-common-madmp-api"></a>[Common API for machine-actionable DMPs](https://rda-dmp-common.github.io/common-madmp-api/) - API specification for exchanging machine-actionable data management plans using the RDA DMP Common Standard. 🧩 `Specification`
-- <a id="resource-data-stewardship-wizard"></a>[Data Stewardship Wizard](https://ds-wizard.org/) - Knowledge-model-driven planning tool with reusable questionnaires, document templates, and machine-actionable DMP exports. 🛠️ `Tool`
-- <a id="resource-dmponline"></a>[DMPonline](https://dmponline.dcc.ac.uk/) - DCC data-management planning service built on DMP Roadmap, with documented authenticated APIs for exchanging structured plans. 🛠️ `Tool`
-- <a id="resource-dmptool"></a>[DMPTool](https://github.com/CDLUC3/dmptool) - Research data-management planning application with structured plan exports and documented RDA Common Standard API integration; programmatic access requires authorization. 🛠️ `Tool`
+- <a id="resource-data-stewardship-wizard"></a>[Data Stewardship Wizard](https://ds-wizard.org/) - Collaborative data-management planning platform with reusable knowledge models, questionnaires, templates, and machine-actionable exports. 🖥️ `Platform`
+- <a id="resource-dmponline"></a>[DMPonline](https://dmponline.dcc.ac.uk/) - DCC data-management planning service built on DMP Roadmap, with documented authenticated APIs for exchanging structured plans. 🖥️ `Platform`
+- <a id="resource-dmptool"></a>[DMPTool](https://github.com/CDLUC3/dmptool) - Research data-management planning application with structured plan exports and documented RDA Common Standard API integration; programmatic access requires authorization. 🖥️ `Platform`
 - <a id="resource-gsbpm"></a>[Generic Statistical Business Process Model (GSBPM)](https://unece.org/statistics/gsbpm-v5.2) - Reference framework for describing statistical production activities and their relationships; supports process documentation rather than workflow execution. 📋 `Guideline`
-- <a id="resource-osf-registrations"></a>[OSF Registrations](https://help.osf.io/article/330-registrations) - Structured registration templates and API records for research plans; questionnaires do not make study execution automatic. 🛠️ `Tool` 🧩 `Specification`
+- <a id="resource-osf-registrations"></a>[OSF Registrations](https://help.osf.io/article/330-registrations) - Registration platform for sharing research plans through structured questionnaires and API records. 🖥️ `Platform`
 - <a id="resource-prp-quant"></a>[Psychological Research Preregistration–Quantitative (PRP-QUANT)](https://www.apa.org/pubs/journals/resources/preregistration) - Jointly developed preregistration template for quantitative psychology, with downloadable structured planning prompts; does not execute or validate a study. 📋 `Guideline`
 - <a id="resource-rda-dmp-common-standard"></a>[RDA DMP Common Standard](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) - Metadata application profile, JSON Schema, and examples for exchanging machine-actionable data management plans. 🧩 `Specification`
 
@@ -658,6 +668,8 @@ Capture research intentions and stewardship information in reusable records. A r
 ## 🗂️ Standards Registries and Communities
 
 Find established resources and the communities developing or coordinating them.
+
+**Jump to:** [Registries & portals](#registries-and-ontology-portals) · [Communities](#disciplinary-communities)
 
 <a id="registries-and-ontology-portals"></a>
 

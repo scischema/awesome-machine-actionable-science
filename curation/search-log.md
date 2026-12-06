@@ -71,6 +71,12 @@ All checks below used public, read-only requests on the curation date without cr
 | [MEX repository](https://github.com/mexplatform/mex-vocabulary) | Earlier AKSW/SmartDataAnalytics names redirect to this canonical identity |
 | [FLAMS repository](https://github.com/FlexiFormal/FLAMS) | Former KWARC/FLAMS redirects here; current MathHub page is a JavaScript dashboard |
 
+## Editorial source and navigation review
+
+The subsequent clarity/layout pass inspected the README structures of [Awesome Python](https://github.com/vinta/awesome-python), [Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), and the maintainer's oral-history and scientific-peer-review lists. Functional grouping, short category introductions, subsection links, and consistent resource descriptions informed the revision; the existing single-README catalog and stable resource anchors were preserved.
+
+Primary project pages for integrated research environments, metadata authoring, data curation, preservation, and evidence synthesis supported the distinction between Platform, Repository, and Tool. These are editorial role clarifications, not new resource endorsements, new access tests, or changes to the earlier private lead decisions. Public artifact URLs are unchanged, so the existing link sweep remains applicable.
+
 ## Limits and maintenance
 
 HTTP reachability, primary documentation, actual response structure, unrestricted licensing, scientific accuracy, and long-term maintenance are separate questions. Preserve access notes when shortening descriptions. A model can remain reusable after its original group or service closes. No claim is made that every linked hosted service was tested operationally.

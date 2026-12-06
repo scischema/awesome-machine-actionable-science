@@ -17,7 +17,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r'^- <a id="(resource-[^"]+)"></a>\[([^\]]+)\]\((https?://[^)]+)\) - (.+)$', re.M)
-TAGS = {'Guideline', 'Specification', 'Vocabulary', 'Tool', 'Registry', 'Community', 'Knowledge graph', 'Dataset'}
+TAGS = {'Guideline', 'Specification', 'Vocabulary', 'Tool', 'Registry', 'Community', 'Knowledge graph', 'Dataset', 'Platform', 'Repository'}
 
 
 def canonical_url(url):
