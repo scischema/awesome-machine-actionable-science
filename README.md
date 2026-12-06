@@ -4,7 +4,7 @@
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
 
-**Choose your route:** [Start Here](#start-here) · [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [A–Z index](#a-z-index) · [Full resource list](#reporting-guidelines).
+**Choose your route:** [Start Here](#start-here) · [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [A–Z index](#a-z-index) · [Full resource list](#full-resource-list).
 
 <a id="contents"></a>
 
@@ -100,7 +100,7 @@ All **263 resources** are indexed below by their primary function. Resources wit
 Each resource is placed under one primary function; its full entry may describe additional roles. Names link to the canonical descriptions below.
 <!-- domain-function-index:end -->
 
-[🌱 Question-led guide](#start-here) · [📚 Full resource list](#reporting-guidelines) · [🔤 A–Z index](#a-z-index)
+[🌱 Question-led guide](#start-here) · [📚 Full resource list](#full-resource-list) · [🔤 A–Z index](#a-z-index)
 
 <a id="find-resources"></a>
 
@@ -197,6 +197,12 @@ Headings identify themes and shared resource types. Item tags clarify roles in m
 | 📦 `Dataset` | Reusable structured records, annotations, findings, or formal knowledge collections. |
 
 </details>
+
+---
+
+<a id="full-resource-list"></a>
+
+## 📚 Full Resource List
 
 <a id="reporting-guidelines"></a>
 
