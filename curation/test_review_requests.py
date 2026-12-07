@@ -190,5 +190,51 @@ class FeedbackTests(unittest.TestCase):
         self.assertNotIn('```', result)
 
 
+class ApiBoundaryTests(unittest.TestCase):
+    def test_allowed_feedback_writes(self):
+        repo = FakeGitHub.repo
+        prefix = '/repos/' + repo
+        cases = [
+            ('POST', prefix + '/issues/1/comments', {'body': 'Feedback'}),
+            ('PATCH', prefix + '/issues/comments/7', {'body': 'Updated feedback'}),
+            ('POST', prefix + '/pulls/1/reviews', {'commit_id': SHA, 'event': 'REQUEST_CHANGES', 'body': 'Fix a finding'}),
+            ('PUT', prefix + '/pulls/1/reviews/9/dismissals', {'message': 'Own automated finding resolved'}),
+        ]
+        for method, path, data in cases:
+            with self.subTest(path=path):
+                bot.authorize_write(method, path, data, repo)
+
+    def test_close_merge_approve_and_content_writes_are_forbidden(self):
+        repo = FakeGitHub.repo
+        prefix = '/repos/' + repo
+        cases = [
+            ('PATCH', '/issues/1', {'state': 'closed'}),
+            ('PATCH', '/pulls/1', {'state': 'closed'}),
+            ('PUT', '/pulls/1/merge', {'merge_method': 'merge'}),
+            ('POST', '/merges', {'base': 'main', 'head': SHA}),
+            ('PUT', '/contents/README.md', {'message': 'Write', 'content': 'data'}),
+            ('DELETE', '/git/refs/heads/main', None),
+            ('POST', '/pulls/1/reviews', {'commit_id': SHA, 'event': 'APPROVE', 'body': 'Approved'}),
+            ('POST', '/issues/1/comments', {'body': 'Feedback', 'state': 'closed'}),
+            ('PATCH', '/pulls/1', {'state': 'open'}),
+        ]
+        for method, path, data in cases:
+            with self.subTest(path=path, method=method):
+                with self.assertRaises(PermissionError):
+                    bot.authorize_write(method, prefix + path, data, repo)
+
+    def test_feedback_cannot_write_to_another_repository(self):
+        with self.assertRaises(PermissionError):
+            bot.authorize_write('POST', '/repos/another/repo/issues/1/comments', {'body': 'Feedback'}, FakeGitHub.repo)
+
+    def test_forbidden_write_is_rejected_before_network_access(self):
+        api = object.__new__(bot.GitHub)
+        api.repo = FakeGitHub.repo
+        with patch.object(bot, 'Request') as request:
+            with self.assertRaises(PermissionError):
+                api.request('PATCH', '/repos/' + api.repo + '/pulls/1', {'state': 'closed'})
+            request.assert_not_called()
+
+
 if __name__ == '__main__':
     unittest.main()

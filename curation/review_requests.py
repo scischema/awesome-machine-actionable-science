@@ -34,6 +34,30 @@ class NoRedirect(HTTPRedirectHandler):
         raise RuntimeError('Unexpected GitHub API redirect')
 
 
+def authorize_write(method, path, data, repo):
+    """Allow feedback only. PR state changes and repository writes are forbidden."""
+    if method == 'GET':
+        return
+    prefix = re.escape('/repos/' + repo)
+    if not isinstance(data, dict):
+        raise PermissionError('Bot writes require an allowed feedback payload')
+    allowed = False
+    if method == 'POST' and re.fullmatch(prefix + r'/issues/[1-9][0-9]*/comments', path):
+        allowed = set(data) == {'body'} and isinstance(data['body'], str)
+    elif method == 'PATCH' and re.fullmatch(prefix + r'/issues/comments/[1-9][0-9]*', path):
+        allowed = set(data) == {'body'} and isinstance(data['body'], str)
+    elif method == 'POST' and re.fullmatch(prefix + r'/pulls/[1-9][0-9]*/reviews', path):
+        allowed = (set(data) == {'commit_id', 'event', 'body'}
+                   and data['event'] == 'REQUEST_CHANGES'
+                   and isinstance(data['body'], str)
+                   and isinstance(data['commit_id'], str)
+                   and re.fullmatch(r'[0-9a-f]{40}', data['commit_id']) is not None)
+    elif method == 'PUT' and re.fullmatch(prefix + r'/pulls/[1-9][0-9]*/reviews/[1-9][0-9]*/dismissals', path):
+        allowed = set(data) == {'message'} and isinstance(data['message'], str)
+    if not allowed:
+        raise PermissionError('Bot may only post/update feedback, request changes, or dismiss its own resolved review; closing, merging, approving, and content writes are forbidden')
+
+
 class GitHub:
     def __init__(self):
         self.repo = os.environ['GITHUB_REPOSITORY']
@@ -45,6 +69,7 @@ class GitHub:
     def request(self, method, path, data=None):
         if not path.startswith('/repos/') or '..' in path:
             raise ValueError('Unexpected API path')
+        authorize_write(method, path, data, self.repo)
         request = Request('https://api.github.com' + path, method=method,
                           data=None if data is None else json.dumps(data).encode(),
                           headers={'Authorization': 'Bearer ' + self.token,
@@ -215,7 +240,7 @@ def report(errors, notes, sha=None):
             lines += [f'{len(errors) - 30} additional findings omitted; see the Actions log.', '']
     if notes:
         lines += ['```text'] + [safe(x) for x in notes] + ['```', '']
-    lines += [f'[Contributing guide]({GUIDE}). This rule-based bot checks structure and information completeness; it does not verify external claims or judge scientific suitability. Final review and merging belong to the maintainer.']
+    lines += [f'[Contributing guide]({GUIDE}). This rule-based bot checks structure and information completeness; it does not verify external claims or judge scientific suitability. Only the human maintainer closes or merges PRs; the bot provides feedback only.']
     return '\n'.join(lines)
 
 
