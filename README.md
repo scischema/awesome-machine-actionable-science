@@ -1,5 +1,9 @@
 # Awesome Machine-Actionable Science [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+![Animated overview of Awesome Machine-Actionable Science](assets/awesome-machine-actionable-science-branded.gif)
+
+[▶ Watch the MP4 version](assets/awesome-machine-actionable-science-branded.mp4)
+
 > Scientific knowledge, experiments, and research data represented in forms that computers can interpret, validate, exchange, and execute.
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
@@ -768,7 +772,7 @@ Suggest additions or corrections through an [issue](https://github.com/scischema
 
 ## ⚖️ License
 
-This list is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Linked resources retain their own licenses and access conditions.
+This list is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/); see the [LICENSE](LICENSE) file. Linked resources retain their own licenses and access conditions.
 
 <a id="acknowledgements"></a>
 
