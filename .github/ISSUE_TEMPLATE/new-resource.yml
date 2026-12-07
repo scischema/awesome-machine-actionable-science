@@ -1,0 +1,59 @@
+name: Suggest a new resource
+description: Propose a resource for the machine-actionable science list.
+title: "[Resource]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [contributing guide](https://github.com/scischema/awesome-machine-actionable-science/blob/main/CONTRIBUTING.md#suggest-a-resource) and check the [A–Z index](https://github.com/scischema/awesome-machine-actionable-science#a-z-index) for an existing entry. You do not need to edit any files to make a suggestion.
+  - type: input
+    id: resource-name
+    attributes:
+      label: Resource name
+      description: Include a common abbreviation or former name if useful.
+    validations:
+      required: true
+  - type: input
+    id: authoritative-url
+    attributes:
+      label: Authoritative URL
+      description: Link to official documentation, a specification, a released artifact, or a maintained service.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: scope-and-use
+    attributes:
+      label: What does it provide, and why is it useful?
+      description: Briefly describe its role in machine-actionable science, scientific scope, and the reusable resource or interface it offers.
+    validations:
+      required: true
+  - type: dropdown
+    id: suggested-section
+    attributes:
+      label: Suggested section
+      description: Optional; maintainers can help choose the best location.
+      options:
+        - Reporting Guidelines
+        - Scientific Data Models and Formats
+        - Scientific Meaning and Measurement
+        - Scientific Knowledge Graphs and Structured Findings
+        - Scientific Claims, Evidence, and Semantic Publishing
+        - Protocols, Workflows, and Laboratory Tools
+        - Research Software, Computational Methods, and Interfaces
+        - Provenance and Research Objects
+        - Data Discovery and Citation
+        - Schema Authoring and Validation
+        - Research Planning and Machine-Actionable Data Management
+        - Standards Registries and Communities
+        - Not sure
+  - type: textarea
+    id: access-and-status
+    attributes:
+      label: Access, licensing, or release limitations
+      description: If known, mention registration, restricted downloads, licensing, experimental features, or maintenance status. Flag uncertainty rather than guessing.
+  - type: textarea
+    id: related-resources
+    attributes:
+      label: Related entries or additional evidence
+      description: Optional links to supporting documentation, publications, or related entries. Explain how this resource differs from an existing host, component, or alternative if relevant.

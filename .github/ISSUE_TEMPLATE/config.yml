@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/scischema/awesome-machine-actionable-science/blob/main/CONTRIBUTING.md
+    about: Read the selection criteria, evidence requirements, entry style, and maintenance checks.

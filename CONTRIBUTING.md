@@ -1,6 +1,6 @@
 # Contributing
 
-Suggestions, corrections, and clearer descriptions are welcome. You can [open an issue](https://github.com/scischema/awesome-machine-actionable-science/issues) without editing the repository, or submit a pull request.
+Suggestions, corrections, and clearer descriptions are welcome. Use the [new resource form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=new-resource.yml) or [correction form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=correction.yml) without editing the repository, or submit a pull request.
 
 ## Suggest a resource
 
@@ -12,6 +12,10 @@ Include:
 - Relevant access, licensing, release, or maintenance limitations that readers should know about.
 
 Suitable resources include scientific schemas, reporting guidance, vocabularies, structured scientific content, protocols, research software, and supporting infrastructure. Prefer a specific reusable resource over a broad project homepage. A paper can provide evidence, but a proposal without an identifiable resource is insufficient for inclusion. Do not equate public search access with downloadable data or an open license.
+
+## Report a correction
+
+Use the correction form for inaccurate descriptions, broken links, duplicate entries, categorization, access information, or navigation and symbol problems. Identify the affected entry or section, explain the problem, and provide an authoritative source or reproduction details. A replacement URL or wording is helpful when known; you can report a problem without already knowing the solution.
 
 ## Edit the list
 

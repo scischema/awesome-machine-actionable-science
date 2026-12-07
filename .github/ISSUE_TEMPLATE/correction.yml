@@ -1,0 +1,46 @@
+name: Report a correction
+description: Report incorrect information, a broken link, duplication, or a navigation problem.
+title: "[Correction]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [reporting corrections in the contributing guide](https://github.com/scischema/awesome-machine-actionable-science/blob/main/CONTRIBUTING.md#report-a-correction). Describe what you observed; a suggested replacement is welcome but not required.
+  - type: input
+    id: affected-entry
+    attributes:
+      label: Affected resource or section
+      description: Give the entry name, section heading, or a link to the relevant location.
+    validations:
+      required: true
+  - type: dropdown
+    id: correction-kind
+    attributes:
+      label: Kind of correction
+      options:
+        - Broken or outdated link
+        - Incorrect or outdated description
+        - Resource type or categorization
+        - Access, licensing, or maintenance information
+        - Duplicate entry
+        - Navigation, formatting, or symbols
+        - Other
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs correcting?
+      description: Quote the affected wording or describe the problem clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or reproduction details
+      description: Provide an authoritative source for a factual correction, or describe the link failure or steps that reveal a navigation or display problem. Mention uncertainty or an access restriction where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: Suggested correction
+      description: Optional replacement wording, URL, category, or other proposed change.
