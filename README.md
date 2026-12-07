@@ -8,13 +8,9 @@
 
 A curated list of schemas, scientific knowledge graphs, structured evidence, standards, protocols, and tools for representing, discovering, validating, exchanging, and reusing scientific knowledge and research artifacts.
 
-**Choose your route:** [Start Here](#start-here) · [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [A–Z index](#a-z-index) · [Full resource list](#full-resource-list).
-
 <a id="contents"></a>
 
-## 📑 Contents
-
-🌱 [Start Here](#start-here) · 🎯 [Browse by Purpose](#browse-by-purpose) · 📊 [Domain Matrix](#landscape-matrix) · 🧭 [Find Resources](#find-resources)
+**Choose your route:** [Start Here](#start-here) · [Browse by purpose](#browse-by-purpose) · [Domain matrix](#landscape-matrix) · [Find Resources](#find-resources) · [A–Z index](#a-z-index) · [Full resource list](#full-resource-list).
 
 <a id="browse-by-task"></a>
 <a id="start-here"></a>
@@ -104,13 +100,11 @@ All **263 resources** are indexed below by their primary function. Resources wit
 Each resource is placed under one primary function; its full entry may describe additional roles. Names link to the canonical descriptions below.
 <!-- domain-function-index:end -->
 
-[🌱 Question-led guide](#start-here) · [📚 Full resource list](#full-resource-list) · [🔤 A–Z index](#a-z-index)
-
 <a id="find-resources"></a>
 
 ## 🧭 Find Resources
 
-Open one of the three dropdown indexes below, or use the [thematic contents](#contents). Resource descriptions appear once; the indexes jump directly to those entries. Use **Ctrl+F** (**⌘F** on macOS) to search the page.
+Open one of the three dropdown indexes below, or [browse by purpose](#browse-by-purpose). Resource descriptions appear once; the indexes jump directly to those entries. Use **Ctrl+F** (**⌘F** on macOS) to search the page.
 
 <a id="browse-by-domain"></a>
 
@@ -223,7 +217,7 @@ Choose what to report about a study, experiment, or model.
 - <a id="resource-model-cards"></a>[Model Cards](https://doi.org/10.1145/3287560.3287596) - Structured documentation of machine learning models, intended uses, evaluation conditions, and limitations.
 - <a id="resource-rembi"></a>[REMBI](https://doi.org/10.1038/s41592-021-01166-8) - Recommended metadata for biological images, linking image data to experimental and acquisition context.
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="scientific-metadata-schemas"></a>
 <a id="scientific-data-models-and-formats"></a>
@@ -333,11 +327,11 @@ Choose the fields, relationships, and exchange formats for a scientific record. 
 - <a id="resource-linked-art"></a>[Linked Art](https://linked.art/) - CIDOC CRM-based data model and JSON-LD API for cultural-heritage objects, events, provenance, and assertions.
 - <a id="resource-tei"></a>[TEI](https://tei-c.org/guidelines/) - Modular XML schemas for encoding research texts, primary sources, linguistic features, and associated scholarly annotations.
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="scientific-meaning-and-measurement"></a>
 
-## 🕸️ Scientific Meaning and Measurement
+## Scientific Meaning and Measurement
 
 Connect records to shared scientific concepts, experimental context, quantity kinds, and units.
 
@@ -393,11 +387,11 @@ Identify the quantity being measured and how its value is expressed.
 - <a id="resource-qudt"></a>[QUDT](https://www.qudt.org/) - Linked vocabularies of quantity kinds, units, dimension vectors, and conversion information. 🕸️ `Vocabulary`
 - <a id="resource-ucum"></a>[UCUM](https://ucum.org/ucum) - Unified Code for Units of Measure for unambiguous machine communication of measurement units. 🧩 `Specification`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="scientific-knowledge-graphs-and-structured-findings"></a>
 
-## 🌐 Scientific Knowledge Graphs and Structured Findings
+## Scientific Knowledge Graphs and Structured Findings
 
 Explore structured scientific knowledge, extracted relations, curated records, and reusable findings.
 
@@ -496,11 +490,11 @@ Explore formal definitions, theorems, proofs, and their linked representations.
 - <a id="resource-mizar-mathematical-library"></a>[Mizar Mathematical Library (MML)](https://mizar.uwb.edu.pl/project/) - Library of formally checked mathematical definitions, theorems, and proofs in Mizar; library and system distributions have separate reuse terms. 📦 `Dataset`
 - <a id="resource-mmlkg"></a>[MMLKG](https://www.nature.com/articles/s41597-023-02681-3) - GraphML representation of Mizar definitions, statements, proofs, and their relationships, with accompanying RDF links. 🌐 `Knowledge graph`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="claims-evidence-and-semantic-publishing"></a>
 
-## 💬 Scientific Claims, Evidence, and Semantic Publishing
+## Scientific Claims, Evidence, and Semantic Publishing
 
 Represent scientific assertions, their supporting evidence, and their communication in research publications.
 
@@ -527,11 +521,11 @@ Represent scientific assertions, their supporting evidence, and their communicat
 - <a id="resource-spar-ontologies"></a>[SPAR Ontologies](https://sparontologies.github.io/) - Modular publishing ontologies including CiTO, FaBiO, and DoCO for citations, bibliographic entities, and document structure. 🕸️ `Vocabulary`
 - <a id="resource-web-annotation-data-model"></a>[Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) - JSON-LD model linking annotations to whole resources or selected fragments, enabling exchange of research annotations. 🧩 `Specification`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="protocols-workflows-and-laboratory-tools"></a>
 
-## 🧪 Protocols, Workflows, and Laboratory Tools
+## Protocols, Workflows, and Laboratory Tools
 
 Specify procedures, execute analyses, and document laboratory work.
 
@@ -570,7 +564,7 @@ Record experiments and publish reusable procedural descriptions.
 - <a id="resource-experiment-factory-library"></a>[Experiment Factory Library](https://github.com/expfactory/experiments) - Reusable behavioral experiments with JSON configuration files, a machine-readable library manifest, and standardized result conventions. 🛠️ `Tool`
 - <a id="resource-protocolsio"></a>[protocols.io](https://www.protocols.io/) - Platform for publishing, versioning, and sharing step-by-step research protocols. 🖥️ `Platform`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="research-software-methods-and-interfaces"></a>
 
@@ -624,7 +618,7 @@ Describe, discover, identify, and reuse computational research artifacts and rep
 - <a id="resource-guix-hpc"></a>[Guix-HPC](https://hpc.guix.info/) - Guix-based reproducible software deployment for scientific computing, using declarative environments and pinned channel revisions.
 - <a id="resource-reprozip"></a>[ReproZip](https://reprozip.readthedocs.io/en/latest/) - Captures dependencies and execution configuration to package computational experiments for reuse on other systems.
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="provenance-and-research-objects"></a>
 
@@ -642,7 +636,7 @@ Record how results were produced and package the artifacts needed to understand 
 - <a id="resource-ro-crate"></a>[RO-Crate](https://www.researchobject.org/ro-crate/) - Lightweight packaging of research data, software, and contextual metadata using JSON-LD. 🧩 `Specification`
 - <a id="resource-workflow-run-ro-crate"></a>[Workflow Run RO-Crate](https://www.researchobject.org/workflow-run-crate/) - RO-Crate profiles for describing workflow execution and linking inputs, outputs, tools, and provenance. 🧩 `Specification`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="data-discovery-and-citation"></a>
 
@@ -688,7 +682,7 @@ Find metadata linking publications, people, organizations, datasets, software, a
 - <a id="resource-semantic-scholar-academic-graph"></a>[Semantic Scholar Academic Graph](https://api.semanticscholar.org/api-docs) - Paper, author, citation, and reference records through a documented graph API and dataset releases; access limits apply. 🌐 `Knowledge graph`
 - <a id="resource-semopenalex"></a>[SemOpenAlex](https://github.com/metaphacts/semopenalex) - RDF representation of OpenAlex scholarly metadata, with snapshot-to-TriG conversion scripts for regenerating the graph. 🌐 `Knowledge graph`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="schema-authoring-and-validation"></a>
 
@@ -709,7 +703,7 @@ Create models and templates, extract structured descriptions, and check records 
 - <a id="resource-schemaminer"></a>[SchemaMiner](https://github.com/sciknoworg/schema-miner) - Scientific schema mining from literature with iterative refinement and human review. 🛠️ `Tool`
 - <a id="resource-shacl"></a>[SHACL](https://www.w3.org/TR/shacl/) - W3C language for defining and validating constraints over RDF graphs. 🧩 `Specification`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="research-planning-and-data-management"></a>
 
@@ -726,12 +720,12 @@ Record study intentions and exchange data-management plans using structured temp
 - <a id="resource-prp-quant"></a>[Psychological Research Preregistration–Quantitative (PRP-QUANT)](https://www.apa.org/pubs/journals/resources/preregistration) - Jointly developed preregistration template for quantitative psychology, with downloadable structured planning prompts; does not execute or validate a study. 📋 `Guideline`
 - <a id="resource-rda-dmp-common-standard"></a>[RDA DMP Common Standard](https://rda-dmp-common.github.io/RDA-DMP-Common-Standard/) - Metadata application profile, JSON Schema, and examples for exchanging machine-actionable data management plans. 🧩 `Specification`
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="registries-and-community-resources"></a>
 <a id="standards-registries-and-communities"></a>
 
-## 🗂️ Standards Registries and Communities
+## Standards Registries and Communities
 
 Find established resources and the communities developing or coordinating them.
 
@@ -760,7 +754,7 @@ Find established resources and the communities developing or coordinating them.
 - <a id="resource-nfdi4chem"></a>[NFDI4Chem](https://www.nfdi4chem.de/) - Chemistry research data initiative providing standards guidance, tools, and infrastructure for FAIR data.
 - <a id="resource-nfdi4ing"></a>[NFDI4Ing](https://nfdi4ing.de/) - Engineering research data community developing services, metadata approaches, and data management guidance.
 
-[↑ Contents](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
+[↑ Navigation](#contents) · [Domain guide](#browse-by-domain) · [A–Z index](#a-z-index)
 
 <a id="contributing"></a>
 
