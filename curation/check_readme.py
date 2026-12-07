@@ -93,7 +93,8 @@ def verify():
         names = [e[1] for e in ENTRY.findall(block)]
         if names != sorted(names, key=str.casefold):
             errors.append('Nonalphabetical entries in block: ' + ', '.join(names))
-    audit = list(csv.DictReader((ROOT / 'curation/resource-audit.csv').open(encoding='utf-8', newline='')))
+    with (ROOT / 'curation/resource-audit.csv').open(encoding='utf-8', newline='') as handle:
+        audit = list(csv.DictReader(handle))
     included = [r for r in audit if r['decision'] in {'existing', 'add', 'update'}]
     if Counter(r['resource_anchor'] for r in included) != Counter(e[0] for e in entries):
         errors.append('Audit and canonical entries differ')

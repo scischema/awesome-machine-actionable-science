@@ -1,6 +1,6 @@
 # Contributing
 
-Suggestions, corrections, and clearer descriptions are welcome. Use the [new resource form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=new-resource.yml) or [correction form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=correction.yml) without editing the repository, or submit a pull request.
+Suggestions, corrections, and clearer descriptions are welcome. Use the [new resource form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=new-resource.yml) or [correction form](https://github.com/scischema/awesome-machine-actionable-science/issues/new?template=correction.yml) without editing the repository, or submit a pull request using the [PR template](.github/pull_request_template.md).
 
 ## Suggest a resource
 
@@ -39,6 +39,10 @@ Keep the pull request focused. Describe the change and its evidence; flag uncert
 - Keep broad thematic headings plain. Use icons at specific subheadings to identify a domain, resource type, or measurement context; omit them when they add no distinction. Use the same domain or type symbol consistently.
 - Use at most two resource-type tags from the README legend, with the legend's exact icon and label. Omit a tag when the heading already conveys that type; retain tags that explain additional roles in a mixed section. Symbols indicate context or function, not quality, endorsement, or access rights.
 - Keep navigation purposeful: short local section links and return links help readers; repeating the same overview or explanatory text does not.
+
+## Automated review
+
+A rule-based bot checks new issues and PRs for structural consistency and information completeness, updates its feedback when submissions change, and requests PR changes for concrete failures. Fix the findings or explain an intentional exception for the maintainer. Passing checks does not establish scientific suitability or source accuracy; the maintainer makes the final review and merge decision. See [automated review](curation/automation.md) for scope, limitations, and manual rechecks.
 
 ## Run the checks
 

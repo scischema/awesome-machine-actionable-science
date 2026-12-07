@@ -1,0 +1,39 @@
+name: Contribution review
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+  workflow_run:
+    workflows: [Contribution checks]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Issue or PR number to review (leave empty for a smoke check)
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: contribution-review-${{ github.event.issue.number || github.event.workflow_run.head_branch || inputs.number || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # The privileged job checks out ONLY the maintained default branch.
+      # It ignores upstream artifacts and revalidates an allowlist of text files.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Review submission
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I curation/review_requests.py review
