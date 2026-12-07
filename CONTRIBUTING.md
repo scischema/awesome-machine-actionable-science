@@ -19,7 +19,7 @@ Use the correction form for inaccurate descriptions, broken links, duplicate ent
 
 ## Branch and merge policy
 
-Use a branch and pull request for changes. Protected `main` requires passing checks and a manual merge by the maintainer. There is no standing direct-push bypass. Codex may commit directly to `main` only for a specific, explicit user request, using a temporary authorized exception that is restored afterward. Agents and bots must not close or merge PRs.
+Use a branch and pull request for ordinary changes. The PR and check requirements on `main` apply to non-administrators; administrators and owners are exempt. Codex may commit directly to `main` only for a specific, explicit user request, using the authorized administrator account without changing protection settings. Agents and bots must not close or merge PRs; that remains a human maintainer action.
 
 ## Edit the list
 
