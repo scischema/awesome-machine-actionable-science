@@ -155,14 +155,33 @@ class FeedbackTests(unittest.TestCase):
         self.assertEqual(dismissals, ['/repos/' + api.repo + '/pulls/1/reviews/9/dismissals'])
         self.assertFalse(any(w[2].get('event') == 'APPROVE' for w in api.writes))
 
-    def test_outdated_or_draft_review_is_skipped(self):
+    def test_outdated_review_is_skipped(self):
         api = FakeGitHub()
         with patch.object(bot, 'evaluate_pr') as evaluate:
             bot.review_pr(api, 1, 'b' * 40)
-            api.pr['draft'] = True
-            bot.review_pr(api, 1)
             evaluate.assert_not_called()
         self.assertEqual(api.writes, [])
+
+    def test_draft_gets_feedback_without_formal_review(self):
+        api = FakeGitHub()
+        api.pr['draft'] = True
+        with patch.object(bot, 'evaluate_pr', return_value=(['A concrete failure'], [])):
+            bot.review_pr(api, 1)
+        self.assertEqual(len(api.writes), 1)
+        self.assertTrue(api.writes[0][1].endswith('/comments'))
+        self.assertIn('Changes needed', api.writes[0][2]['body'])
+        self.assertIn('Draft PR: feedback only', api.writes[0][2]['body'])
+
+    def test_fixed_draft_updates_same_comment(self):
+        api = FakeGitHub()
+        api.pr['draft'] = True
+        api.comments = [{'id': 7, 'user': {'login': bot.BOT}, 'body': bot.report(['A failure'], [], SHA)}]
+        with patch.object(bot, 'evaluate_pr', return_value=([], [])):
+            bot.review_pr(api, 1)
+        self.assertEqual(len(api.writes), 1)
+        self.assertEqual(api.writes[0][0], 'PATCH')
+        self.assertIn('/issues/comments/7', api.writes[0][1])
+        self.assertNotIn('Changes needed', api.writes[0][2]['body'])
 
     def test_sanitizes_diagnostic_mentions_and_control_lines(self):
         result = bot.safe('@someone\n::error::```')

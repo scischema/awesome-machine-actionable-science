@@ -232,16 +232,20 @@ def update_comment(api, number, body):
 def review_pr(api, number, expected_sha=None):
     path = f'/repos/{api.repo}/pulls/{number}'
     pr = api.request('GET', path)
-    if pr['state'] != 'open' or pr.get('draft') or pr['base']['repo']['full_name'] != api.repo:
+    if pr['state'] != 'open' or pr['base']['repo']['full_name'] != api.repo:
         return
     sha = pr['head']['sha']
     if expected_sha and sha != expected_sha:
         return  # A newer run will review the current head.
     errors, notes = evaluate_pr(api, pr)
     fresh = api.request('GET', path)
-    if fresh['head']['sha'] != sha or fresh.get('body') != pr.get('body') or fresh['state'] != 'open':
+    if fresh['head']['sha'] != sha or fresh.get('body') != pr.get('body') or fresh['state'] != 'open' or fresh.get('draft') != pr.get('draft'):
         return
     body = report(errors, notes, sha)
+    if pr.get('draft'):
+        body += '\n\nDraft PR: feedback only. Formal change requests wait until the PR is ready for review.'
+        update_comment(api, number, body)
+        return
     reviews = [r for r in api.pages(path + '/reviews') if r['user']['login'] == BOT and MARKER in r.get('body', '')]
     if errors:
         signature = '<!-- finding:' + hashlib.sha256(body.encode()).hexdigest() + ' -->'
