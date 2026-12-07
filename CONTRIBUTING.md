@@ -17,6 +17,10 @@ Suitable resources include scientific schemas, reporting guidance, vocabularies,
 
 Use the correction form for inaccurate descriptions, broken links, duplicate entries, categorization, access information, or navigation and symbol problems. Identify the affected entry or section, explain the problem, and provide an authoritative source or reproduction details. A replacement URL or wording is helpful when known; you can report a problem without already knowing the solution.
 
+## Branch and merge policy
+
+Use a branch and pull request for changes. Protected `main` requires passing checks and a manual merge by the maintainer. There is no standing direct-push bypass. Codex may commit directly to `main` only for a specific, explicit user request, using a temporary authorized exception that is restored afterward. Agents and bots must not close or merge PRs.
+
 ## Edit the list
 
 1. Add one canonical entry to the most appropriate section of [README.md](README.md), in alphabetical order. Use the existing format:
@@ -42,7 +46,7 @@ Keep the pull request focused. Describe the change and its evidence; flag uncert
 
 ## Automated review
 
-A rule-based bot checks new issues and PRs for structural consistency and information completeness, updates its feedback when submissions change, and requests PR changes for concrete failures. Fix the findings or explain an intentional exception for the maintainer. Passing checks does not establish scientific suitability or source accuracy; the maintainer makes the final review and merge decision. See [automated review](curation/automation.md) for scope, limitations, and manual rechecks.
+A rule-based bot checks new issues and PRs for structural consistency and information completeness, updates its feedback when submissions change, and requests PR changes for concrete failures. Fix the findings or explain an intentional exception for the maintainer. Passing checks does not establish scientific suitability or source accuracy; only the human maintainer, currently `jd-coderepos`, closes or merges PRs. The bot may provide feedback and request changes but cannot close or merge a PR. See [automated review](curation/automation.md) for scope, limitations, and manual rechecks.
 
 ## Run the checks
 
