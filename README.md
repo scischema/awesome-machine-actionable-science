@@ -1,5 +1,10 @@
 # Awesome Machine-Actionable Science [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[![License](https://img.shields.io/github/license/scischema/awesome-machine-actionable-science?label=license)](LICENSE)
+[![Checks](https://img.shields.io/github/actions/workflow/status/scischema/awesome-machine-actionable-science/contribution-checks.yml?branch=main&event=push&label=checks)](https://github.com/scischema/awesome-machine-actionable-science/actions/workflows/contribution-checks.yml)
+[![Last update](https://img.shields.io/github/last-commit/scischema/awesome-machine-actionable-science/main?label=last%20update)](https://github.com/scischema/awesome-machine-actionable-science/commits/main)
+[![Contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen)](CONTRIBUTING.md)
+
 ![Animated overview of Awesome Machine-Actionable Science](assets/awesome-machine-actionable-science-branded.gif)
 
 [▶ Watch the MP4 version](assets/awesome-machine-actionable-science-branded.mp4)
