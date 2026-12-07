@@ -211,7 +211,7 @@ Choose what to report about a study, experiment, or model.
 - <a id="resource-apa-jars"></a>[APA JARS](https://apastyle.apa.org/jars) - Reporting standards for quantitative, qualitative, and mixed methods research in psychology.
 - <a id="resource-astm-d4065"></a>[ASTM D4065](https://doi.org/10.1520/D4065-20) - Standard practice for determining and reporting the dynamic mechanical properties of plastics. Full standard requires access beyond the public scope.
 - <a id="resource-fair4rs-principles"></a>[FAIR4RS Principles](https://github.com/force11/FAIR4RS) - Principles for making research software findable, accessible, interoperable, and reusable; guidance rather than a validation schema.
-- <a id="resource-miappe"></a>[MIAPPE](https://www.miappe.org/) - Minimum information checklist and metadata model for describing plant phenotyping experiments. 🛠️ `Specification`
+- <a id="resource-miappe"></a>[MIAPPE](https://www.miappe.org/) - Minimum information checklist and metadata model for describing plant phenotyping experiments. 🧩 `Specification`
 - <a id="resource-minseqe"></a>[MINSEQE](https://doi.org/10.5281/zenodo.5706412) - Minimum information recommendations for describing high-throughput nucleotide sequencing experiments.
 - <a id="resource-miqe-20"></a>[MIQE 2.0](https://doi.org/10.1093/clinchem/hvaf043) - Reporting guidance for quantitative real-time PCR experiments, including experimental design, controls, and analysis.
 - <a id="resource-model-cards"></a>[Model Cards](https://doi.org/10.1145/3287560.3287596) - Structured documentation of machine learning models, intended uses, evaluation conditions, and limitations.
