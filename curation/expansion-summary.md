@@ -1,6 +1,6 @@
 # Curation summary and maintenance notes
 
-Updated **6 December 2026**. The first expansion grew the list from 97 to 197 resources (commit `709ac21`); the lead review added 66 resources (commit `ce6dab4`), bringing the list to **263**. The current editorial revision clarifies roles and improves navigation. Consult Git history for authorship and publication records.
+Updated **7 December 2026**. The first expansion grew the list from 97 to 197 resources (commit `709ac21`); the lead review added 66 resources (commit `ce6dab4`), bringing the list to **263**. The current editorial revision clarifies roles and improves navigation. Consult Git history for authorship and publication records.
 
 ## Organization and scope
 
@@ -14,13 +14,13 @@ Updated **6 December 2026**. The first expansion grew the list from 97 to 197 re
 
 Each resource has one description, a stable explicit anchor, and one canonical A–Z pointer. Domain pointers and aliases are navigation aids, not additional resources. All 263 resource identities and existing anchors are retained; descriptions and type labels have received an editorial clarification pass. The original 97 identities and 130 original anchors remain. License and acknowledgement text are unchanged.
 
-The README remains the complete browsable list, with a single top navigation row and Start Here first in document order, a task-based purpose overview, a complete domain-by-function index, three closed dropdown indexes, alphabetized entries, and section return links. The duplicate Contents block and the shortcut row above Find Resources have been removed. The thematic section links are in the purpose overview, which retains all twelve section links and their icons. Subheading icons retain their specific context; five parent headings omit an icon repeated below. Shared resource types are implicit in clear headings; tags distinguish additional roles in mixed groups. Category introductions describe their full scope without selective resource callouts.
+The README uses a single top navigation row, a question-led Start Here guide, a compact purpose directory, a complete domain-by-function index, three closed dropdown indexes, alphabetized entries, and section return links. The purpose directory retains all twelve thematic links; its panels no longer repeat the question guide’s explanations or duplicate the link icons. Broad resource-theme headings are plain. Subheading icons identify specific domains, resource types, or contexts, while item tags distinguish additional roles in mixed sections. The unqualified Across disciplines labels omit a domain icon; the social-science icon is consistent across the guides and domain headings. Thirteen item tags that restated the structured-record or scholarly-graph headings have been removed. Resource identities, descriptions, URLs, and explicit anchors are preserved. The [contributing guide](../CONTRIBUTING.md) documents selection, evidence, indexing, symbols, and checks.
 
 ## Editorial and navigation refinement
 
 The follow-up design review studied [Awesome Python](https://github.com/vinta/awesome-python), [Awesome-Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), and the maintainer's [oral-history](https://github.com/jd-coderepos/awesome-oral-history-ai) and [peer-review](https://github.com/jd-coderepos/awesome-scientific-peer-review) lists. The adopted patterns are functional grouping, brief category introductions, direct subsection navigation, consistent entry descriptions, and limited metadata tags. No external branding or layout assets were copied.
 
-- Merged the 12 icon-led thematic links into the two-column purpose guide while retaining the existing section names and anchors.
+- Kept the 12 icon-led thematic links in the two-column purpose directory; removed repeated panel explanations and title icons.
 - Added 29 subsection shortcuts and 24 A–Z letter shortcuts, preserving the three-dropdown structure.
 - Added 🖥️ Platform and 🗄️ Repository roles, distinguishing integrated research environments and artifact archives from focused software tools.
 - Reviewed 19 entries for their principal roles and synchronized the evidence register. Reusable capture templates remain distinct from their host platform.
@@ -30,7 +30,7 @@ These are functional labels, not mutually exclusive quality rankings. Types are 
 
 ## Purpose and domain overview
 
-The Browse by Purpose section provides six short task panels: structuring records, defining terms and units, checking records, finding structured knowledge, running and documenting research, and finding and sharing outputs. Each panel explains the task in plain language and links directly to the relevant sections. The former landscape-map anchor remains as an alias so existing links continue to work.
+The Browse by Purpose section provides six short task panels: structuring records, defining terms and units, checking records, finding structured knowledge, running and documenting research, and finding and sharing outputs. Each panel names a task and links directly to the relevant sections; the question-led guide supplies explanations and examples. The former landscape-map anchor remains as an alias so existing links continue to work.
 
 The complete matrix covers all 263 canonical resources in 12 domain groups and eight primary functions. Two narrower tables separate models/meaning/content/methods from reporting/validation/provenance/discovery. There are 305 resource links because 42 additional domain placements reflect documented multidisciplinarity. Cross-disciplinary resources are listed once in the Across disciplines row and apply throughout. Empty cells mean no resources are indexed in that cell. The 17-row quick domain guide remains available.
 
@@ -38,7 +38,7 @@ The explicit navigation assignments are stored in `domain-function-index.csv`, w
 
 `build_domain_matrix.py` regenerates the marked README tables from this register and the canonical entries. It requires exactly one classification per resource, validates domains/functions, and checks complete rendered coverage. `--check` detects stale generated tables. Resource names can appear in several domain rows, but each resource has one primary function and one canonical description.
 
-All 263 resource descriptions and the complete resource-list portion below the overview are unchanged. The overview uses ordinary Markdown tables and links, with no diagram renderer, added image assets, or installed dependencies. Temporary local browser previews check the panel/table layout and fragment targets.
+All 263 resource descriptions and URLs are preserved; the editorial changes affect headings, redundant type tags, navigation, and introductory prose. The overview uses ordinary Markdown tables and links. The existing GIF banner, MP4, license, classification register, and evidence register are unchanged in this review.
 
 The follow-up extends biomedical and materials graphs, surveys, psychology and neuroimaging, research-software metadata, semantic publishing, planning interfaces, mathematics, ecology, humanities Linked Data, and specific NFDI artifacts. Broad topics were narrowed to named reusable artifacts. This is a curated reference, not an exhaustive catalog or feature-equivalence matrix.
 
@@ -76,9 +76,9 @@ Public search does not imply unrestricted bulk access. Code availability does no
 
 ## Verification
 
-`check_readme.py` checks unique canonical descriptions, names, URLs and explicit anchors; internal links; one A–Z pointer per resource; supported tags; displayed count; three balanced dropdowns; alphabetical entry blocks; table columns; heading syntax and whitespace; and correspondence with included audit records.
+`check_readme.py` checks unique canonical descriptions, names, URLs and explicit anchors; internal links; one A–Z pointer per resource; supported tags, exact icon–label pairs, and duplicate tags; displayed count; three balanced dropdowns; alphabetical entry blocks; table columns; heading syntax and whitespace; and correspondence with included audit records.
 
-The structural check passes with **263 resources, 866 internal fragment links, and 17 quick-domain rows**, plus two 12-row complete matrices. Existing resource identities, URLs, and explicit anchors are preserved. The checker now fails if a canonical resource is missing from the complete matrix. The generator's `--check` verifies all 263 classifications and 305 rendered resource links. Local browser review checks the first-section order, merged purpose guide, complete tables, and fragment targets. A local preview approximates GitHub rendering; it is not the live GitHub page.
+The structural check passes with **263 resources, 865 internal fragment links, and 17 quick-domain rows**, plus two 12-row complete matrices. Existing resource identities, URLs, and explicit anchors are preserved. The checker now fails if a canonical resource is missing from the complete matrix. The generator's `--check` verifies all 263 classifications and 305 rendered resource links. Local browser review checks the first-section order, merged purpose guide, complete tables, and fragment targets. A local preview approximates GitHub rendering; it is not the live GitHub page.
 
 The current external-link sweep checked **273 URLs**: **249 reachable**, **5 JavaScript shells**, **11 HTTP errors**, **3 network errors**, and **5 possible access/challenge responses**. These are bounded public GET observations (six workers, 15-second timeout), not a certification of API operation or unrestricted licensing. A simple CAPTCHA script reference can conservatively trigger manual review. Publisher/UNECE/BioPortal/SciCrunch restrictions and certificate/network errors are retained transparently in `link-check.csv`; primary documentation and artifacts support the scoped entries independently.
 

@@ -15,7 +15,7 @@ START = '<!-- domain-function-index:start -->'
 END = '<!-- domain-function-index:end -->'
 ENTRY = re.compile(r'^- <a id="(resource-[^"]+)"></a>\[([^\]]+)\]\((https?://[^)]+)\) - (.+)$', re.M)
 DOMAINS = {
-    'across': '🌐 Across disciplines',
+    'across': 'Across disciplines',
     'chemistry': '⚗️ Chemistry & materials',
     'engineering': '⚙️ Engineering & energy',
     'life': '🧬 Life & health sciences',
@@ -80,7 +80,7 @@ def render(text):
                 cells.append('<br>'.join(f"[{r['display_name']}](#{r['resource_anchor']})" for r in matches) or '—')
             output.append('| ' + label + ' | ' + ' | '.join(cells) + ' |')
         output.append('')
-    output += ['Each resource is placed under one primary function; its full entry may describe additional roles. Names link to the canonical descriptions below.', END]
+    output += ['Full entries describe additional roles; names link to the resource descriptions below.', END]
     block = '\n'.join(output)
     indexed = set(re.findall(r'\]\(#(resource-[^)]+)\)', block))
     if indexed != set(entries):

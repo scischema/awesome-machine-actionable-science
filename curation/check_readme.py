@@ -17,7 +17,10 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRY = re.compile(r'^- <a id="(resource-[^"]+)"></a>\[([^\]]+)\]\((https?://[^)]+)\) - (.+)$', re.M)
-TAGS = {'Guideline', 'Specification', 'Vocabulary', 'Tool', 'Registry', 'Community', 'Knowledge graph', 'Dataset', 'Platform', 'Repository'}
+TAG_ICONS = {'Guideline': '📋', 'Specification': '🧩', 'Vocabulary': '🕸️', 'Tool': '🛠️',
+             'Platform': '🖥️', 'Repository': '🗄️', 'Registry': '🗂️', 'Community': '👥',
+             'Knowledge graph': '🌐', 'Dataset': '📦'}
+TAGS = set(TAG_ICONS)
 
 
 def canonical_url(url):
@@ -43,6 +46,16 @@ def verify():
         tags = re.findall(r'`([^`]+)`', desc)
         if len(tags) > 2 or set(tags) - TAGS:
             errors.append(f'{name}: invalid resource tags {tags}')
+        if len(tags) != len(set(tags)):
+            errors.append(f'{name}: repeated resource tags')
+        pairs = re.findall(r'(\S+) `([^`]+)`', desc)
+        for tag in tags:
+            expected = TAG_ICONS.get(tag)
+            if expected and (expected, tag) not in pairs:
+                errors.append(f'{name}: tag {tag} must use icon {expected}')
+        for icon, tag in pairs:
+            if tag in TAG_ICONS and icon != TAG_ICONS[tag]:
+                errors.append(f'{name}: inconsistent icon {icon} for {tag}')
         if not desc.strip() or not re.search(r'[.!?](?:\s|$)', desc):
             errors.append(f'{name}: missing sentence description')
     errors.extend(f'Index entry lacks canonical description: {a}' for a in set(indexed) - {e[0] for e in entries})
