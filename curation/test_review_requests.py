@@ -1,5 +1,6 @@
 """Offline tests: no GitHub writes, external URL probes, or contributor execution."""
 import copy
+import re
 import unittest
 from unittest.mock import patch
 
@@ -61,7 +62,8 @@ class ValidationTests(unittest.TestCase):
 
     def test_stale_matrix_is_rejected(self):
         snapshot = Snapshot()
-        snapshot.files['README.md'] = snapshot.files['README.md'].replace('All **263 resources**', 'All **262 resources**')
+        snapshot.files['README.md'] = re.sub(r'All \*\*(\d+) resources\*\*',
+            lambda m: f'All **{int(m[1]) + 1} resources**', snapshot.files['README.md'], count=1)
         errors, _ = bot.evaluate_pr(snapshot, pr())
         self.assertTrue(any('stale' in e for e in errors))
 
