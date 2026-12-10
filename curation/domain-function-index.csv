@@ -12,11 +12,11 @@ resource-core-scientific-metadata-model,CSMD,across,models,Audit explicitly iden
 resource-isa,ISA,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
 resource-research-graph-metamodel,Research Graph metamodel,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
 resource-scischemaorg,SciSchema.org,across,models,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
-resource-coremeta4cat,CoreMeta4Cat,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-coremeta4cat,CoreMeta4Cat,chemistry,models,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-crystallographic-information-framework,CIF,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
 resource-enzymeml,EnzymeML,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
-resource-nanomine,NanoMine,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
-resource-nexus,NeXus,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
+resource-nanomine,NanoMine,chemistry,models,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
+resource-nexus,NeXus,chemistry;physics,models,"2026-12-09: NXtomo/NXtomoproc document raw and reconstructed x-ray/neutron tomography; chemistry/materials and physics, models"
 resource-nomad-metainfo,NOMAD Metainfo,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
 resource-open-reaction-database,Open Reaction Database,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
 resource-optimade,OPTIMADE,chemistry,models,Released description and canonical disciplinary section: chemistry-and-materials; primary function follows canonical section
@@ -25,14 +25,14 @@ resource-cdisc,CDISC,life,models,Released description and canonical disciplinary
 resource-dicom,DICOM,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
 resource-mixs,MIxS,life;earth,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-ncbi-biosample,NCBI BioSample,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
-resource-neurodata-without-borders,NWB,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-neurodata-without-borders,NWB,psychology,models,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-nimads,NIMADS,psychology,models,Audit disciplines: Neuroscience; primary function follows canonical section
 resource-nfdi4health-metadata-schema,NFDI4Health schema,life,models,Audit disciplines: Clinical research; Epidemiology; primary function follows canonical section
 resource-ome-data-model,OME Data Model,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
 resource-ome-zarr,OME-Zarr,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
 resource-omop-common-data-model,OMOP Common Data Model,life,models,Audit disciplines: medicine; primary function follows canonical section
 resource-openehr,openEHR,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
-resource-openminds,openMINDS,psychology,models,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-openminds,openMINDS,psychology,models,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-sbml,SBML,life,models,Released description and canonical disciplinary section: biology-medicine-and-neuroscience; primary function follows canonical section
 resource-usdm,USDM,life,models,Audit disciplines: Clinical research; primary function follows canonical section
 resource-cf-conventions,CF Conventions,earth,models,Released description and canonical disciplinary section: earth-and-environmental-sciences; primary function follows canonical section
@@ -75,7 +75,7 @@ resource-emmo,EMMO,chemistry;engineering,meaning,Released description/scope; leg
 resource-envo,ENVO,earth;life,meaning,Audit disciplines: earth science; ecology; biology; primary function follows canonical section
 resource-gesis-variables-relations,Variables Relations vocabulary,social,meaning,Audit disciplines: Social science; primary function follows canonical section
 resource-hed,HED,psychology,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
-resource-hed-task-models,HED Task Models,psychology,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-hed-task-models,HED Task Models,psychology,meaning,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-iao,IAO,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
 resource-machine-learning-sailor-ontology,MLSO,computing,meaning,Audit disciplines: machine learning; computer science; primary function follows canonical section
 resource-metabus-taxonomy,metaBUS taxonomy,psychology,meaning,Audit disciplines: Psychology; primary function follows canonical section
@@ -89,7 +89,7 @@ resource-physci,PhySci,physics,meaning,Audit disciplines: physics; primary funct
 resource-pmd-core-ontology,PMDco,chemistry;engineering,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-reac4cat,Reac4Cat,chemistry;engineering,meaning,Audit disciplines: chemistry; engineering; primary function follows canonical section
 resource-sio,SIO,across,meaning,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
-resource-smart-protocols,SMART Protocols,life,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-smart-protocols,SMART Protocols,life,meaning,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-software-ontology,SWO,computing;life,meaning,Audit disciplines: Research software; Bioinformatics; primary function follows canonical section
 resource-sosassn,SOSA/SSN,across,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-the-world-avatar,The World Avatar,across,meaning,Released description/scope; legacy audit section label resolved; primary function follows canonical section
@@ -190,7 +190,7 @@ resource-swhid,SWHID,across,discovery,Audit explicitly identifies cross-discipli
 resource-binder,Binder,across,methods,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
 resource-guix-hpc,Guix-HPC,computing,methods,Audit disciplines: Research software; High-performance computing; primary function follows canonical section
 resource-reprozip,ReproZip,across,methods,Audit explicitly identifies cross-disciplinary scope; primary function follows canonical section
-resource-biocompute-objects,BioCompute Objects,life,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-biocompute-objects,BioCompute Objects,life,provenance,2026-12-09: verified specialized component sources; retained primary function and disciplinary context
 resource-cern-analysis-preservation,CERN Analysis Preservation,physics,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-combine-archive,COMBINE Archive,life,provenance,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-nanopublications,Nanopublications,across,provenance,Released description and canonical disciplinary section: provenance-and-research-objects; primary function follows canonical section
@@ -262,3 +262,10 @@ resource-nfdi-matwerk,NFDI-MatWerk,chemistry;engineering,discovery,Released desc
 resource-nfdi4cat,NFDI4Cat,chemistry,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-nfdi4chem,NFDI4Chem,chemistry,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
 resource-nfdi4ing,NFDI4Ing,engineering,discovery,Released description/scope; legacy audit section label resolved; primary function follows canonical section
+resource-dmiqe-2020,dMIQE 2020,life,planning,2026-12-09: The 2020 update publishes an essential-information checklist and supplemental blank/completed tables for digital PCR; distinct from qPCR MIQE 2.0.
+resource-encode-bulk-rna-seq-data-standards,ENCODE bulk RNA-seq,life,planning,"2026-12-09: ENCODE Page JSON retrieved; embedded standards specify replication, aligned-read depth, concordance, and metadata audits. A pipeline description is present but this entry represents experimental/data-quality guidance."
+resource-genome-editing-reporting-recommendations,Genome-editing reporting (BREW),life,planning,"2026-12-09: NIST author record and full-text perspective verified; Table 2 summarizes reporting recommendations. BREW is retained as crosswalk shorthand for the Brew perspective, not asserted to be an officially named consensus standard."
+resource-micee,MICEE,life,planning,2026-12-09: Author abstract identifies MICEE as a draft minimum-information standard and confirms PMCID PMC3190048 and DOI 10.1016/j.pbiomolbio.2011.07.001.
+resource-electrical-cell-stimulation-documentation-requirements,Electrical cell stimulation guidance,life;engineering,planning,"2026-12-09: Author abstract proposes a minimum set of information on electronics, setup, stimuli, and biological/physical environment to link wet-lab stimulation and numerical simulation. DOI 10.1109/EMBC.2019.8856863."
+resource-kinzoku-data-model,Kinzoku data model,chemistry;engineering,models,"2026-12-09: NIMS and author article describe a unified fatigue/creep reliability model implemented as spreadsheets, relational data, and XML. Supplement metadata lists Kinzoku-spreadsheet-columns-0.6.xlsx and the article PDF, DOI 10.48505/nims.5449; executable schemas for every implementation are not claimed."
+resource-icecube-open-data-format,IceCube Open Data Format,physics,models,"2026-12-09: Project page documents run/year IDs, timing, triggers, and charge/time/position tuples in an event bytestream, and links reader tools and a sample. Projected yearly volumes are not treated as delivered releases."
